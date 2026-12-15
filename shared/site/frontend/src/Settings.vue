@@ -157,8 +157,8 @@ async function clear() {
       <div>
         <label
           >识别模型<select v-model="p.model">
-            <option v-for="m in s.models" :value="m.id" :key="m.id">
-              {{ m.id }} · {{ m.dual ? "双头" : "单头聚合" }} · {{ m.status }}
+            <option v-for="m in s.models.filter(m => m.recognition)" :value="m.id" :key="m.id">
+              {{ m.recognition }} · {{ m.id }} · {{ m.status }}
             </option>
           </select></label
         >

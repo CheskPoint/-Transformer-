@@ -46,7 +46,10 @@ const s = useApp();
     <p v-if="r.route === 'reject'">
       请让一件商品居中，保持光线均匀，再试一次。
     </p>
-    <details :open="!easy">
+    <p v-else-if="r.route === 'coarse'">
+      如需识别具体品种，请换个角度近拍，尽量拍清包装名称或商品表面。
+    </p>
+    <details :open="!easy && r.route === 'fine'">
       <summary>模型候选与分数</summary>
       <p class="muted">候选仅供比对，未确认的品种不能当作识别结果。</p>
       <div class="line">
@@ -62,7 +65,7 @@ const s = useApp();
       </div>
       <details>
         <summary>分级输出依据</summary>
-          <p>细类候选 {{pct(r.fine.score)}}，粗类候选 {{pct(r.coarse.score)}}。两级预测{{ r.consistent ? "一致" : "不一致" }}。粗类低于 40% 时拒识，细类需达到 98% 且父类一致。</p>
+          <p>细类候选 {{pct(r.fine.score)}}，粗类候选 {{pct(r.coarse.score)}}。两级预测{{ r.consistent ? "一致" : "不一致" }}。粗类低于 {{ pct(r.threshold?.[1] ?? 0.4) }} 时拒识，细类需达到 {{ pct(r.threshold?.[0] ?? 0.98) }} 且父类一致。</p>
           <small>{{ r.version }} · SHA-256 {{ r.weight.slice(0, 12) }}</small>
       </details>
     </details>

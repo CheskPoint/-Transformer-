@@ -19,6 +19,7 @@ export type Result = {
   consistent: boolean;
   rotation: number;
   crop: number[] | null;
+  threshold?: [number, number];
   route: "fine" | "coarse" | "reject";
   fine: Score;
   coarse: Score;
@@ -55,6 +56,7 @@ type Model = {
   weight: string;
   dual: boolean;
   epoch: number;
+  recognition: string | null;
 };
 type Star = { id: number; record: string | null; product: number | null };
 export const message = ref(""),
@@ -87,6 +89,10 @@ export async function call<T = unknown>(
   data?: unknown,
 ): Promise<T> {
   return (await (await request(path, method, data)).json()).data;
+}
+export function recognize(model: string, photo: Blob, rotation = 0, crop: number[] = []) {
+  const query = new URLSearchParams({ model, rotation: String(rotation), crop: crop.join(",") });
+  return call<{ result: Result; signature: string }>("/recognize?" + query, "POST", photo);
 }
 export function download(blob: Blob, name: string) {
   const url = URL.createObjectURL(blob),

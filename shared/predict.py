@@ -1,16 +1,17 @@
 from core import *
-import threading,hashlib,functools,io
+import threading,functools
 from fastapi import HTTPException
-from PIL import Image,ImageOps,UnidentifiedImageError
 sys.path.insert(0,str(A))
 from GroceryViT.src.models import GroceryClassifier
 from GroceryViT.src.transforms import build_transform
 from legacy_decode import decode
 guard=threading.Lock()
 V2=A/'GroceryViT'
+TEMPERATURE=s.MODES['fixed']
+THRESHOLDS=(s.TF,s.TC)
 @functools.cache
 def engine():
-    return s.Engine(lock)
+    return s.Engine({**lock,'candidates':[r for r in lock['candidates'] if r['seed']==42]})
 @functools.cache
 def load(name):
     if name=='ResNet18':
@@ -43,22 +44,51 @@ def resource(name):
     return dict(model=name,seed=42,params=sum(p.numel() for m in mods for p in m.parameters()),
                 bytes=sum(f.stat().st_size for f in paths),version=[s.sha(f) for f in paths])
 
+def run(raw,name,rotation=0,crop=None):
+    return run_many(raw,[name],rotation,crop)[0]
+
 @torch.inference_mode()
-def run(raw,name):
+def run_many(raw,names,rotation=0,crop=None):
+    start=time.perf_counter()
+    im,_=decode(raw)
+    if rotation:
+        im=im.rotate(-rotation,expand=True)
+    if crop:
+        x,y,w,h=crop
+        if min(x,y)<0 or min(w,h)<1 or x+w>im.width or y+h>im.height:
+            raise HTTPException(422,'裁剪越界')
+        im=im.crop((x,y,x+w,y+h))
+    edit_ms=(time.perf_counter()-start)*1000
     with guard:
-        m,tf,_,_,r=load(name)
-        start=time.perf_counter()
-        im,_=decode(raw)
-        x=tf(im)[None]
-        if name=='ResNet18':
-            p=m(x).fine_logits.double().softmax(1)
-            q=s.aggregate(p,par,len(labels['coarse_names']))
-        else:
-            logits=m.logits(*m.forward(x),r) if r else (*m(x),None)
-            p,q=s.probs(logits,par,r,[2,1])
-        state,fi,ci,pf,pc=s.decide(p,q,par,.98,.4)
-        elapsed=(time.perf_counter()-start)*1000
-        top=[dict(label=labels['fine_names'][i],confidence=float(p[0,i])) for i in p[0].topk(5).indices]
-        return dict(**resource(name),ms=elapsed,fine=top[0]['label'],coarse=labels['coarse_names'][ci.item()],coarse_id=ci.item(),
-            pf=pf.item(),pc=pc.item(),level=['拒识','粗类','细类'][state.item()],top=top,
-            temperature='raw + sum' if name=='ResNet18' else '2/1',thresholds=[.98,.4],size=x.shape[-1]),p,q
+        # F42, SingleAttention and its expert use the same Engine and patch tokens.
+        shared_features=None
+        results=[]
+        for name in names:
+            m,tf,_,_,r=load(name)
+            info=resource(name)
+            start=time.perf_counter()
+            if r and shared_features is not None:
+                features,size,base_ms=shared_features
+            else:
+                x=tf(im)[None]
+                size=x.shape[-1]
+                features=m.forward(x) if r else m(x)
+                base_ms=(time.perf_counter()-start)*1000
+                if r:
+                    shared_features=features,size,base_ms
+                start=time.perf_counter()
+            if name=='ResNet18':
+                p=features.fine_logits.double().softmax(1)
+                q=s.aggregate(p,par,len(labels['coarse_names']))
+            else:
+                logits=m.logits(*features,r) if r else (*features,None)
+                p,q=s.probs(logits,par,r,TEMPERATURE)
+            state,fi,ci,pf,pc=s.decide(p,q,par,*THRESHOLDS)
+            top=[dict(label=labels['fine_names'][i],confidence=float(p[0,i])) for i in p[0].topk(5).indices]
+            elapsed=edit_ms+base_ms+(time.perf_counter()-start)*1000
+            results.append((dict(**info,ms=elapsed,fine=labels['fine_names'][fi.item()],
+                coarse=labels['coarse_names'][ci.item()],coarse_id=ci.item(),
+                pf=pf.item(),pc=pc.item(),level=['拒识','粗类','细类'][state.item()],top=top,
+                temperature='raw + sum' if name=='ResNet18' else '/'.join(f'{t:g}' for t in TEMPERATURE),
+                thresholds=list(THRESHOLDS),size=size),p,q))
+        return results

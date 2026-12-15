@@ -1,4 +1,5 @@
 """Adapter for the original /api/v1 contracts. Only the registry can choose weights."""
+import hashlib
 from predict import *
 BASE=Path(__file__).resolve().parents[1]
 read=s.read
@@ -6,9 +7,20 @@ device='cpu'
 status={}
 history={f"{r['model']}_{r['seed']}":r for r in read(V2/'configs/p5.lock.json')['runs']}
 runs={}
+recognition={}
 def configure(config,resources):
     global default
     default=config['default']
+    runs.clear()
+    status.clear()
+    recognition.clear()
+    recognition.update(config.get('recognition',{name:name for name in config['models']}))
+    if default not in recognition or not recognition.keys() <= set(config['models']):
+        raise ValueError('识别模型不在注册清单中')
+    if (config['seed']!=42 or config['mode']!='fixed'
+        or tuple(config['temperature'])!=tuple(TEMPERATURE)
+        or tuple(config['thresholds'])!=THRESHOLDS):
+        raise ValueError('注册配置与封存推理策略不符')
     catalog=read(BASE/'model_registry/catalog.json')
     assert [x['en'] for x in catalog['products']]==labels['fine_names']
     assert [x['parent'] for x in catalog['products']]==par.tolist()
@@ -21,21 +33,18 @@ def configure(config,resources):
         runs[name]={'weights.pt_sha256':version,'hashes':hashes,'model':name,'directory':'registry/'+name,'best_epoch':{'F42':6,'F1':1,'DeiT-A42':12,'SingleAttention':14,'SingleAttention+Melon':14,'ResNet18':history['M1_42']['best_epoch']}[name]}
     if set(runs)!=set(config['models']):raise ValueError('注册清单不匹配')
 
-def infer(raw,name,rotation,crop):
-    if name not in runs:raise HTTPException(404,'未注册的模型')
-    start=time.perf_counter()
-    source=raw
-    if rotation or crop:
-        im,_=decode(raw)
-        im=im.rotate(-rotation,expand=True)
-        if crop:
-            x,y,w,h=crop
-            if min(x,y)<0 or min(w,h)<1 or x+w>im.width or y+h>im.height:raise HTTPException(422,'裁剪越界')
-            im=im.crop((x,y,x+w,y+h))
-        buf=io.BytesIO();im.save(buf,'PNG');source=buf.getvalue()
-    r,p,q=run(source,name)
-    if r['version']!=runs[name]['hashes']:raise HTTPException(409,'权重版本变化')
+def check_version(name,hashes):
+    if hashes!=runs[name]['hashes']:raise HTTPException(409,'权重版本变化')
     status[name]='已校验'
+
+def warm_default():
+    check_version(default,resource(default)['version'])
+
+def infer(raw,name,rotation,crop):
+    if name not in recognition:raise HTTPException(404,'该模型不提供日常识别')
+    start=time.perf_counter()
+    r,p,q=run(raw,name,rotation,crop)
+    check_version(name,r['version'])
     def score(a,i):return dict(id=i,logit=None,softmax=None,score=float(a[0,i]))
     f=int(p.argmax());c=int(q.argmax())
     return dict(model=name,version='GroceryViT / 42 / '+r['temperature'],weight=runs[name]['weights.pt_sha256'],

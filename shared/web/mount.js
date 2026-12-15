@@ -16,7 +16,7 @@ async function api(path,method='GET',body){
 }
 function download(data,name){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=name+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 function batch(){
- view.innerHTML='<section class="compact"><p>开发集可复测。官方测试与 web_v2 已锁定，已有批次仅开放结果查阅。正确与错误按细类 Top-1 统计。</p><div class="strip"><select id="ds"><option value="errors29">重复错例 · 29 张</option><option value="val">开发验证 · 296 张</option><option value="official" disabled>官方测试 · 锁定</option><option value="web_v2" disabled>web_v2 · 锁定</option></select><select id="model">'+opt(cfg.models)+'</select><button class="go" id="start">开始测试</button><button id="cancel">取消</button></div><hr><div id="status"></div><div id="formal"></div><a href="/#/study/2">查看正式实验数据 →</a></section>'
+ view.innerHTML='<section class="compact"><p>开发集可复测。官方测试与 web_v2 已锁定，已有批次仅开放结果查阅。正确与错误按细类 Top-1 统计。</p><div class="strip"><select id="ds"><option value="errors29">重复错例 · 29 张</option><option value="val">开发验证 · 296 张</option><option value="official" disabled>官方测试 · 锁定</option><option value="web_v2" disabled>web_v2 · 锁定</option></select><select id="model">'+opt(cfg.models,cfg.default)+'</select><button class="go" id="start">开始测试</button><button id="cancel">取消</button></div><hr><div id="status"></div><div id="formal"></div><a href="/#/study/2">查看正式实验数据 →</a></section>'
  api('formal').then(a=>{if(page===3&&a.length)$('#formal').innerHTML='<h3>正式测试 · 已完成并锁定</h3>'+table(['数据集','图片数','执行秒数','回执 SHA-256 前缀'],a.map(r=>[r.dataset,r.samples,r.seconds.toFixed(1),r.sha256.slice(0,12)]))+'<p>官方批次包含历史输出复算，网络批次只计成功运行。两者耗时不能直接比较。</p>'}).catch(warn)
  let job
  const poll=async()=>{try{job=await api('jobs')}catch(e){clearInterval(timer);warn(e);return};if(page!==3)return
@@ -109,7 +109,7 @@ async function decisions(){
 }
 
 function compare(){
- view.innerHTML='<p>单张即时推理 · 含解码、变换与决策，不含首次加载。历史多种子统计见实验中心。</p><div class="split"><label class="drop"><span id="preview">点击或拖入图片 · JPEG / PNG / WEBP</span><input aria-label="对比图片" type="file" accept="image/jpeg,image/png,image/webp"></label><section class="panel"><h2>选择模型</h2><div class="strip">'+cfg.models.map((m,i)=>'<label><input class="choose" type="checkbox" value="'+m+'" '+([0,2,4].includes(i)?'checked':'')+'>'+m+'</label>').join('')+'</div><button class="go">开始对比</button><p>全部使用 seed 42。ResNet18 使用原始概率聚合，其他模型使用固定温度。对比照片不写入足迹。</p></section></div><div id="answer"></div>'
+ view.innerHTML='<p>单张即时推理 · 每行耗时含共用解码、该模型的变换与推理，不含首次加载。共用主干耗时计入对应各行。历史多种子统计见实验中心。</p><div class="split"><label class="drop"><span id="preview">点击或拖入图片 · JPEG / PNG / WEBP</span><input aria-label="对比图片" type="file" accept="image/jpeg,image/png,image/webp"></label><section class="panel"><h2>选择模型</h2><div class="strip">'+cfg.models.map(m=>'<label><input class="choose" type="checkbox" value="'+m+'" '+([cfg.default,'F42','DeiT-A42'].includes(m)?'checked':'')+'>'+m+'</label>').join('')+'</div><button class="go">开始对比</button><p>全部使用 seed 42。使用封存温度。对比照片不写入足迹。</p></section></div><div id="answer"></div>'
  $('input[type=file]').onchange=e=>{if(e.target.files.length){if(preview)URL.revokeObjectURL(preview);picture=e.target.files[0];preview=URL.createObjectURL(picture);$('#preview').innerHTML='<img alt="预览" src="'+preview+'">';$('#answer').innerHTML=''}}
  $('.go').onclick=async e=>{
  const names=Array.from(host.querySelectorAll('.choose:checked'),n=>n.value)

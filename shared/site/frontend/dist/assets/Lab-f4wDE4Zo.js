@@ -1,0 +1,1 @@
+import{d as s,o as r,a as u,c,u as m,b as p,r as l}from"./index-D5_7V7qh.js";const _=s({__name:"Lab",setup(d){const e=l(),a=m();let o;return r(async()=>{const t=await import("/lab/mount.js");e.value&&(o=t.mount(e.value.attachShadow({mode:"open"}),Number(a.params.id)))}),u(()=>o?.()),(n,t)=>(p(),c("div",{ref_key:"el",ref:e},null,512))}});export{_ as default};

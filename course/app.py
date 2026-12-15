@@ -9,7 +9,9 @@ verify(home)
 from predict import *
 config=s.read(home/'registry.json')
 if __name__=='__main__' and len(sys.argv)>1:
-    print(json.dumps(run(file.read_bytes(),sys.argv[2] if len(sys.argv)>2 else config['default'])[0],ensure_ascii=False))
+    model=sys.argv[2] if len(sys.argv)>2 else config['default']
+    if model not in config['models']:sys.exit('未注册的课设模型：'+model)
+    print(json.dumps(run(file.read_bytes(),model)[0],ensure_ascii=False))
     sys.exit()
 from portal import create
 app,site,ev=create(home,config)

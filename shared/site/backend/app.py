@@ -64,11 +64,10 @@ def app_for(root, stop=None):
     @asynccontextmanager
     async def lifespan(app):
         try:
-            await run_in_threadpool(ml.load, ml.default)
-        except HTTPException:
-            pass
-        yield
-        store.engine.dispose()
+            await run_in_threadpool(ml.warm_default)
+            yield
+        finally:
+            store.engine.dispose()
 
     app = FastAPI(
         title="识物 Grocery Vision",
@@ -139,6 +138,7 @@ def app_for(root, stop=None):
                 app="GroceryVision",
                 version="1.0.0",
                 model=ml.status.get(ml.default),
+                default_model=ml.default,
                 device=ml.device,
             )
         )
@@ -159,8 +159,8 @@ def app_for(root, stop=None):
                     epoch=r["best_epoch"],
                     dual=k!="ResNet18",
                     weight=r["weights.pt_sha256"],
-                    status=ml.status.get(k, "待加载")
-                    ,
+                    status=ml.status.get(k, "待加载"),
+                    recognition=ml.recognition.get(k),
                 )
                 for k, r in ml.runs.items()
             ]
@@ -211,7 +211,7 @@ def app_for(root, stop=None):
         with store.transaction() as db:
             return ok(
                 dict(
-                    value=prefs(db),
+                    value=recognition_prefs(db),
                     size=sum(
                         p.stat().st_size
                         for folder in (store.root, store.images, store.exports)
@@ -224,8 +224,8 @@ def app_for(root, stop=None):
 
     @api.patch("/settings")
     def configure(p: Prefs):
-        if p.model not in ml.runs:
-            raise HTTPException(422, "未注册的模型")
+        if p.model not in ml.recognition:
+            raise HTTPException(422, "请选择可用于日常识别的模型")
         if p.privacy:
             p.autoSave = False
         with store.transaction() as db:
@@ -233,6 +233,12 @@ def app_for(root, stop=None):
         return ok(p.model_dump())
 
     busy = asyncio.Lock()
+
+    def recognition_prefs(db):
+        saved = prefs(db)
+        if saved.get("model") not in ml.recognition:
+            return {**saved, "model": ml.default}
+        return saved
 
     @api.post(
         "/recognize",

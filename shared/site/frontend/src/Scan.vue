@@ -17,6 +17,7 @@ import {
   call,
   speak,
   notify,
+  recognize,
   type Result,
   type Entry,
 } from "./store";
@@ -25,7 +26,8 @@ import Correction from "./Correction.vue";
 const route = useRoute(),
   s = useApp(),
   easy = route.path === "/easy";
-const selectedModel = ref(s.prefs.model)
+const selectedModel = ref(s.prefs.model);
+const recognitionModels = computed(() => s.models.filter((m) => m.recognition));
 const input = ref<HTMLInputElement>(),
   video = ref<HTMLVideoElement>(),
   preview = ref<HTMLCanvasElement>();
@@ -41,6 +43,9 @@ const ticket = ref<{ result: Result; signature: string }>(),
   editing = ref(false),
   area = ref<number[]>([]),
   box = ref([0, 0, 1, 1]);
+const batchBusy = ref(false);
+const batchFiles = ref<File[]>([]);
+const batchRows = ref<{ name: string; result?: Result; error?: string }[]>([]);
 let stream: MediaStream | undefined,
   img: ImageBitmap | undefined,
   alive = true,
@@ -107,7 +112,7 @@ function render() {
   }
 }
 async function select(f?: Blob) {
-  if (!f || busy.value || saving.value) return;
+  if (!f || busy.value || saving.value || batchBusy.value) return;
   clear();
   const v = version;
   try {
@@ -240,21 +245,12 @@ async function save() {
   }
 }
 async function run() {
-  if (!original.value || busy.value) return;
+  if (!original.value || busy.value || batchBusy.value) return;
   busy.value = true;
   resetResult();
   const v = version;
   try {
-    const query = new URLSearchParams({
-      model: selectedModel.value,
-      rotation: String(rotation.value),
-      crop: area.value.join(","),
-    });
-    const t = await call<{ result: Result; signature: string }>(
-      "/recognize?" + query,
-      "POST",
-      original.value,
-    );
+    const t = await recognize(selectedModel.value, original.value, rotation.value, area.value);
     if (!alive || v !== version) return;
     ticket.value = t;
     if (easy || s.prefs.autoSpeak) speak(s.title(t.result), s.prefs);
@@ -263,6 +259,26 @@ async function run() {
     fail(e);
   } finally {
     busy.value = false;
+  }
+}
+async function runBatch() {
+  if (batchBusy.value || busy.value || saving.value || !batchFiles.value.length) return;
+  const model = selectedModel.value;
+  const files = [...batchFiles.value];
+  batchBusy.value = true;
+  batchRows.value = [];
+  try {
+    for (const file of files) {
+      if (!alive) break;
+      try {
+        const { result } = await recognize(model, file);
+        if (alive) batchRows.value.push({ name: file.name, result });
+      } catch (e) {
+        if (alive) batchRows.value.push({ name: file.name, error: e instanceof Error ? e.message : String(e) });
+      }
+    }
+  } finally {
+    batchBusy.value = false;
   }
 }
 onMounted(async () => {
@@ -292,7 +308,14 @@ onBeforeUnmount(() => {
       <h1>{{ easy ? "简易识别" : "识别商品" }}</h1>
       <RouterLink to="/settings"><Settings2 />语音与显示</RouterLink>
     </div>
-    <div class="labnav" v-if="!easy"><label>识别模型 <select v-model="selectedModel" :disabled="busy" @change="resetResult"><option v-for="m in s.models" :key="m.id" :value="m.id">{{m.id}}</option></select></label><RouterLink to="/study/1">同图对比</RouterLink></div>
+    <div class="labnav">
+      <label>识别模型
+        <select v-model="selectedModel" :disabled="busy || saving || batchBusy" @change="resetResult">
+          <option v-for="m in recognitionModels" :key="m.id" :value="m.id">{{ m.recognition }} · {{ m.id }}</option>
+        </select>
+      </label>
+      <RouterLink v-if="!easy" to="/study/1">同图对比</RouterLink>
+    </div>
       <p class="muted">
       一次拍一件商品，让包装或果蔬清晰入镜。仅支持图鉴内 81 种商品，其他商品也可能被高置信度误认。{{
         s.prefs.privacy
@@ -344,7 +367,7 @@ onBeforeUnmount(() => {
           accept="image/jpeg,image/png,image/webp"
           @change="select(input?.files?.[0])"
         />
-        <fieldset :disabled="busy || saving" class="actions">
+        <fieldset :disabled="busy || saving || batchBusy" class="actions">
           <template v-if="camera"
             ><button class="primary" @click="shoot"><Camera />拍照</button
             ><button @click="stop">取消拍摄</button></template
@@ -433,6 +456,30 @@ onBeforeUnmount(() => {
         </div>
       </div>
     </div>
+    <details v-if="!easy" class="result">
+      <summary>批量识别</summary>
+      <p class="muted">一次选多张照片，逐张使用当前模型识别。批量结果仅在本页显示。</p>
+      <fieldset class="actions" :disabled="busy || saving || batchBusy">
+        <label>选择批量图片
+          <input type="file" multiple accept="image/jpeg,image/png,image/webp"
+            @change="batchFiles = Array.from(($event.target as HTMLInputElement).files ?? []); batchRows = []" />
+        </label>
+        <button class="primary" :disabled="!batchFiles.length" @click="runBatch">开始批量识别</button>
+      </fieldset>
+      <p v-if="batchBusy || batchRows.length" role="status">
+        {{ batchBusy ? "正在识别" : "批量识别结束" }} · {{ batchRows.length }} / {{ batchFiles.length }}
+      </p>
+      <ol v-if="batchRows.length">
+        <li v-for="(row, i) in batchRows" :key="i">
+          <b>{{ row.name }}</b> ·
+          <template v-if="row.result">
+            {{ row.result.route === "coarse" ? "仅大类 · " : "" }}{{ s.title(row.result) }}
+            <small> · {{ row.result.model }} · {{ row.result.ms.toFixed(1) }} ms</small>
+          </template>
+          <span v-else>失败 · {{ row.error }}</span>
+        </li>
+      </ol>
+    </details>
     <p class="notice">
       仅支持图鉴内的商品，分数不保证正确。请勿仅凭本工具确认过敏原、食品安全或药品。
     </p>

@@ -4,12 +4,18 @@ from fastapi.responses import FileResponse,Response
 from fastapi.staticfiles import StaticFiles
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
+from contextlib import asynccontextmanager
 
 from tasks import Jobs
 from evidence import Evidence
 
 def create(home,config):
-    app=FastAPI(docs_url=None,redoc_url=None,openapi_url=None)
+    @asynccontextmanager
+    async def lifespan(_):
+        async with site.router.lifespan_context(site):
+            yield
+
+    app=FastAPI(docs_url=None,redoc_url=None,openapi_url=None,lifespan=lifespan)
     app.add_middleware(TrustedHostMiddleware,allowed_hosts=['127.0.0.1','localhost','testserver'])
     data=Path(os.environ.get('GROCERY_STATE',home/'local'))
     data.mkdir(parents=True,exist_ok=True)
@@ -50,9 +56,10 @@ def create(home,config):
         async for b in request.stream():
             raw.extend(b)
             if len(raw)>12582912:raise HTTPException(413,'图片超过 12 MiB')
-        rows=[(await run_in_threadpool(run,bytes(raw),n))[0] for n in names]
-
-        return rows
+        results=await run_in_threadpool(run_many,bytes(raw),names)
+        for result,_,_ in results:
+            service.check_version(result['model'],result['version'])
+        return [result for result,_,_ in results]
     @app.get('/api/file/{i}')
     def raw(i:int):return ev.file(i)
     @app.get('/api/table/{i}')

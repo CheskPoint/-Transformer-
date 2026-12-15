@@ -30,27 +30,8 @@ echarts.use([
 ]);
 import type { SeriesOption } from "echarts";
 import { useApp, api, call, download, pct } from "./store";
+import Performance from "./Performance.vue";
 type Row = Record<string, string>;
-const featured = ref<{ row: Row; source: number }>();
-const featuredError = ref("");
-async function loadFeatured() {
-  try {
-    const registryResponse = await fetch("/api/config");
-    if (!registryResponse.ok) throw Error();
-    const registry = await registryResponse.json();
-    const source = registry.files.findIndex((file: { source: string }) => file.source === "official/scores.csv");
-    if (source < 0) return;
-    const response = await fetch("/api/table/" + source);
-    if (!response.ok) throw Error();
-    const rows: Row[] = await response.json();
-    const row = rows.find(item => item.model === registry.default && Number(item.seed) === registry.seed && item.mode === registry.mode && item.split === "official");
-    if (!row) throw Error();
-    featured.value = { row, source };
-  } catch {
-    featuredError.value = "暂时无法读取默认模型的正式测试结果。";
-  }
-}
-const percent = (value: string) => (Number(value) * 100).toFixed(2) + "%";
 type Report = {
   target: number;
   runs: number;
@@ -244,12 +225,15 @@ function exportData() {
   );
 }
 const resize = () => ec?.resize();
-onMounted(() => {
-  void loadFeatured();
-  ec = echarts.init(chart.value!);
-  window.addEventListener("resize", resize);
+async function showHistory(event: Event) {
+  if (!(event.currentTarget as HTMLDetailsElement).open) return;
+  await nextTick();
+  if (!chart.value) return;
+  ec ??= echarts.init(chart.value);
+  resize();
   draw();
-});
+}
+onMounted(() => window.addEventListener("resize", resize));
 onBeforeUnmount(() => {
   ec?.dispose();
   window.removeEventListener("resize", resize);
@@ -270,21 +254,10 @@ watch([mode, level], draw);
 </script>
 <template>
   <h1>研究室</h1>
-  <section v-if="featured" class="featured-result" aria-label="默认模型正式测试">
-    <div><small>课设默认模型 · 官方测试</small>
-      <h2>{{ featured.row.model }}</h2>
-      <p>{{ featured.row.n }} 张商品图片 · seed {{ featured.row.seed }} · 固定温度与阈值</p>
-      <RouterLink to="/scan">识别商品 →</RouterLink>　<a :href="'/api/file/' + featured.source">下载原始结果</a>
-    </div>
-    <dl>
-      <div><dt>细类 Top-1</dt><dd>{{ percent(featured.row.fine_accuracy) }}</dd></div>
-      <div><dt>粗类 Top-1</dt><dd>{{ percent(featured.row.coarse_accuracy) }}</dd></div>
-      <div><dt>细类 Macro-F1</dt><dd>{{ percent(featured.row.fine_f1_macro_present) }}</dd></div>
-    </dl>
-  </section>
-  <p v-if="featuredError" role="status">{{ featuredError }}</p>
-  <h2>V2 历史基准 · M1–M5</h2>
-  <p class="muted">下表展示早期对照实验。更多模型与跨域测试见 <RouterLink to="/study/2">实验中心</RouterLink>。</p>
+  <Performance />
+  <details class="early-benchmarks" @toggle="showHistory">
+  <summary>早期基准实验 · V2 M1–M5</summary>
+  <p class="muted">原始冻结与微调对照，保留三种子统计、训练曲线、分级策略和扰动案例。</p>
   <div class="filters">
     <label
       >实验模型与种子<select v-model="model">
@@ -407,14 +380,11 @@ watch([mode, level], draw);
       {{ data.target }} / {{ data.runs }} 组达标。合成扰动不能代表实际用户测试。
     </details>
   </div>
+  </details>
 </template>
 
 
 <style scoped>
-.featured-result{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding:1.4rem 1.6rem;margin-bottom:2rem;border:1px solid var(--line);border-left:4px solid var(--leaf);border-radius:12px;background:var(--panel)}
-.featured-result h2{margin:.3rem 0;overflow-wrap:anywhere}
-.featured-result p,.featured-result dt{color:var(--mute)}
-.featured-result dl{display:flex;flex-wrap:wrap;gap:1.4rem;margin:0}
-.featured-result dd{margin:0;color:var(--leaf);font-size:1.65rem;font-weight:700;font-variant-numeric:tabular-nums}
-@media(max-width:600px){.featured-result{padding:1rem;gap:1rem}.featured-result dl{gap:.8rem}.featured-result dd{font-size:1.25rem}}
+.early-benchmarks { margin-top: 2rem; }
+.early-benchmarks > summary { font-weight: 700; }
 </style>

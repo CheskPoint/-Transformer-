@@ -2,7 +2,7 @@
   "default": "SingleAttention+Melon",
   "recognition": {"SingleAttention+Melon": "高精度", "DeiT-A42": "快速识别"},
   "seed": 42,
-  "models": ["SingleAttention+Melon", "DeiT-A42", "F42", "F1", "SingleAttention"],
+  "models": ["SingleAttention+Melon", "DeiT-A42", "F42", "F1", "SingleAttention", "ResNet18"],
   "mode": "fixed",
   "temperature": [2, 1],
   "thresholds": [0.98, 0.4]

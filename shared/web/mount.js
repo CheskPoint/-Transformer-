@@ -109,7 +109,7 @@ async function decisions(){
 }
 
 function compare(){
- view.innerHTML='<p>单张即时推理 · 每行耗时含共用解码、该模型的变换与推理，不含首次加载。共用主干耗时计入对应各行。历史多种子统计见实验中心。</p><div class="split"><label class="drop"><span id="preview">点击或拖入图片 · JPEG / PNG / WEBP</span><input aria-label="对比图片" type="file" accept="image/jpeg,image/png,image/webp"></label><section class="panel"><h2>选择模型</h2><div class="strip">'+cfg.models.map(m=>'<label><input class="choose" type="checkbox" value="'+m+'" '+([cfg.default,'F42','DeiT-A42'].includes(m)?'checked':'')+'>'+m+'</label>').join('')+'</div><button class="go">开始对比</button><p>全部使用 seed 42。使用封存温度。对比照片不写入足迹。</p></section></div><div id="answer"></div>'
+ view.innerHTML='<p>单张即时推理 · 每行耗时含共用解码、该模型的变换与推理，不含首次加载。共用主干耗时计入对应各行。</p><div class="split"><label class="drop"><span id="preview">点击或拖入图片 · JPEG / PNG / WEBP</span><input aria-label="对比图片" type="file" accept="image/jpeg,image/png,image/webp"></label><section class="panel"><h2>选择模型</h2><div class="strip">'+cfg.models.map(m=>'<label><input class="choose" type="checkbox" value="'+m+'" '+([cfg.default,'F42','DeiT-A42'].includes(m)?'checked':'')+'>'+m+'</label>').join('')+'</div><button class="go">开始对比</button><p>全部使用 seed 42。ResNet18 使用原始概率与父类聚合，其余模型使用封存温度。对比照片不写入足迹。</p></section></div><div id="answer"></div>'
  $('input[type=file]').onchange=e=>{if(e.target.files.length){if(preview)URL.revokeObjectURL(preview);picture=e.target.files[0];preview=URL.createObjectURL(picture);$('#preview').innerHTML='<img alt="预览" src="'+preview+'">';$('#answer').innerHTML=''}}
  $('.go').onclick=async e=>{
  const names=Array.from(host.querySelectorAll('.choose:checked'),n=>n.value)

@@ -406,5 +406,13 @@
   "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/Experts-SingleAttention/Melon-1.0/grid/coarse_confusion.csv",
   "file": "bc2add22fe-coarse_confusion.csv",
   "sha256": "aa995b2506dc7c6df2875df4d53e336fb529d2497ecdea6b51a7b3a3f2d8a931"
+ },
+ {
+  "stage": "V2 · P6",
+  "split": "官方测试",
+  "title": "CPU 耗时 · 逐种子",
+  "source": "GroceryViT/results/p6/speed/efficiency.csv",
+  "file": "d8a611843c-efficiency.csv",
+  "sha256": "722f8bc70b8edd0bfba0fa5cafb1f7e5dde5ec23e03021c38963cf40e1d5ab28"
  }
 ]

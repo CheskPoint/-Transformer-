@@ -1,0 +1,9 @@
+{
+  "local_pool": "single",
+  "dropout": 0.1,
+  "smooth": 0.0,
+  "weight_decay": 0.001,
+  "local_mix": 0.0,
+  "sibling": 0.25,
+  "batch": 16
+}

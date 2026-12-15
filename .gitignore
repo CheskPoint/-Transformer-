@@ -1,0 +1,12 @@
+**/__pycache__/
+**/local/
+**/.venv/
+**/node_modules/
+**/*.db*
+**/*.key
+**/.pytest_cache/
+project/runs*/
+project/output/
+shared/offline/
+*.env
+course/qa*/

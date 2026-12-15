@@ -1,0 +1,1 @@
+{"default":"SingleAttention+Melon","seed":42,"models":["SingleAttention+Melon","SingleAttention","F42","F1","DeiT-A42","ResNet18"],"mode":"fixed","temperature":[2,1],"thresholds":[0.98,0.4]}

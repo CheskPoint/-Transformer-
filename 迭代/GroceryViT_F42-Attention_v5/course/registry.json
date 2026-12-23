@@ -1,0 +1,31 @@
+{
+ "default": "F42-Attention",
+ "recognition": {
+  "F42-Attention": "主模型",
+  "SingleAttention+Melon": "旧版专家",
+  "DeiT-A42": "快速识别"
+ },
+ "seed": 42,
+ "models": [
+  "F42-Attention",
+  "SingleAttention+Melon",
+  "DeiT-A42",
+  "F42",
+  "F1",
+  "SingleAttention",
+  "ResNet18"
+ ],
+ "mode": "fixed",
+ "temperature": [
+  2,
+  1
+ ],
+ "thresholds": [
+  0.98,
+  0.6
+ ],
+ "legacy_thresholds": [
+  0.98,
+  0.4
+ ]
+}

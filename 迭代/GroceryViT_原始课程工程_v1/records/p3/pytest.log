@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\local-user\Desktop\课程实践\GroceryViT\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\local-user\Desktop\课程实践\GroceryViT
+plugins: anyio-4.12.0, platformdirs-4.13.5
+collecting ... collected 6 items
+
+tests/test_p3.py::test_cache_invalidation PASSED                         [ 16%]
+tests/test_p3.py::test_macro_supported_only PASSED                       [ 33%]
+tests/test_classification.py::test_raw_logit_joint_ce_and_independent_fine_gradient PASSED [ 50%]
+tests/test_classification.py::test_class_probabilities_use_parent_sums_or_coarse_head PASSED [ 66%]
+tests/test_classification.py::test_graded_rule_includes_threshold_equalities_and_rejects_conflicts PASSED [ 83%]
+tests/test_classification.py::test_cache_round_trip_rejects_misaligned_samples_or_labels PASSED [100%]
+
+============================== 6 passed in 9.00s ==============================

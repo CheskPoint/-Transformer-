@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "models": [
+    "Mean",
+    "Region2",
+    "Region3",
+    "SingleAttention",
+    "MultiQuery4"
+  ],
+  "prepare_s": 4.130133699989528,
+  "cache_check_s": 6.044070900010411
+}

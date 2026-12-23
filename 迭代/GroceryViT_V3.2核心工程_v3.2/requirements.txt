@@ -1,0 +1,10 @@
+torch
+torchvision
+timm>=1.0,<2
+numpy
+Pillow
+scikit-learn
+matplotlib
+pytest
+tqdm
+psutil

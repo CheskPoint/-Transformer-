@@ -1,0 +1,24 @@
+{
+  "updated_max_abs": {
+    "backbone.blocks.11.norm1.weight": 0.0030698776245117188,
+    "backbone.blocks.11.norm1.bias": 0.0027687102556228638,
+    "backbone.blocks.11.attn.qkv.weight": 0.003569219261407852,
+    "backbone.blocks.11.attn.qkv.bias": 0.0033280253410339355,
+    "backbone.blocks.11.attn.proj.weight": 0.004574501886963844,
+    "backbone.blocks.11.attn.proj.bias": 0.003996729850769043,
+    "backbone.blocks.11.norm2.weight": 0.0038531720638275146,
+    "backbone.blocks.11.norm2.bias": 0.004478566348552704,
+    "backbone.blocks.11.mlp.fc1.weight": 0.0047362931072711945,
+    "backbone.blocks.11.mlp.fc1.bias": 0.004773378372192383,
+    "backbone.blocks.11.mlp.fc2.weight": 0.006479531526565552,
+    "backbone.blocks.11.mlp.fc2.bias": 0.004403114318847656,
+    "backbone.norm.weight": 0.0034421682357788086,
+    "backbone.norm.bias": 0.0008864700794219971,
+    "fine_head.weight": 0.5104828476905823,
+    "fine_head.bias": 0.049782998859882355,
+    "coarse_head.weight": 0.4771755337715149,
+    "coarse_head.bias": 0.05289434269070625
+  },
+  "unchanged": 136,
+  "steps": 1320
+}

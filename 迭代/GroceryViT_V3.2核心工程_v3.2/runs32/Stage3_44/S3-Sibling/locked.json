@@ -1,0 +1,63 @@
+{
+  "f42": "51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093",
+  "manifest": "4593f88c09b9fbee44e125df9a4a7bce9d0bf2fc0e08fe7c7ea56d3aed0b8014",
+  "config": "80bcbda94853cff3f2480b89027a886444982aa279b15a96336e9be2e2435be6",
+  "head": "6c6272d4c1fe2ba90b6ea15fb4db19786cc956a8ad9083fa8b2e1b9ef8c60837",
+  "rules": {
+    "raw": {
+      "temperature": [
+        1.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 2.0,
+          "tc": 2.0,
+          "feasible": false
+        }
+      }
+    },
+    "fixed": {
+      "temperature": [
+        2.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 0.98,
+          "tc": 0.6,
+          "feasible": true
+        }
+      }
+    },
+    "grid": {
+      "temperature": [
+        1.5,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 0.98,
+          "tc": 0.6,
+          "feasible": true
+        }
+      }
+    }
+  },
+  "name": "Sibling"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "cache": "runs32\\Stage4_full",
+  "key": "bfb39e020682f598ffa0e7828bd0267845fd3505b984a85a3b6a0659de32df25",
+  "build": {
+    "extract_s": 1990.0110729000007,
+    "forwards": 2928,
+    "reused": 8,
+    "rows": 2936,
+    "cache_bytes": 3173215237,
+    "max_fp16_delta": 0.0078125,
+    "max_embedding_delta": 0.0,
+    "estimated_payload": 3172080824,
+    "key": "bfb39e020682f598ffa0e7828bd0267845fd3505b984a85a3b6a0659de32df25"
+  },
+  "shards": 367,
+  "verified_images": 2936,
+  "train": 2640,
+  "val": 296,
+  "sample_identical": 8,
+  "max_repool_abs": {
+    "mean": 0.00014925003051757812,
+    "region2": 0.0003113746643066406,
+    "region3": 0.0006132125854492188
+  },
+  "embedding_error": {
+    "train": 0.0,
+    "val": 0.0
+  },
+  "reconstructed_coarse_max_abs": 1.291121066060441e-06,
+  "frozen_coarse_identical": true,
+  "legacy_recompute_identical": true,
+  "p0_replayed": 54,
+  "acceptance_backbone_calls": 0,
+  "wall_s": 65.66851759998826
+}

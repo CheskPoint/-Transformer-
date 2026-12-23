@@ -1,0 +1,63 @@
+{
+  "f42": "51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093",
+  "manifest": "4593f88c09b9fbee44e125df9a4a7bce9d0bf2fc0e08fe7c7ea56d3aed0b8014",
+  "config": "281ebac0d5793a1ecd25b0c2e8e620a533b5ce5e3273ccb451f820abd5887607",
+  "head": "cde00cbd956e6fda5c468de0d286f0370af595fe2ad509d6bafcc14fe9f829c9",
+  "rules": {
+    "raw": {
+      "temperature": [
+        1.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 2.0,
+          "tc": 2.0,
+          "feasible": false
+        }
+      }
+    },
+    "fixed": {
+      "temperature": [
+        2.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 0.95,
+          "tc": 0.6,
+          "feasible": true
+        }
+      }
+    },
+    "grid": {
+      "temperature": [
+        2.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 0.95,
+          "tc": 0.6,
+          "feasible": true
+        }
+      }
+    }
+  },
+  "name": "Projection"
+}

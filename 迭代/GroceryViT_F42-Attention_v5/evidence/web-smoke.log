@@ -1,0 +1,4 @@
+8 8
+SMOKE web 42 Accuracy 0.5 Macro-F1 present 0.5833333333333333 unknown accepted 1
+SMOKE web 43 Accuracy 0.5 Macro-F1 present 0.5833333333333333 unknown accepted 0
+SMOKE web 44 Accuracy 0.5 Macro-F1 present 0.5833333333333333 unknown accepted 4

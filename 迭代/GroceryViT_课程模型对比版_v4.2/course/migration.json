@@ -1,0 +1,32 @@
+{
+  "GroceryViT_V3": {
+    "files": 2944,
+    "linked": 174,
+    "bytes": 1042196916,
+    "linked_bytes": 1020983887
+  },
+  "GroceryViT_V3.2_Core": {
+    "files": 4583,
+    "linked": 975,
+    "bytes": 3914556601,
+    "linked_bytes": 3750666914
+  },
+  "GroceryStoreDataset-master": {
+    "files": 5717,
+    "linked": 5522,
+    "bytes": 123039811,
+    "linked_bytes": 122603199
+  },
+  "GroceryViT_Retrain": {
+    "files": 61,
+    "linked": 18,
+    "bytes": 143732497,
+    "linked_bytes": 141453069
+  },
+  "GroceryViT": {
+    "files": 2147,
+    "linked": 304,
+    "bytes": 2791766060,
+    "linked_bytes": 2579000534
+  }
+}

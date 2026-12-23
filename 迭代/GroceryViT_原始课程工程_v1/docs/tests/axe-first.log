@@ -1,0 +1,22 @@
+Grocery Vision http://127.0.0.1:8876 {'app': 'GroceryVision', 'version': '1.0.0', 'model': '已校验', 'device': 'cpu'}
+screen home axe: []
+screen result axe: []
+screen journal axe: []
+screen home axe: []
+screen atlas axe: []
+screen atlas-5 axe: []
+screen scan axe: []
+screen stars axe: []
+screen easy axe: []
+screen study axe: []
+screen settings axe: []
+screen mobile-home axe: []
+screen mobile-atlas axe: []
+screen mobile-atlas-5 axe: []
+screen mobile-scan axe: []
+screen mobile-stars axe: []
+screen mobile-easy axe: []
+screen mobile-study axe: []
+screen mobile-settings axe: []
+PASS Chrome 158.0.8127.109 desktop + mobile, upload/drop, camera fixture and denial, saved/restore, privacy, navigation, no console errors
+Stopped.

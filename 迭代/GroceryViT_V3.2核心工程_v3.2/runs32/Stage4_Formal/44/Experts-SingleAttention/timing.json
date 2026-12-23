@@ -1,0 +1,8 @@
+{
+  "wall_s": 17.991804000004777,
+  "cache_bytes": 3173215237,
+  "backbone_calls": 0,
+  "trainable": 459904,
+  "total_parameters": 22550699,
+  "val_inference_s": 0.24959960000705905
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "tf": 0.6,
+    "tc": 0.3,
+    "coverage": 0.8006756756756757,
+    "selective_error": 0.05485232067510549,
+    "fine_correct_coverage": 0.11824324324324324,
+    "feasible": true
+  },
+  {
+    "tf": 0.6,
+    "tc": 0.4,
+    "coverage": 0.668918918918919,
+    "selective_error": 0.030303030303030304,
+    "fine_correct_coverage": 0.11824324324324324,
+    "feasible": true
+  },
+  {
+    "tf": 0.6,
+    "tc": 0.5,
+    "coverage": 0.5337837837837838,
+    "selective_error": 0.0,
+    "fine_correct_coverage": 0.11824324324324324,
+    "feasible": true
+  }
+]

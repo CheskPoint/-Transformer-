@@ -1,0 +1,4 @@
+﻿model,high_wrong,by_class
+F42,3,"{""Mango"": 1, ""Orange"": 2}"
+F1-Control,3,"{""Mango"": 1, ""Orange"": 2}"
+F1,3,"{""Mango"": 1, ""Orange"": 2}"

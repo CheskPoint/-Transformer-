@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.matplotlib/
+*.pyc
+/data/cache/
+/data/raw/
+/data/weights/
+/data/manifests/
+/results/
+/checkpoints/

@@ -1,0 +1,8 @@
+split,width,height,count
+train,348,348,2497
+train,348,464,126
+train,464,348,17
+val,348,348,296
+test,348,348,2165
+test,348,464,300
+test,464,348,20

@@ -1,0 +1,14 @@
+figure,sources
+01_brightness.png,classification.csv
+02_blur.png,classification.csv
+03_occlusion.png,classification.csv
+04_robustness.png,classification.csv
+05_fine_drop.png,classification.csv
+06_coarse_drop.png,classification.csv
+07_coverage_errors.png,strategies.csv
+08_fallback.png,strategies.csv
+09_m4_m5.png,classification.csv | strategies.csv
+10_efficiency.png,speed/efficiency.csv
+11_tradeoff.png,classification.csv | speed/efficiency.csv
+12_cases.png,cases/evidence.csv | manifest.csv
+13_predictions.png,cases/evidence.csv

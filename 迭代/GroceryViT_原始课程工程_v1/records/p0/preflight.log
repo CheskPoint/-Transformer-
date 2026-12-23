@@ -1,0 +1,106 @@
+{
+  "recorded_utc": "2026-12-12T14:17:49.011756+00:00",
+  "command": [
+    "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.check_env",
+    "--archive",
+    "../GroceryStoreDataset-master.zip",
+    "--data-root",
+    "../GroceryStoreDataset-master/dataset",
+    "--output-dir",
+    "records/p0/preflight"
+  ],
+  "project_root": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT",
+  "git_commit_at_check": null,
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT\\.venv\\Scripts\\python.exe",
+  "base_python_prefix": "C:\\Users\\local-user\\AppData\\Local\\Programs\\Python\\Python313",
+  "isolated_venv": true,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "versions": {
+    "pip": "25.2",
+    "torch": "2.12.1+cpu",
+    "torchvision": "0.27.1+cpu",
+    "timm": "1.0.32",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "1.33.0",
+    "numpy": "2.5.5",
+    "Pillow": "11.1.0",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "PyYAML": "6.0.3"
+  },
+  "cpu": {
+    "name": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "physical": 8,
+    "logical": 16,
+    "verified_threads": 4
+  },
+  "ram": {
+    "total_bytes": 21270220800,
+    "available_bytes": 10304897024
+  },
+  "disk": {
+    "total_bytes": 429497774080,
+    "free_bytes": 200748150784
+  },
+  "accelerator": {
+    "video_controllers": {
+      "Name": "AMD Radeon 780M Graphics",
+      "DriverVersion": "32.0.13032.11"
+    },
+    "cuda_available": false,
+    "cuda_build": null,
+    "default_device": "cpu"
+  },
+  "runtime_checks": {
+    "torch_matmul_scalar": 64.0,
+    "torchvision_nms_indices": [
+      0
+    ]
+  },
+  "dataset_root": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryStoreDataset-master\\dataset",
+  "dataset_root_has_expected_metadata": true,
+  "weights": {
+    "resnet18": {
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "file": "data\\weights\\resnet18-f37072fd.pth",
+      "bytes": 46830571,
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "published_prefix": "f37072fd"
+    },
+    "deit_tiny": {
+      "url": "https://huggingface.co/timm/deit_tiny_patch16_224.fb_in1k/resolve/80e968688553f219e4a86f940ed945a23709c16f/model.safetensors",
+      "file": "data\\weights\\deit-tiny-fb-in1k.safetensors",
+      "bytes": 22883348,
+      "sha256": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e",
+      "published_prefix": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e"
+    }
+  },
+  "errors": {},
+  "dataset": {
+    "repository": "https://github.com/marcusklasson/GroceryStoreDataset",
+    "commit": "fc80ba90f803d79d0383df52c5a4ac5de99ff6fc",
+    "license": "MIT (repository LICENSE)",
+    "license_sha256": "f43ce58159663a1c903cae5f2b4dfa3cc0e7431cf4406f5b84cd68f312f12e2d",
+    "included": [
+      "LICENSE",
+      "dataset/classes.csv",
+      "dataset/test.txt",
+      "dataset/train.txt",
+      "dataset/val.txt",
+      "dataset/train/",
+      "dataset/val/",
+      "dataset/test/"
+    ],
+    "acquisition": "Existing workstation ZIP, checked against a fresh commit-pinned GitHub ZIP download",
+    "local_archive": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryStoreDataset-master.zip",
+    "local_archive_sha256": "13e7c675ce247c1769d873a622420c5405ac7da8b71510adbd994460f474fd84",
+    "official_archive_url": "https://codeload.github.com/marcusklasson/GroceryStoreDataset/zip/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc",
+    "official_archive_sha256": "f2434611ed5dd472dae830d6c7fbdf4b75dfd1697ba25f1280f0a1d0ce9170b0",
+    "matching_member_sha256_count": 5426,
+    "inventory_sha256": "07b4297da0a2d3e43da588d7dedbf714a3429ece0221116cb8aef8dbec13004b"
+  }
+}

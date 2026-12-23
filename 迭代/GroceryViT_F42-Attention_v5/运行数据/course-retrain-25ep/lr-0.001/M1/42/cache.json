@@ -1,0 +1,88 @@
+{
+  "train": {
+    "metadata": {
+      "manifest_sha256": "da408c59ac6c2961bdf945c91473dc0a427bba469c7342652f3624c9bf21f800",
+      "split": "train",
+      "backbone": "resnet18",
+      "weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "resize": "direct_bilinear_antialias",
+        "color": "exif_transpose_rgb",
+        "scaling": "uint8_div_255"
+      },
+      "feature_dim": 512,
+      "device": "cpu",
+      "dataset_commit": "fc80ba90f803d79d0383df52c5a4ac5de99ff6fc",
+      "subset_sha256": "e740006ce44dcb3f9d70629d225a026c69d5818030f8a7a1285098dcaacd6949",
+      "labels_sha256": "c2098df699c2eaa23814c774586c68497be7d7ac087344ac1976aa3e4122f2d5",
+      "architecture": "resnet18.fc_identity",
+      "format_version": 2,
+      "torch": "2.12.1+cpu",
+      "torchvision": "0.27.1+cpu",
+      "timm": "1.0.32",
+      "pillow": "11.1.0"
+    },
+    "file": "d30d35cba75207b9f375c232e04f14146fa2effa4604d6ed4a4d8f8b5b732dd2.pt",
+    "extract_s": 43.48809099999198,
+    "write_s": 0.033945800008950755,
+    "load_s": 0.047461900001508184,
+    "bytes": 5646817
+  },
+  "val": {
+    "metadata": {
+      "manifest_sha256": "da408c59ac6c2961bdf945c91473dc0a427bba469c7342652f3624c9bf21f800",
+      "split": "val",
+      "backbone": "resnet18",
+      "weight_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "resize": "direct_bilinear_antialias",
+        "color": "exif_transpose_rgb",
+        "scaling": "uint8_div_255"
+      },
+      "feature_dim": 512,
+      "device": "cpu",
+      "dataset_commit": "fc80ba90f803d79d0383df52c5a4ac5de99ff6fc",
+      "subset_sha256": "aeed4008ee68ad1ca48e2b8ab5368ead12bce4999f1c4fa3ba891324e0de8f10",
+      "labels_sha256": "c2098df699c2eaa23814c774586c68497be7d7ac087344ac1976aa3e4122f2d5",
+      "architecture": "resnet18.fc_identity",
+      "format_version": 2,
+      "torch": "2.12.1+cpu",
+      "torchvision": "0.27.1+cpu",
+      "timm": "1.0.32",
+      "pillow": "11.1.0"
+    },
+    "file": "c2c0928055481d352c4206d3263674bfbf314d681feefccb598191db2c918a47.pt",
+    "extract_s": 5.241842200004612,
+    "write_s": 0.007676599998376332,
+    "load_s": 0.03873179999936838,
+    "bytes": 635297
+  }
+}

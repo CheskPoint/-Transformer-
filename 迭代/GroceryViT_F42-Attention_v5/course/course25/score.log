@@ -1,0 +1,8 @@
+F42-Attention web 0.6461538461538462 0.6461538461538462 {'n': 40, 'accepted': 14, 'false_accept': 0.35}
+F42-Attention web 0.6461538461538462 0.6461538461538462 {'n': 40, 'accepted': 14, 'false_accept': 0.35}
+F42-Attention-43 web 0.6076923076923076 0.6153846153846154 {'n': 40, 'accepted': 8, 'false_accept': 0.2}
+F42-Attention web 0.6461538461538462 0.6461538461538462 {'n': 40, 'accepted': 14, 'false_accept': 0.35}
+F42-Attention-44 web 0.6307692307692307 0.6307692307692307 {'n': 40, 'accepted': 32, 'false_accept': 0.8}
+F42-Attention test 0.9291750503018109 0.929979879275654 None
+F42-Attention-43 test 0.9122736418511066 0.9126760563380282 None
+F42-Attention-44 test 0.937625754527163 0.9372233400402414 None

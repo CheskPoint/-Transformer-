@@ -1,0 +1,141 @@
+['ImageID', 'Subset', 'OriginalURL', 'OriginalLandingURL', 'License', 'AuthorProfileURL', 'Author', 'Title', 'OriginalSize', 'OriginalMD5', 'Thumbnail300KURL', 'Rotation']
+Counter({'Lemon': 39, 'Grape': 39, 'Cucumber': 35, 'Strawberry': 34, 'Orange': 34, 'Carrot': 31, 'Cabbage': 30, 'Bell pepper': 29, 'Watermelon': 26, 'Grapefruit': 25, 'Zucchini': 22, 'Pineapple': 21, 'Peach': 20, 'Broccoli': 18, 'Banana': 16, 'Pear': 13, 'Pomegranate': 10, 'Mango': 4})
+['004a9ec75eca5910', 'validation', 'https://farm1.staticflickr.com/4119/4740682415_b5edde5981_o.jpg', 'https://www.flickr.com/photos/lindatrawnik/4740682415', 'https://creativecommons.org/licenses/by/2.0/', 'https://www.flickr.com/people/lindatrawnik/', 'kinwart', 'Cukes in the bucket', '151132', 'Bti8SSaGxeqwMcLYUPB3LQ==', 'https://c5.staticflickr.com/5/4119/4740682415_f4e20cbfab_z.jpg', '0.0']
+oi05264f0b15ef6573 Zucchini
+oi06047edced02a386 Mango
+oi08cd15d3912ca157 Orange
+oi09799439aacbb806 Broccoli
+oi0baea327f06f8afb Orange
+oi0d6db81d71062441 Lemon
+oi0dede6be1db1e43d Carrot
+oi15286e30b1ac69f1 Bell pepper
+oi177e58633fa58c59 Bell pepper
+oi198ad762fa342e38 Broccoli
+oi1b9eedb6cb97956d Cabbage
+oi1caf078c6f6cbfed Carrot
+oi1e8a39add490c98c Strawberry
+oi1f694f86fefb5061 Cabbage
+oi204018b7889eb826 Broccoli
+oi32bd80d38fc5b085 Orange
+oi3441aa8c50df6992 Cucumber
+oi356b1b9ddd7e3b22 Banana
+oi36c3fee998686f2f Bell pepper
+oi38d3eb00e52365e5 Peach
+oi3c47349cca9f3fb2 Pineapple
+oi4163d30eba358af1 Lemon
+oi4848b0ca6809c2a8 Bell pepper
+oi4d239fcf45c54085 Zucchini
+oi4d5ece82dead5c1a Zucchini
+oi500d6cdc7e8fb3e1 Orange
+oi50d4e952a6d78e50 Bell pepper
+oi5114fa78f9690a64 Carrot
+oi5b78c9ffb1961209 Peach
+oi5ce4d7ca15f2bb3a Banana
+oi5d77807dcab2d7a8 Bell pepper
+oi5d89f7273f94eb32 Orange
+oi60e4418cf6ec5631 Lemon
+oi630f555eaf4e0325 Cabbage
+oi65c2280668db3f33 Orange
+oi66b34879b1e95bac Zucchini
+oi7bee5757d71ab859 Strawberry
+oi8618d12bef849fce Cucumber
+oi8866cb2b1797c203 Cabbage
+oi9004dc79a9f579a1 Watermelon
+oi90086f2527a9421f Zucchini
+oi9c24df5eddbac91d Cabbage
+oi9f0be7ecf55bba30 Bell pepper
+oia0c7bb3a01ecc4b9 Orange
+oia0edc4bad97b2137 Cabbage
+oia70275d426badec1 Orange
+oiad6a6e8ba835720b Carrot
+oib06a12bf2e0429df Carrot
+oibaed270155f40552 Peach
+oibbb4a411c275f953 Bell pepper
+oibcd0632fe5373e9a Carrot
+oibe74ae485bd43e73 Bell pepper
+oibf51df396cb12f55 Mango
+oic0b6756c4b0bb5d7 Cabbage
+oic4e35ab4696e6f4f Cabbage
+oic76492c4b4a52985 Orange
+oic88336b5bc303214 Peach
+oid0bddc66d7903f1c Cabbage
+oida3235cd7afa51f7 Banana
+oide56f0f451dc1e23 Zucchini
+oie0be14f0681f4b39 Strawberry
+oie38665f0b813b50e Zucchini
+oie54d348d2cd7a48e Lemon
+oie9e05989620d30b4 Strawberry
+oiee7ff4bfa9f50349 Grape
+oif78264490eb42368 Pineapple
+oif7d38d020f1135bb Cucumber
+oi80900820a16a044c Carrot
+oiccbc71cc27d6a885 Carrot
+oi8ef5eeba1df75cc2 Pineapple
+oic8d48f5bed00e0f0 Bell pepper
+oi42498a88ba8df18e Peach
+oi1524a2879e7a1290 Peach
+oi53737b934851332b Banana
+oi7986a227e8b444fd Zucchini
+oi2f3ca39a2d05d4b2 Strawberry
+oi90fcd4642c308e3a Bell pepper
+oi89764bb48f10d4ae Grape
+oi505519be2cec5a38 Lemon
+oi3145353afb7c7dda Lemon
+oiccb78a4848b63f0d Watermelon
+oi758d529a0b5f5f38 Cucumber
+oia2e19beea151cc26 Strawberry
+oib86de5be0f0a0d21 Banana
+oi9911a594eeef0a66 Grape
+oia16f4409aa46faa2 Carrot
+oi5c2648a41a9e8de2 Banana
+oia4f0672e00d1b780 Grape
+oid3d55ad9cb8721f4 Strawberry
+oifffc2f36b181a4fb Pomegranate
+oi41a467354e774e2b Pineapple
+oi70b99d1f15693b0e Bell pepper
+oi1a64ceaa916530f1 Watermelon
+oi27d4b3f273ee822d Banana
+oif60a6c3b0360d3a3 Broccoli
+oi819cd5c367e55d96 Zucchini
+oi5e872a4a350301f5 Grape
+oi1166b9acbbb80436 Cucumber
+oi18fc2c17549db0b3 Cucumber
+oia2e15f6c7a2edc83 Watermelon
+oide03f770cd9c2f08 Banana
+oi404078cf12c76d2d Peach
+oi4d1e8704fa4bc4e5 Bell pepper
+oi8087e2ef3f19aaf6 Lemon
+oi8827ed44a6f8e5cb Pomegranate
+oi3cf4c3c443c0974f Watermelon
+oi1430af302cc92304 Lemon
+oic8b225d88dd64bcf Watermelon
+oidd5dc2bd6c643324 Watermelon
+oiae6ca103ccb16327 Broccoli
+oi84af10bd3659e63e Strawberry
+oi3b86a77cb70f180d Banana
+oi66628a0eee9deb75 Grape
+oi8a76b44fd8624270 Lemon
+oi004a9ec75eca5910 Cucumber
+oi8f9ef61f06d59f5c Watermelon
+oi3873e5141344bdea Cucumber
+oieeb3ee6c3b12de5d Peach
+oi72d3036ac5316c0f Pineapple
+oic74f7e84ee000c3d Pineapple
+oi3be92d63c367fbac Pineapple
+oi715c45790f79b5f8 Cucumber
+oi5cd4ba69c5e7e902 Pomegranate
+oi53e87587bbc62a7a Pomegranate
+oia873dea163733074 Watermelon
+oi3c973c21ab2e05e9 Bell pepper
+oi9f844386435dcaa3 Pomegranate
+oi792b04d9fcbdc030 Bell pepper
+oi93a65ad209801d34 Peach
+oic3241e09dac30d65 Mango
+oi099bf27e8fc86ec3 Pomegranate
+oid6f8c73cc6fe14f1 Pineapple
+oied00e1ad397a569e Pineapple
+oi0d6bec13c9124170 Pomegranate
+oibf0bd3cd3378b661 Pomegranate
+oib2fef7eca1352b4a Pomegranate
+oie38a9898bf52276d Mango
+Counter({'Bell pepper': 15, 'Zucchini': 9, 'Orange': 9, 'Broccoli': 9, 'Lemon': 9, 'Carrot': 9, 'Cabbage': 9, 'Strawberry': 9, 'Cucumber': 9, 'Banana': 9, 'Peach': 9, 'Pineapple': 9, 'Watermelon': 9, 'Grape': 9, 'Pomegranate': 9, 'Mango': 4})

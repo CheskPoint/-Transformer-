@@ -1,0 +1,9 @@
+{
+  "torch": "2.12.1+cpu",
+  "python": "3.13.9",
+  "device": "cpu",
+  "threads": 4,
+  "prefix": 1,
+  "dim": 192,
+  "features": 384
+}

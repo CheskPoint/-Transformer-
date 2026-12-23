@@ -1,0 +1,61 @@
+{
+  "cache": "bfb39e020682f598ffa0e7828bd0267845fd3505b984a85a3b6a0659de32df25",
+  "config": "1b8edda52085f8567a1c51879b590af32c20f0c7ab0996e2e3f2e0fe01b8119e",
+  "head": "79e9becf83acac245e1e1d512ba4a1ecfbd08965c3d83473e3ba46ff0256ddac",
+  "rules": {
+    "raw": {
+      "temperature": [
+        1.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.6,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 2.0,
+          "tc": 2.0,
+          "feasible": false
+        }
+      }
+    },
+    "fixed": {
+      "temperature": [
+        2.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 2.0,
+          "tc": 2.0,
+          "feasible": false
+        }
+      }
+    },
+    "grid": {
+      "temperature": [
+        3.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 2.0,
+          "tc": 2.0,
+          "feasible": false
+        }
+      }
+    }
+  }
+}

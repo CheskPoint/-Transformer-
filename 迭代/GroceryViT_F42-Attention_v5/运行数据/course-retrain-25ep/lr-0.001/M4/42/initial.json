@@ -1,0 +1,20 @@
+{
+  "fine": "688fd50d26b2db3012f9d08c66d616bf25047e75b92f22c87f6bbaf459ba8da5",
+  "backbone": "312971a8ba07a912582d3dbc800897fdc102baaa67c16ebfd71877b1a5b84fe8",
+  "trainable": [
+    "blocks.11.norm1.weight",
+    "blocks.11.norm1.bias",
+    "blocks.11.attn.qkv.weight",
+    "blocks.11.attn.qkv.bias",
+    "blocks.11.attn.proj.weight",
+    "blocks.11.attn.proj.bias",
+    "blocks.11.norm2.weight",
+    "blocks.11.norm2.bias",
+    "blocks.11.mlp.fc1.weight",
+    "blocks.11.mlp.fc1.bias",
+    "blocks.11.mlp.fc2.weight",
+    "blocks.11.mlp.fc2.bias",
+    "norm.weight",
+    "norm.bias"
+  ]
+}

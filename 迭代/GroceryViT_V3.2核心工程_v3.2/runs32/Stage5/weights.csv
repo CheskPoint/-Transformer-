@@ -1,0 +1,8 @@
+﻿model,seed,primary,fine_temp,coarse_temp,dev_grid_fine,tf,tc,alpha,weight,sha256,expert,expert_sha256
+F42,42,fixed,2,1,2.0,0.98,0.4,,..\GroceryViT_V3\runs\GLH-DINOv2-F42\best.pt,51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093,,
+SingleAttention,42,fixed,2,1,3.0,0.98,0.4,,runs32\Stage4_Formal\42\SingleAttention\best_head.pt,d3d19983c61962371c221423c1520378fa2411f3df86857e94914bdd25ad77eb,,
+SingleAttention+Melon,42,fixed,2,1,2.0,0.98,0.4,1.0,runs32\Stage4_Formal\42\SingleAttention\best_head.pt,d3d19983c61962371c221423c1520378fa2411f3df86857e94914bdd25ad77eb,runs32\Stage4_Formal\42\Experts-SingleAttention\Melon.pt,8a0627cb8ee1d9bf543f8e20e93f6e39febf05708a28d5a4860b466988c4bb79
+SingleAttention,43,fixed,2,1,3.0,0.98,0.4,,runs32\Stage4_Formal\43\SingleAttention\best_head.pt,79e9becf83acac245e1e1d512ba4a1ecfbd08965c3d83473e3ba46ff0256ddac,,
+SingleAttention+Melon,43,fixed,2,1,2.0,0.98,0.4,1.0,runs32\Stage4_Formal\43\SingleAttention\best_head.pt,79e9becf83acac245e1e1d512ba4a1ecfbd08965c3d83473e3ba46ff0256ddac,runs32\Stage4_Formal\43\Experts-SingleAttention\Melon.pt,897f28c40b54f395d87ca51c60639575429371762acaf5240a9237629cb2d351
+SingleAttention,44,fixed,2,1,3.0,0.98,0.4,,runs32\Stage4_Formal\44\SingleAttention\best_head.pt,607b7f4922ed8e0bfd09b121790fc309501729ab2f8f53f72c097e38d9aa6475,,
+SingleAttention+Melon,44,fixed,2,1,2.0,0.98,0.4,1.0,runs32\Stage4_Formal\44\SingleAttention\best_head.pt,607b7f4922ed8e0bfd09b121790fc309501729ab2f8f53f72c097e38d9aa6475,runs32\Stage4_Formal\44\Experts-SingleAttention\Melon.pt,8abbff81e20fcd8624eed4759d70efa7c10b8aa6476eab13ee5ca8283e995cfa

@@ -1,0 +1,2 @@
+epoch,train_seconds,train_batches,train_sampled_rss,train_loss,train_accuracy,val_seconds,val_batches,val_sampled_rss,val_loss,val_accuracy
+1,2.9269796000007773,11,673034240,6.96994318196803,0.018518518518518517,0.8648092999937944,4,674881536,6.51287473042806,0.0

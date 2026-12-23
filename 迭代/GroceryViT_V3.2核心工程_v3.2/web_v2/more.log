@@ -1,0 +1,35 @@
+['ImageID', 'Subset', 'OriginalURL', 'OriginalLandingURL', 'License', 'AuthorProfileURL', 'Author', 'Title', 'OriginalSize', 'OriginalMD5', 'Thumbnail300KURL', 'Rotation']
+Counter({'Lemon': 39, 'Grape': 39, 'Cucumber': 35, 'Strawberry': 34, 'Orange': 34, 'Carrot': 31, 'Cabbage': 30, 'Bell pepper': 29, 'Watermelon': 26, 'Grapefruit': 25, 'Zucchini': 22, 'Pineapple': 21, 'Peach': 20, 'Broccoli': 18, 'Banana': 16, 'Pear': 13, 'Pomegranate': 10, 'Mango': 4})
+['004a9ec75eca5910', 'validation', 'https://farm1.staticflickr.com/4119/4740682415_b5edde5981_o.jpg', 'https://www.flickr.com/photos/lindatrawnik/4740682415', 'https://creativecommons.org/licenses/by/2.0/', 'https://www.flickr.com/people/lindatrawnik/', 'kinwart', 'Cukes in the bucket', '151132', 'Bti8SSaGxeqwMcLYUPB3LQ==', 'https://c5.staticflickr.com/5/4119/4740682415_f4e20cbfab_z.jpg', '0.0']
+oi84af10bd3659e63e Strawberry
+oi66628a0eee9deb75 Grape
+oi77683772e1c3b3af Broccoli
+oifd00bb121229c236 Grape
+oidc03f95d4181a134 Broccoli
+oi57040d8500039689 Broccoli
+oi2d7556bbcf672d3c Grape
+oi1fb3ba5860c47a97 Broccoli
+oi6becea12e18ef7cc Grape
+oi525f32c72e3ecebc Broccoli
+oi05638e7a217750c5 Strawberry
+oi866220057ae71f7c Grape
+oif5476da28ed4753d Grape
+oic332c8b3544fcc31 Grape
+oi27dcd544fbd8fbc2 Strawberry
+oi7562a43f192ef66c Strawberry
+oi4ac0687764ff6b0e Grape
+oi1c2ef7f3b812aa11 Grape
+oif8ffb31fabd6de76 Grape
+oi2efd7b446d41cc93 Grape
+oifdf24f16a30699be Strawberry
+oi8a5750f480cd41b0 Strawberry
+oi3802c7501243b4a9 Broccoli
+oi95285b98d8f7ed09 Strawberry
+oi0ab050b51e78acdb Strawberry
+oi9b062965b773d927 Strawberry
+oi2a64768abd5a9c65 Broccoli
+oic19ff6aa8fb8427d Broccoli
+oi04e45a329032c784 Broccoli
+oid1d61f08ef8a2186 Broccoli
+oi59aeea2e6faef44f Broccoli
+Counter({'Broccoli': 16, 'Strawberry': 16, 'Grape': 16})

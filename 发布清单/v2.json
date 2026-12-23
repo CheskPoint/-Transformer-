@@ -1,0 +1,117 @@
+{
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/best.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "c8dd21bf8daa7a8daa9564e5573ed50ab54f0aefe81098f03b05850650a7f898",
+  22248806
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/last.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "5347d8e553dc39476f4aed93b5cf3490a3589d40e5573f4652103725559f0928",
+  22248806
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/manifest.json": [
+  "GroceryViT-v2-data-01.zip",
+  "fb785c70683a382994182b5382199f5882ec70f3203f00afce0e3d0a77b326bb",
+  1623433
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/threshold_search.json": [
+  "GroceryViT-v2-data-01.zip",
+  "bec53f5f2d596dfb6608041aee9711e187bc8820468fd71a083e498867651146",
+  25624
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/val_logits.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "aa2562bd9673a2006bc521b727f189414a5258e12c02e6dac73a5f3cdad53582",
+  195003
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/val_metrics.json": [
+  "GroceryViT-v2-data-01.zip",
+  "d9fbf6f27efa9d34d4b20c3c96c0ccc34ea5ab9f86f7d1f8128ca4fb4513cf5e",
+  242932
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/test/coarse_confusion.png": [
+  "GroceryViT-v2-data-01.zip",
+  "2a4e693c788e2d1cf220cb6a1a97324046541e575d09e5bc9005f8360096307c",
+  31721
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/test/fine_confusion.png": [
+  "GroceryViT-v2-data-01.zip",
+  "39f0ef2b35f6d469466b96f7904e496723ee9db0208746e66462e67c7898106b",
+  34441
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/test/metrics.json": [
+  "GroceryViT-v2-data-01.zip",
+  "327d4adf2cf2e647314918d33f338e51d6ce47cb0c0d8c3cd4468b0f61db3058",
+  243584
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/test/predictions.csv": [
+  "GroceryViT-v2-data-01.zip",
+  "71a9302824e8a484dffb0e03e46dbf955561e3c995bd0af3132bccfe03b402f5",
+  574989
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/hier42/test/predictions.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "5b64ce6cac9321090006154cecfca42c5ef7892edad2a0aed124338bc9181937",
+  2856325
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke/best.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "71ed5adc06d44ad80c81a28f205997bc0e9b12464601bea4e9ad57e618c95d52",
+  22248806
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke/last.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "a08a4fe15eff4c1c3aea627a0c64e5ffb4f090266cd8e7fad6817be9ccc3601f",
+  22248806
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke/manifest.json": [
+  "GroceryViT-v2-data-01.zip",
+  "fb785c70683a382994182b5382199f5882ec70f3203f00afce0e3d0a77b326bb",
+  1623433
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke/threshold_search.json": [
+  "GroceryViT-v2-data-01.zip",
+  "4ae64bc94865491695aa9a352b0c3e2858e46d84375a192ccb108af6f6bd462e",
+  25406
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke/val_logits.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "3266c55077e56bf3cde23f4e6c703ffed427f6f9968cba2075b69ccd9378f5be",
+  195003
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke/val_metrics.json": [
+  "GroceryViT-v2-data-01.zip",
+  "c8adbb5adebaf70d12f027d185400c5ef7f75919fc5f0ed11f41dabcbc1e1a49",
+  242930
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke_v2/best.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "71ed5adc06d44ad80c81a28f205997bc0e9b12464601bea4e9ad57e618c95d52",
+  22248806
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke_v2/last.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "a08a4fe15eff4c1c3aea627a0c64e5ffb4f090266cd8e7fad6817be9ccc3601f",
+  22248806
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke_v2/manifest.json": [
+  "GroceryViT-v2-data-01.zip",
+  "fb785c70683a382994182b5382199f5882ec70f3203f00afce0e3d0a77b326bb",
+  1623433
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke_v2/threshold_search.json": [
+  "GroceryViT-v2-data-01.zip",
+  "4ae64bc94865491695aa9a352b0c3e2858e46d84375a192ccb108af6f6bd462e",
+  25406
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke_v2/val_logits.pt": [
+  "GroceryViT-v2-data-01.zip",
+  "3266c55077e56bf3cde23f4e6c703ffed427f6f9968cba2075b69ccd9378f5be",
+  195003
+ ],
+ "迭代/GroceryViT_独立重训练_v2/runs/smoke_v2/val_metrics.json": [
+  "GroceryViT-v2-data-01.zip",
+  "c8adbb5adebaf70d12f027d185400c5ef7f75919fc5f0ed11f41dabcbc1e1a49",
+  242930
+ ]
+}

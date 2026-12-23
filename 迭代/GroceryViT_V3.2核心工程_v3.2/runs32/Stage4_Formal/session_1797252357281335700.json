@@ -1,0 +1,11 @@
+{
+  "seed": [
+    43,
+    44
+  ],
+  "models": [
+    "Experts-SingleAttention"
+  ],
+  "prepare_s": 4.199307300004875,
+  "cache_check_s": 7.533433300006436
+}

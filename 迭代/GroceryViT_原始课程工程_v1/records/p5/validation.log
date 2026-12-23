@@ -1,0 +1,9 @@
+Validation checks: 4665 candidates, 75 choices, 21 temperatures
+Max absolute NLL gradient in inverse temperature: 2.066819162014764e-06
+Feasible selections by strategy (S0 exempt)
+strategy
+S1    4
+S2    3
+S3    3
+S4    7
+Name: met, dtype: object

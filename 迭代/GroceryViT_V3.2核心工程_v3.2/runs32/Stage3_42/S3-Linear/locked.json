@@ -1,0 +1,63 @@
+{
+  "f42": "51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093",
+  "manifest": "4593f88c09b9fbee44e125df9a4a7bce9d0bf2fc0e08fe7c7ea56d3aed0b8014",
+  "config": "1754c1ce0e7e5fd6d9883347846643b7d783ce10e2007b5b38ae19995cd2144b",
+  "head": "dd2dbc2f8d2ad5e0d27667fe5462ac11160bed485adba4c45649c26b68f49cb2",
+  "rules": {
+    "raw": {
+      "temperature": [
+        1.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 2.0,
+          "tc": 2.0,
+          "feasible": false
+        }
+      }
+    },
+    "fixed": {
+      "temperature": [
+        2.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 0.98,
+          "tc": 0.6,
+          "feasible": true
+        }
+      }
+    },
+    "grid": {
+      "temperature": [
+        2.0,
+        1.0
+      ],
+      "rules": {
+        "base": {
+          "tf": 0.98,
+          "tc": 0.4,
+          "feasible": true
+        },
+        "utility2": {
+          "tf": 0.98,
+          "tc": 0.6,
+          "feasible": true
+        }
+      }
+    }
+  },
+  "name": "Linear"
+}

@@ -1,0 +1,46 @@
+{
+  "checkpoint_sha256": "d066a520237aa1e8b73efdfd2197f6f49f0ffb8e4495fff650c61cbcc013a976",
+  "config_sha256": "4e5f49de10c1f0f8cd9b4aa3fe880209ce8af43b136e21f6467f20eb649ff6e3",
+  "temperatures": [
+    2.0,
+    1.0
+  ],
+  "fine_threshold": 0.8,
+  "coarse_threshold": 0.85,
+  "validation_target_met": true,
+  "validation_stats": {
+    "tf": 0.8,
+    "tc": 0.85,
+    "n": 296,
+    "fine_n": 187,
+    "coarse_n": 74,
+    "coarse_correct_coverage": 0.24662162162162163,
+    "fine_output_coverage": 0.6317567567567568,
+    "reject_rate": 0.11824324324324324,
+    "selective_accuracy": 0.9540229885057471,
+    "reject_n": 35,
+    "fine_acc": 0.9411764705882353,
+    "fine_correct_coverage": 0.5945945945945946,
+    "coarse_acc": 0.9864864864864865,
+    "coverage": 0.8817567567567568,
+    "wrong_rate": 0.04054054054054054,
+    "selective_error": 0.04597701149425287,
+    "correct_output_rate": 0.8412162162162162,
+    "consistency": 0.9898648858070374,
+    "fine_ci95": [
+      0.8977512194762759,
+      0.9668401484435067
+    ],
+    "coarse_ci95": [
+      0.9273446957024044,
+      0.9976105981250607
+    ],
+    "utility": 0.5962837837837839,
+    "feasible": true
+  },
+  "calibration_split": "val",
+  "bank_sha256": null,
+  "logits_sha256": "18370443e562420c13422c161b9407eb80fc71d48ac019d6391f839412cbed52",
+  "model_bytes": 88612984,
+  "policy": "single_view"
+}

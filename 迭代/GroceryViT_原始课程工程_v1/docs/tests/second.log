@@ -1,0 +1,95 @@
+screen home
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from scripts.vision_browser import *;run(BASE/'storage/e2e-001403')
+                                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\local-user\Desktop\课程实践\GroceryViT\scripts\vision_browser.py", line 46, in run
+    expect(btn('收藏商品')).to_be_visible()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\local-user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 14844, in to_be_visible
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.to_be_visible(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            timeout=to_milliseconds(timeout), visible=visible
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\local-user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\local-user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\assertions.py", line 869, in to_be_visible
+    await self._expect_impl(
+    ...<5 lines>...
+    )
+  File "C:\Users\local-user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\assertions.py", line 122, in _expect_impl
+    _record_soft_or_raise(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        AssertionError(
+        ^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        self._is_soft,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\local-user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_assertions.py", line 50, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to be visible
+Actual value: None
+Error: element(s) not found 
+Call log:
+  - Expect "to_be_visible" get_by_role("button", name="收藏商品", exact=True) with timeout 5000ms
+  - waiting for get_by_role("button", name="收藏商品", exact=True)
+
+Aria snapshot:
+- link "跳到正文":
+  - /url: "#content"
+- banner:
+  - link "识物 Grocery Vision":
+    - /url: "#/"
+    - img
+    - text: 识物 Grocery Vision
+  - navigation:
+    - link "首页":
+      - /url: "#/"
+    - link "识别":
+      - /url: "#/scan"
+    - link "图鉴":
+      - /url: "#/atlas"
+    - link "足迹":
+      - /url: "#/journal"
+    - link "收藏":
+      - /url: "#/stars"
+    - link "研究室":
+      - /url: "#/study"
+  - link "简易模式":
+    - /url: "#/easy"
+  - link "设置":
+    - /url: "#/settings"
+- main:
+  - link "返回图鉴":
+    - /url: "#/atlas"
+  - img "金冠苹果插画"
+  - link "苹果 · Apple":
+    - /url: "#/atlas?group=0"
+  - heading "金冠苹果" [level=1]
+  - paragraph: Golden-Delicious
+  - paragraph: 图鉴收录的细分类别。插画用于辨认类别，实际包装与颜色可能不同。
+  - link "去识别":
+    - /url: "#/scan"
+  - button "取消收藏" [pressed]
+  - link "相关预测":
+    - /url: "#/journal?product=0"
+  - heading "同类商品" [level=2]
+  - link "澳洲青苹果":
+    - /url: "#/atlas/1"
+  - link "粉红佳人苹果":
+    - /url: "#/atlas/2"
+  - link "红蛇果":
+    - /url: "#/atlas/3"
+  - link "皇家嘎啦苹果":
+    - /url: "#/atlas/4"
+- status: "Error: 请求过大或长度无效"
+- contentinfo: 识物 · Grocery Vision 本机处理 · 结果仅供参考

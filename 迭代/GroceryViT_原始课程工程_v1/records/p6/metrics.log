@@ -1,0 +1,13 @@
+Clean 15 runs
+Brightness-Low 15 runs
+Brightness-High 15 runs
+Blur-Light 15 runs
+Blur-Strong 15 runs
+Occlusion-Light 15 runs
+Occlusion-Strong 15 runs
+classification 210
+classes 13020
+strategies 525
+confusions 59850
+changes 210
+transitions 105

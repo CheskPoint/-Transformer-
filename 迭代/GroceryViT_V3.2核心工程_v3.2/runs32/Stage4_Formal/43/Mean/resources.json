@@ -1,0 +1,10 @@
+{
+  "elapsed_s": 18.490437999993446,
+  "read_s": 0.8032547992916079,
+  "logical_bytes": 265961472,
+  "peak_rss_sampled": 666157056,
+  "peak_process": 666222592,
+  "cache_key": "bfb39e020682f598ffa0e7828bd0267845fd3505b984a85a3b6a0659de32df25",
+  "base": null,
+  "backbone_calls": 0
+}

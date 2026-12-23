@@ -1,0 +1,11 @@
+{
+  "wall_s": 19.742582100006985,
+  "cache_bytes": 3173215237,
+  "backbone_calls": 0,
+  "trainable": 459520,
+  "total_parameters": 22550315,
+  "fit_wall_s": 17.35401959999581,
+  "best_epoch": 11,
+  "epochs": 16,
+  "val_inference_s": 0.012304200005019084
+}

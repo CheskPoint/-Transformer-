@@ -1,0 +1,34 @@
+[
+  {
+    "tf": 0.8,
+    "tc": 0.3,
+    "coverage": 1.0,
+    "selective_error": 0.14189189189189189,
+    "fine_correct_coverage": 0.6013513513513513,
+    "feasible": false
+  },
+  {
+    "tf": 0.8,
+    "tc": 0.4,
+    "coverage": 0.9763513513513513,
+    "selective_error": 0.12802768166089964,
+    "fine_correct_coverage": 0.6013513513513513,
+    "feasible": false
+  },
+  {
+    "tf": 0.8,
+    "tc": 0.6,
+    "coverage": 0.972972972972973,
+    "selective_error": 0.125,
+    "fine_correct_coverage": 0.6013513513513513,
+    "feasible": false
+  },
+  {
+    "tf": 0.8,
+    "tc": 0.7,
+    "coverage": 0.8851351351351351,
+    "selective_error": 0.09541984732824428,
+    "fine_correct_coverage": 0.6013513513513513,
+    "feasible": false
+  }
+]

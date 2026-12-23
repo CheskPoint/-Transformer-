@@ -1,0 +1,3724 @@
+[
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Avocado/Avocado_003.jpg",
+  "truth": "Avocado",
+  "parent": "Avocado",
+  "pred": [
+   [
+    "F42",
+    "Lime",
+    "0.7408006936229494"
+   ],
+   [
+    "SA · 42",
+    "Lime",
+    "0.7408006936229494"
+   ],
+   [
+    "SA + Melon · 42",
+    "Lime",
+    "0.7408006936229494"
+   ],
+   [
+    "SA · 43",
+    "Lime",
+    "0.7408006936229494"
+   ],
+   [
+    "SA + Melon · 43",
+    "Lime",
+    "0.7408006936229494"
+   ],
+   [
+    "SA · 44",
+    "Lime",
+    "0.7408006936229494"
+   ],
+   [
+    "SA + Melon · 44",
+    "Lime",
+    "0.7408006936229494"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Avocado/Avocado_004.jpg",
+  "truth": "Avocado",
+  "parent": "Avocado",
+  "pred": [
+   [
+    "F42",
+    "Lime",
+    "0.8570355977620115"
+   ],
+   [
+    "SA · 42",
+    "Lime",
+    "0.8570355977620115"
+   ],
+   [
+    "SA + Melon · 42",
+    "Lime",
+    "0.8570355977620115"
+   ],
+   [
+    "SA · 43",
+    "Lime",
+    "0.8570355977620115"
+   ],
+   [
+    "SA + Melon · 43",
+    "Lime",
+    "0.8570355977620115"
+   ],
+   [
+    "SA · 44",
+    "Lime",
+    "0.8570355977620115"
+   ],
+   [
+    "SA + Melon · 44",
+    "Lime",
+    "0.8570355977620115"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Mango/Mango_002.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Golden-Delicious",
+    "0.7565256084542759"
+   ],
+   [
+    "SA · 42",
+    "Golden-Delicious",
+    "0.7802867025731522"
+   ],
+   [
+    "SA + Melon · 42",
+    "Golden-Delicious",
+    "0.9221522532566454"
+   ],
+   [
+    "SA · 43",
+    "Golden-Delicious",
+    "0.921187331485778"
+   ],
+   [
+    "SA + Melon · 43",
+    "Golden-Delicious",
+    "0.9839232601959776"
+   ],
+   [
+    "SA · 44",
+    "Golden-Delicious",
+    "0.5698814225541059"
+   ],
+   [
+    "SA + Melon · 44",
+    "Golden-Delicious",
+    "0.71702862730449"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Cantaloupe/Cantaloupe_001.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.9656846166547887"
+   ],
+   [
+    "SA · 42",
+    "Galia-Melon",
+    "0.7621044445229698"
+   ],
+   [
+    "SA + Melon · 42",
+    "Galia-Melon",
+    "0.5594695547017926"
+   ],
+   [
+    "SA · 43",
+    "Galia-Melon",
+    "0.9964851341641565"
+   ],
+   [
+    "SA + Melon · 43",
+    "Galia-Melon",
+    "0.7038641783144426"
+   ],
+   [
+    "SA · 44",
+    "Galia-Melon",
+    "0.9415469828673919"
+   ],
+   [
+    "SA + Melon · 44",
+    "Galia-Melon",
+    "0.5945383220597333"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Cantaloupe/Cantaloupe_002.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.9921650053455028"
+   ],
+   [
+    "SA · 42",
+    "Galia-Melon",
+    "0.8964243441556017"
+   ],
+   [
+    "SA + Melon · 42",
+    "Galia-Melon",
+    "0.6468099332732085"
+   ],
+   [
+    "SA · 43",
+    "Galia-Melon",
+    "0.9962999014870108"
+   ],
+   [
+    "SA + Melon · 43",
+    "Galia-Melon",
+    "0.7199009849494593"
+   ],
+   [
+    "SA · 44",
+    "Galia-Melon",
+    "0.9761293720946497"
+   ],
+   [
+    "SA + Melon · 44",
+    "Galia-Melon",
+    "0.6708986645209754"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Cantaloupe/Cantaloupe_003.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.9406565540867905"
+   ],
+   [
+    "SA · 42",
+    "Galia-Melon",
+    "0.6011027582375907"
+   ],
+   [
+    "SA + Melon · 42",
+    "Galia-Melon",
+    "0.5067303989823542"
+   ],
+   [
+    "SA · 43",
+    "Galia-Melon",
+    "0.9942543592523495"
+   ],
+   [
+    "SA + Melon · 43",
+    "Galia-Melon",
+    "0.7176203233348664"
+   ],
+   [
+    "SA · 44",
+    "Galia-Melon",
+    "0.9173739488118874"
+   ],
+   [
+    "SA + Melon · 44",
+    "Galia-Melon",
+    "0.5681428252530927"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Cantaloupe/Cantaloupe_004.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.996089886236632"
+   ],
+   [
+    "SA · 42",
+    "Galia-Melon",
+    "0.9298789121179816"
+   ],
+   [
+    "SA + Melon · 42",
+    "Galia-Melon",
+    "0.6542351895743348"
+   ],
+   [
+    "SA · 43",
+    "Galia-Melon",
+    "0.9982497878285674"
+   ],
+   [
+    "SA + Melon · 43",
+    "Galia-Melon",
+    "0.7694241490261156"
+   ],
+   [
+    "SA · 44",
+    "Galia-Melon",
+    "0.9821659227201157"
+   ],
+   [
+    "SA + Melon · 44",
+    "Galia-Melon",
+    "0.6490480141960668"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Cantaloupe/Cantaloupe_005.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.9776334403190505"
+   ],
+   [
+    "SA · 42",
+    "Galia-Melon",
+    "0.7951379377773643"
+   ],
+   [
+    "SA + Melon · 42",
+    "Galia-Melon",
+    "0.5949721692272512"
+   ],
+   [
+    "SA · 43",
+    "Galia-Melon",
+    "0.9987435453074384"
+   ],
+   [
+    "SA + Melon · 43",
+    "Galia-Melon",
+    "0.7746005856901409"
+   ],
+   [
+    "SA · 44",
+    "Galia-Melon",
+    "0.9069768504985328"
+   ],
+   [
+    "SA + Melon · 44",
+    "Galia-Melon",
+    "0.5902532782546931"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Cantaloupe/Cantaloupe_006.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.9981864055124332"
+   ],
+   [
+    "SA · 42",
+    "Galia-Melon",
+    "0.9578013175212077"
+   ],
+   [
+    "SA + Melon · 42",
+    "Galia-Melon",
+    "0.7065905193993063"
+   ],
+   [
+    "SA · 43",
+    "Galia-Melon",
+    "0.9988481844398509"
+   ],
+   [
+    "SA + Melon · 43",
+    "Galia-Melon",
+    "0.804987522542687"
+   ],
+   [
+    "SA · 44",
+    "Galia-Melon",
+    "0.9931255147477327"
+   ],
+   [
+    "SA + Melon · 44",
+    "Galia-Melon",
+    "0.7259917001199008"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Galia-Melon/Galia-Melon_002.jpg",
+  "truth": "Galia-Melon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Kiwi",
+    "0.6455287272572291"
+   ],
+   [
+    "SA · 42",
+    "Kiwi",
+    "0.6455287272572291"
+   ],
+   [
+    "SA + Melon · 42",
+    "Kiwi",
+    "0.6455287272572291"
+   ],
+   [
+    "SA · 43",
+    "Kiwi",
+    "0.6455287272572291"
+   ],
+   [
+    "SA + Melon · 43",
+    "Kiwi",
+    "0.6455287272572291"
+   ],
+   [
+    "SA · 44",
+    "Kiwi",
+    "0.6455287272572291"
+   ],
+   [
+    "SA + Melon · 44",
+    "Kiwi",
+    "0.6455287272572291"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_001.jpg",
+  "truth": "Honeydew-Melon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Watermelon",
+    "0.7032860776760341"
+   ],
+   [
+    "SA · 42",
+    "Watermelon",
+    "0.8759898338476979"
+   ],
+   [
+    "SA + Melon · 42",
+    "Watermelon",
+    "0.5522182929318838"
+   ],
+   [
+    "SA · 43",
+    "Watermelon",
+    "0.8715790501742484"
+   ],
+   [
+    "SA + Melon · 43",
+    "Watermelon",
+    "0.5752917825058305"
+   ],
+   [
+    "SA · 44",
+    "Watermelon",
+    "0.7344125512037903"
+   ],
+   [
+    "SA + Melon · 44",
+    "Watermelon",
+    "0.48350506304533336"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_004.jpg",
+  "truth": "Honeydew-Melon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Watermelon",
+    "0.7904599044642735"
+   ],
+   [
+    "SA · 42",
+    "Watermelon",
+    "0.7149600117039926"
+   ],
+   [
+    "SA + Melon · 42",
+    "Watermelon",
+    "0.45596553508009746"
+   ],
+   [
+    "SA · 43",
+    "Watermelon",
+    "0.8955506381295738"
+   ],
+   [
+    "SA + Melon · 43",
+    "Watermelon",
+    "0.5674266187403276"
+   ],
+   [
+    "SA · 44",
+    "Watermelon",
+    "0.8507116428320366"
+   ],
+   [
+    "SA + Melon · 44",
+    "Watermelon",
+    "0.44396195642720404"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Satsumas/Satsumas_001.jpg",
+  "truth": "Satsumas",
+  "parent": "Satsumas",
+  "pred": [
+   [
+    "F42",
+    "Kiwi",
+    "0.9167903577528341"
+   ],
+   [
+    "SA · 42",
+    "Kiwi",
+    "0.9167903577528341"
+   ],
+   [
+    "SA + Melon · 42",
+    "Kiwi",
+    "0.9167903577528341"
+   ],
+   [
+    "SA · 43",
+    "Kiwi",
+    "0.9167903577528341"
+   ],
+   [
+    "SA + Melon · 43",
+    "Kiwi",
+    "0.9167903577528341"
+   ],
+   [
+    "SA · 44",
+    "Kiwi",
+    "0.9167903577528341"
+   ],
+   [
+    "SA + Melon · 44",
+    "Kiwi",
+    "0.9167903577528341"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Fruit/Satsumas/Satsumas_002.jpg",
+  "truth": "Satsumas",
+  "parent": "Satsumas",
+  "pred": [
+   [
+    "F42",
+    "Lime",
+    "0.7084175600401122"
+   ],
+   [
+    "SA · 42",
+    "Lime",
+    "0.7084175600401122"
+   ],
+   [
+    "SA + Melon · 42",
+    "Lime",
+    "0.7084175600401122"
+   ],
+   [
+    "SA · 43",
+    "Lime",
+    "0.7084175600401122"
+   ],
+   [
+    "SA + Melon · 43",
+    "Lime",
+    "0.7084175600401122"
+   ],
+   [
+    "SA · 44",
+    "Lime",
+    "0.7084175600401122"
+   ],
+   [
+    "SA + Melon · 44",
+    "Lime",
+    "0.7084175600401122"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_004.jpg",
+  "truth": "God-Morgon-Orange-Red-Grapefruit-Juice",
+  "parent": "Juice",
+  "pred": [
+   [
+    "F42",
+    "God-Morgon-Apple-Juice",
+    "0.6368913859492711"
+   ],
+   [
+    "SA · 42",
+    "God-Morgon-Apple-Juice",
+    "0.5111508572100053"
+   ],
+   [
+    "SA + Melon · 42",
+    "God-Morgon-Apple-Juice",
+    "0.7190775770026543"
+   ],
+   [
+    "SA · 43",
+    "God-Morgon-Apple-Juice",
+    "0.5645051202232695"
+   ],
+   [
+    "SA + Melon · 43",
+    "God-Morgon-Apple-Juice",
+    "0.7671261121253988"
+   ],
+   [
+    "SA · 44",
+    "God-Morgon-Apple-Juice",
+    "0.6058788961788568"
+   ],
+   [
+    "SA + Melon · 44",
+    "God-Morgon-Apple-Juice",
+    "0.8010168865128855"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_001.jpg",
+  "truth": "Garant-Ecological-Standard-Milk",
+  "parent": "Milk",
+  "pred": [
+   [
+    "F42",
+    "Oatly-Natural-Oatghurt",
+    "0.6136555596684435"
+   ],
+   [
+    "SA · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.6136555596684435"
+   ],
+   [
+    "SA + Melon · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.6136555596684435"
+   ],
+   [
+    "SA · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.6136555596684435"
+   ],
+   [
+    "SA + Melon · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.6136555596684435"
+   ],
+   [
+    "SA · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.6136555596684435"
+   ],
+   [
+    "SA + Melon · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.6136555596684435"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_003.jpg",
+  "truth": "Garant-Ecological-Standard-Milk",
+  "parent": "Milk",
+  "pred": [
+   [
+    "F42",
+    "Oatly-Natural-Oatghurt",
+    "0.3851206477892596"
+   ],
+   [
+    "SA · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.3851206477892596"
+   ],
+   [
+    "SA + Melon · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.3851206477892596"
+   ],
+   [
+    "SA · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.3851206477892596"
+   ],
+   [
+    "SA + Melon · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.3851206477892596"
+   ],
+   [
+    "SA · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.3851206477892596"
+   ],
+   [
+    "SA + Melon · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.3851206477892596"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_003.jpg",
+  "truth": "Oatly-Oat-Milk",
+  "parent": "Oat-Milk",
+  "pred": [
+   [
+    "F42",
+    "Oatly-Natural-Oatghurt",
+    "0.3359398217596226"
+   ],
+   [
+    "SA · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.3359398217596226"
+   ],
+   [
+    "SA + Melon · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.3359398217596226"
+   ],
+   [
+    "SA · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.3359398217596226"
+   ],
+   [
+    "SA + Melon · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.3359398217596226"
+   ],
+   [
+    "SA · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.3359398217596226"
+   ],
+   [
+    "SA + Melon · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.3359398217596226"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_005.jpg",
+  "truth": "Oatly-Oat-Milk",
+  "parent": "Oat-Milk",
+  "pred": [
+   [
+    "F42",
+    "Oatly-Natural-Oatghurt",
+    "0.5650370786279987"
+   ],
+   [
+    "SA · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.5650370786279987"
+   ],
+   [
+    "SA + Melon · 42",
+    "Oatly-Natural-Oatghurt",
+    "0.5650370786279987"
+   ],
+   [
+    "SA · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.5650370786279987"
+   ],
+   [
+    "SA + Melon · 43",
+    "Oatly-Natural-Oatghurt",
+    "0.5650370786279987"
+   ],
+   [
+    "SA · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.5650370786279987"
+   ],
+   [
+    "SA + Melon · 44",
+    "Oatly-Natural-Oatghurt",
+    "0.5650370786279987"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_001.jpg",
+  "truth": "Arla-Sour-Cream",
+  "parent": "Sour-Cream",
+  "pred": [
+   [
+    "F42",
+    "Arla-Ecological-Medium-Fat-Milk",
+    "0.21944992947100136"
+   ],
+   [
+    "SA · 42",
+    "Arla-Medium-Fat-Milk",
+    "0.15154601334651077"
+   ],
+   [
+    "SA + Melon · 42",
+    "Arla-Medium-Fat-Milk",
+    "0.15831730882813"
+   ],
+   [
+    "SA · 43",
+    "Arla-Ecological-Medium-Fat-Milk",
+    "0.3762231921126157"
+   ],
+   [
+    "SA + Melon · 43",
+    "Arla-Ecological-Medium-Fat-Milk",
+    "0.4941080829223911"
+   ],
+   [
+    "SA · 44",
+    "Arla-Lactose-Medium-Fat-Milk",
+    "0.23769250242475667"
+   ],
+   [
+    "SA + Melon · 44",
+    "Arla-Lactose-Medium-Fat-Milk",
+    "0.2698615484053363"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_004.jpg",
+  "truth": "Alpro-Vanilla-Soyghurt",
+  "parent": "Soyghurt",
+  "pred": [
+   [
+    "F42",
+    "Alpro-Fresh-Soy-Milk",
+    "0.38948457429709743"
+   ],
+   [
+    "SA · 42",
+    "Alpro-Fresh-Soy-Milk",
+    "0.3494155031745518"
+   ],
+   [
+    "SA + Melon · 42",
+    "Alpro-Fresh-Soy-Milk",
+    "0.37767978335252367"
+   ],
+   [
+    "SA · 43",
+    "Alpro-Fresh-Soy-Milk",
+    "0.2845210650356421"
+   ],
+   [
+    "SA + Melon · 43",
+    "Alpro-Fresh-Soy-Milk",
+    "0.3180008041944103"
+   ],
+   [
+    "SA · 44",
+    "Alpro-Fresh-Soy-Milk",
+    "0.30390528886201634"
+   ],
+   [
+    "SA + Melon · 44",
+    "Alpro-Fresh-Soy-Milk",
+    "0.33939496725734997"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_001.jpg",
+  "truth": "Arla-Mild-Vanilla-Yoghurt",
+  "parent": "Yoghurt",
+  "pred": [
+   [
+    "F42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.4074854120481378"
+   ],
+   [
+    "SA · 42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.5551012519135873"
+   ],
+   [
+    "SA + Melon · 42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.6873540490005839"
+   ],
+   [
+    "SA · 43",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.3623680622720199"
+   ],
+   [
+    "SA + Melon · 43",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.44383023470659694"
+   ],
+   [
+    "SA · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.2947106884827358"
+   ],
+   [
+    "SA + Melon · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.336576582595702"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_002.jpg",
+  "truth": "Arla-Mild-Vanilla-Yoghurt",
+  "parent": "Yoghurt",
+  "pred": [
+   [
+    "F42",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.46513557091860186"
+   ],
+   [
+    "SA · 42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.4981846609189713"
+   ],
+   [
+    "SA + Melon · 42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.6592739360274885"
+   ],
+   [
+    "SA · 43",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.26533500729768655"
+   ],
+   [
+    "SA + Melon · 43",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.3046502723444364"
+   ],
+   [
+    "SA · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.38006551969795543"
+   ],
+   [
+    "SA + Melon · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.46844937888962285"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_004.jpg",
+  "truth": "Arla-Mild-Vanilla-Yoghurt",
+  "parent": "Yoghurt",
+  "pred": [
+   [
+    "F42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.5870741299591982"
+   ],
+   [
+    "SA · 42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.44890390377703965"
+   ],
+   [
+    "SA + Melon · 42",
+    "Yoggi-Strawberry-Yoghurt",
+    "0.5320420062327574"
+   ],
+   [
+    "SA · 43",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.5785389711876973"
+   ],
+   [
+    "SA + Melon · 43",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.7396889025356632"
+   ],
+   [
+    "SA · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.5804101432247729"
+   ],
+   [
+    "SA + Melon · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.7060701343916512"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_005.jpg",
+  "truth": "Arla-Mild-Vanilla-Yoghurt",
+  "parent": "Yoghurt",
+  "pred": [
+   [
+    "F42",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.8057279775147136"
+   ],
+   [
+    "SA · 42",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.5932516921594759"
+   ],
+   [
+    "SA + Melon · 42",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.7407796108298027"
+   ],
+   [
+    "SA · 43",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.33575422221867346"
+   ],
+   [
+    "SA + Melon · 43",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.409777890918136"
+   ],
+   [
+    "SA · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.54933904963166"
+   ],
+   [
+    "SA + Melon · 44",
+    "Yoggi-Vanilla-Yoghurt",
+    "0.6920942321310022"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_001.jpg",
+  "truth": "Valio-Vanilla-Yoghurt",
+  "parent": "Yoghurt",
+  "pred": [
+   [
+    "F42",
+    "Alpro-Fresh-Soy-Milk",
+    "0.6348661056930647"
+   ],
+   [
+    "SA · 42",
+    "Alpro-Fresh-Soy-Milk",
+    "0.4336620255241744"
+   ],
+   [
+    "SA + Melon · 42",
+    "Alpro-Fresh-Soy-Milk",
+    "0.47046133298933834"
+   ],
+   [
+    "SA · 43",
+    "Alpro-Fresh-Soy-Milk",
+    "0.5871272318933147"
+   ],
+   [
+    "SA + Melon · 43",
+    "Alpro-Fresh-Soy-Milk",
+    "0.6481342068865744"
+   ],
+   [
+    "SA · 44",
+    "Alpro-Fresh-Soy-Milk",
+    "0.6695235857113361"
+   ],
+   [
+    "SA + Melon · 44",
+    "Alpro-Fresh-Soy-Milk",
+    "0.7000643869427728"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_003.jpg",
+  "truth": "Yoggi-Strawberry-Yoghurt",
+  "parent": "Yoghurt",
+  "pred": [
+   [
+    "F42",
+    "Oatly-Oat-Milk",
+    "0.3777738058780208"
+   ],
+   [
+    "SA · 42",
+    "Oatly-Oat-Milk",
+    "0.3777738058780208"
+   ],
+   [
+    "SA + Melon · 42",
+    "Oatly-Oat-Milk",
+    "0.3777738058780208"
+   ],
+   [
+    "SA · 43",
+    "Oatly-Oat-Milk",
+    "0.3777738058780208"
+   ],
+   [
+    "SA + Melon · 43",
+    "Oatly-Oat-Milk",
+    "0.3777738058780208"
+   ],
+   [
+    "SA · 44",
+    "Oatly-Oat-Milk",
+    "0.3777738058780208"
+   ],
+   [
+    "SA + Melon · 44",
+    "Oatly-Oat-Milk",
+    "0.3777738058780208"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_002.jpg",
+  "truth": "Yellow-Onion",
+  "parent": "Onion",
+  "pred": [
+   [
+    "F42",
+    "Cantaloupe",
+    "0.9012248893500175"
+   ],
+   [
+    "SA · 42",
+    "Cantaloupe",
+    "0.8112479375622009"
+   ],
+   [
+    "SA + Melon · 42",
+    "Cantaloupe",
+    "0.4504440341245115"
+   ],
+   [
+    "SA · 43",
+    "Cantaloupe",
+    "0.9151690527859164"
+   ],
+   [
+    "SA + Melon · 43",
+    "Cantaloupe",
+    "0.624423398474745"
+   ],
+   [
+    "SA · 44",
+    "Cantaloupe",
+    "0.6584989326189044"
+   ],
+   [
+    "SA + Melon · 44",
+    "Cantaloupe",
+    "0.41223760577655383"
+   ]
+  ]
+ },
+ {
+  "group": "重复 29 · Grid",
+  "path": "val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_001.jpg",
+  "truth": "Yellow-Bell-Pepper",
+  "parent": "Pepper",
+  "pred": [
+   [
+    "F42",
+    "Orange-Bell-Pepper",
+    "0.4755274217726571"
+   ],
+   [
+    "SA · 42",
+    "Orange-Bell-Pepper",
+    "0.7087121598301679"
+   ],
+   [
+    "SA + Melon · 42",
+    "Orange-Bell-Pepper",
+    "0.8611698315462863"
+   ],
+   [
+    "SA · 43",
+    "Orange-Bell-Pepper",
+    "0.5808494723985409"
+   ],
+   [
+    "SA + Melon · 43",
+    "Orange-Bell-Pepper",
+    "0.7292047601051812"
+   ],
+   [
+    "SA · 44",
+    "Orange-Bell-Pepper",
+    "0.8581085602617311"
+   ],
+   [
+    "SA + Melon · 44",
+    "Orange-Bell-Pepper",
+    "0.9601763147503626"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/21380158.jpg",
+  "truth": "Kiwi",
+  "parent": "Kiwi",
+  "pred": [
+   [
+    "F42",
+    "Granny-Smith",
+    "0.6727124230749582"
+   ],
+   [
+    "SingleAttention",
+    "Granny-Smith",
+    "0.6667748708160702"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Granny-Smith",
+    "0.6667748708160702"
+   ],
+   [
+    "DeiT-A42",
+    "Avocado",
+    "0.9789169819437168"
+   ],
+   [
+    "F1",
+    "Granny-Smith",
+    "0.6292045337450894"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/164889987.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.9800543145850348"
+   ],
+   [
+    "SingleAttention",
+    "Galia-Melon",
+    "0.5500683628429391"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Galia-Melon",
+    "0.4453142445420524"
+   ],
+   [
+    "DeiT-A42",
+    "Galia-Melon",
+    "0.2706420313607467"
+   ],
+   [
+    "F1",
+    "Galia-Melon",
+    "0.9803117896686154"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/19612768.jpg",
+  "truth": "Banana",
+  "parent": "Banana",
+  "pred": [
+   [
+    "F42",
+    "Lemon",
+    "0.3441633644974448"
+   ],
+   [
+    "SingleAttention",
+    "Lemon",
+    "0.3441633644974448"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Lemon",
+    "0.3441633644974448"
+   ],
+   [
+    "DeiT-A42",
+    "Asparagus",
+    "0.7803850487559071"
+   ],
+   [
+    "F1",
+    "Banana",
+    "0.3086485235795509"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/61662433.jpg",
+  "truth": "Garlic",
+  "parent": "Garlic",
+  "pred": [
+   [
+    "F42",
+    "Garlic",
+    "0.887298816412112"
+   ],
+   [
+    "SingleAttention",
+    "Garlic",
+    "0.887298816412112"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Garlic",
+    "0.887298816412112"
+   ],
+   [
+    "DeiT-A42",
+    "Yellow-Onion",
+    "0.9834352724439112"
+   ],
+   [
+    "F1",
+    "Garlic",
+    "0.8989112381070502"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/85559318.jpg",
+  "truth": "Granny-Smith",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Granny-Smith",
+    "0.619270982846099"
+   ],
+   [
+    "SingleAttention",
+    "Granny-Smith",
+    "0.6817727353878709"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Granny-Smith",
+    "0.6817727353878709"
+   ],
+   [
+    "DeiT-A42",
+    "Golden-Delicious",
+    "0.9891306221431652"
+   ],
+   [
+    "F1",
+    "Granny-Smith",
+    "0.49635470601071857"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/204598459.jpg",
+  "truth": "Watermelon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Bravo-Orange-Juice",
+    "0.28003580372494274"
+   ],
+   [
+    "SingleAttention",
+    "Bravo-Orange-Juice",
+    "0.3397282207288467"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Bravo-Orange-Juice",
+    "0.3397282207288467"
+   ],
+   [
+    "DeiT-A42",
+    "Carrots",
+    "0.946505099312578"
+   ],
+   [
+    "F1",
+    "Bravo-Orange-Juice",
+    "0.19295740166437517"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/16918919.jpg",
+  "truth": "Plum",
+  "parent": "Plum",
+  "pred": [
+   [
+    "F42",
+    "Red-Delicious",
+    "0.9208675671311769"
+   ],
+   [
+    "SingleAttention",
+    "Red-Delicious",
+    "0.9343394276817671"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Red-Delicious",
+    "0.9343394276817671"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Delicious",
+    "0.4207513575092659"
+   ],
+   [
+    "F1",
+    "Red-Delicious",
+    "0.9149766123775067"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/26210187.jpg",
+  "truth": "Orange",
+  "parent": "Orange",
+  "pred": [
+   [
+    "F42",
+    "Orange",
+    "0.6806174356052584"
+   ],
+   [
+    "SingleAttention",
+    "Orange",
+    "0.6806174356052584"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Orange",
+    "0.6806174356052584"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Grapefruit",
+    "0.5077145785996919"
+   ],
+   [
+    "F1",
+    "Orange",
+    "0.7368502195172731"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/31653207.jpg",
+  "truth": "Orange-Bell-Pepper",
+  "parent": "Pepper",
+  "pred": [
+   [
+    "F42",
+    "Red-Bell-Pepper",
+    "0.5839490173906939"
+   ],
+   [
+    "SingleAttention",
+    "Orange-Bell-Pepper",
+    "0.9142848466306851"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Orange-Bell-Pepper",
+    "0.9142848466306851"
+   ],
+   [
+    "DeiT-A42",
+    "Beef-Tomato",
+    "0.9235823110937419"
+   ],
+   [
+    "F1",
+    "Red-Bell-Pepper",
+    "0.426344257420467"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/oi08cd15d3912ca157.jpg",
+  "truth": "Orange",
+  "parent": "Orange",
+  "pred": [
+   [
+    "F42",
+    "Tropicana-Golden-Grapefruit",
+    "0.6797318242457603"
+   ],
+   [
+    "SingleAttention",
+    "Tropicana-Golden-Grapefruit",
+    "0.23509683280373628"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Tropicana-Golden-Grapefruit",
+    "0.23509683280373628"
+   ],
+   [
+    "DeiT-A42",
+    "Satsumas",
+    "0.848303270890272"
+   ],
+   [
+    "F1",
+    "Tropicana-Golden-Grapefruit",
+    "0.6446769049801585"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/oi06047edced02a386.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Mango",
+    "0.7717685356307217"
+   ],
+   [
+    "SingleAttention",
+    "Mango",
+    "0.7717685356307217"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Mango",
+    "0.7717685356307217"
+   ],
+   [
+    "DeiT-A42",
+    "Granny-Smith",
+    "0.5994053878122438"
+   ],
+   [
+    "F1",
+    "Mango",
+    "0.8027270257299447"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/120059529.jpg",
+  "truth": "Carrots",
+  "parent": "Carrots",
+  "pred": [
+   [
+    "F42",
+    "Carrots",
+    "0.9453012476988658"
+   ],
+   [
+    "SingleAttention",
+    "Carrots",
+    "0.9453012476988658"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Carrots",
+    "0.9453012476988658"
+   ],
+   [
+    "DeiT-A42",
+    "Asparagus",
+    "0.8330943000537633"
+   ],
+   [
+    "F1",
+    "Carrots",
+    "0.9588464735676924"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/99248987.jpg",
+  "truth": "Pomegranate",
+  "parent": "Pomegranate",
+  "pred": [
+   [
+    "F42",
+    "Pomegranate",
+    "0.3045431508392813"
+   ],
+   [
+    "SingleAttention",
+    "Pomegranate",
+    "0.3045431508392813"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Pomegranate",
+    "0.3045431508392813"
+   ],
+   [
+    "DeiT-A42",
+    "Pink-Lady",
+    "0.36691565869856385"
+   ],
+   [
+    "F1",
+    "Pomegranate",
+    "0.3662411178416899"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/4064140.jpg",
+  "truth": "Granny-Smith",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Kiwi",
+    "0.6945455867839062"
+   ],
+   [
+    "SingleAttention",
+    "Kiwi",
+    "0.6945455867839062"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Kiwi",
+    "0.6945455867839062"
+   ],
+   [
+    "DeiT-A42",
+    "Papaya",
+    "0.8523917176841893"
+   ],
+   [
+    "F1",
+    "Kiwi",
+    "0.7122746854921096"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/78705822.jpg",
+  "truth": "Golden-Delicious",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Golden-Delicious",
+    "0.9250329631109635"
+   ],
+   [
+    "SingleAttention",
+    "Golden-Delicious",
+    "0.9774144928308058"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Golden-Delicious",
+    "0.9774144928308058"
+   ],
+   [
+    "DeiT-A42",
+    "Honeydew-Melon",
+    "0.5589794570459119"
+   ],
+   [
+    "F1",
+    "Golden-Delicious",
+    "0.9186483588251297"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/19937873.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Sweet-Potato",
+    "0.8592135330564298"
+   ],
+   [
+    "SingleAttention",
+    "Sweet-Potato",
+    "0.7482941316933258"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Sweet-Potato",
+    "0.7482941316933258"
+   ],
+   [
+    "DeiT-A42",
+    "Mango",
+    "0.7064332214966251"
+   ],
+   [
+    "F1",
+    "Sweet-Potato",
+    "0.8796735579142059"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/71810695.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.3920124967836161"
+   ],
+   [
+    "SingleAttention",
+    "Cantaloupe",
+    "0.5814969500977762"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Cantaloupe",
+    "0.33623607854073595"
+   ],
+   [
+    "DeiT-A42",
+    "Cantaloupe",
+    "0.6445216322217641"
+   ],
+   [
+    "F1",
+    "Galia-Melon",
+    "0.3855468826627477"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/120091586.jpg",
+  "truth": "Watermelon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Pomegranate",
+    "0.29998222118978457"
+   ],
+   [
+    "SingleAttention",
+    "Pomegranate",
+    "0.29998222118978457"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Pomegranate",
+    "0.29998222118978457"
+   ],
+   [
+    "DeiT-A42",
+    "Papaya",
+    "0.8505273485668505"
+   ],
+   [
+    "F1",
+    "Pomegranate",
+    "0.32697835079917953"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/62679922.jpg",
+  "truth": "Kiwi",
+  "parent": "Kiwi",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.7057518956452795"
+   ],
+   [
+    "SingleAttention",
+    "Galia-Melon",
+    "0.7740399318517183"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Galia-Melon",
+    "0.4074603473626295"
+   ],
+   [
+    "DeiT-A42",
+    "Galia-Melon",
+    "0.61385925942019"
+   ],
+   [
+    "F1",
+    "Galia-Melon",
+    "0.6903994566674911"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/17482838.jpg",
+  "truth": "Red-Delicious",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Red-Delicious",
+    "0.7429799492570262"
+   ],
+   [
+    "SingleAttention",
+    "Red-Delicious",
+    "0.9504819762710314"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Red-Delicious",
+    "0.9504819762710314"
+   ],
+   [
+    "DeiT-A42",
+    "Pink-Lady",
+    "0.8369638805167495"
+   ],
+   [
+    "F1",
+    "Red-Delicious",
+    "0.8260094081426188"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/132494198.jpg",
+  "truth": "Golden-Delicious",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Granny-Smith",
+    "0.7004150152313017"
+   ],
+   [
+    "SingleAttention",
+    "Granny-Smith",
+    "0.5965320460475787"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Granny-Smith",
+    "0.5965320460475787"
+   ],
+   [
+    "DeiT-A42",
+    "Royal-Gala",
+    "0.6927157098149462"
+   ],
+   [
+    "F1",
+    "Granny-Smith",
+    "0.5951995408486275"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/61659450.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.996674803102965"
+   ],
+   [
+    "SingleAttention",
+    "Galia-Melon",
+    "0.974619614652824"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Galia-Melon",
+    "0.5977407408848319"
+   ],
+   [
+    "DeiT-A42",
+    "Galia-Melon",
+    "0.7905938556316501"
+   ],
+   [
+    "F1",
+    "Galia-Melon",
+    "0.9974904587270123"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/152891137.jpg",
+  "truth": "Honeydew-Melon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Cantaloupe",
+    "0.5295278751208776"
+   ],
+   [
+    "SingleAttention",
+    "Cantaloupe",
+    "0.41360508261545265"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Honeydew-Melon",
+    "0.32475221877061133"
+   ],
+   [
+    "DeiT-A42",
+    "Honeydew-Melon",
+    "0.9874899225867322"
+   ],
+   [
+    "F1",
+    "Cantaloupe",
+    "0.5733673666468061"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/50209064.jpg",
+  "truth": "Papaya",
+  "parent": "Papaya",
+  "pred": [
+   [
+    "F42",
+    "Mango",
+    "0.7663292333039695"
+   ],
+   [
+    "SingleAttention",
+    "Mango",
+    "0.7663292333039695"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Mango",
+    "0.7663292333039695"
+   ],
+   [
+    "DeiT-A42",
+    "Watermelon",
+    "0.2686057845812893"
+   ],
+   [
+    "F1",
+    "Mango",
+    "0.7964774273756641"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/62780525.jpg",
+  "truth": "Golden-Delicious",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Royal-Gala",
+    "0.4471236550199027"
+   ],
+   [
+    "SingleAttention",
+    "Pink-Lady",
+    "0.3817674987145373"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Pink-Lady",
+    "0.3817674987145373"
+   ],
+   [
+    "DeiT-A42",
+    "Honeydew-Melon",
+    "0.3550010507670124"
+   ],
+   [
+    "F1",
+    "Royal-Gala",
+    "0.43206148503008623"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/oi38d3eb00e52365e5.jpg",
+  "truth": "Peach",
+  "parent": "Peach",
+  "pred": [
+   [
+    "F42",
+    "Peach",
+    "0.9956281268513021"
+   ],
+   [
+    "SingleAttention",
+    "Peach",
+    "0.9956281268513021"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Peach",
+    "0.9956281268513021"
+   ],
+   [
+    "DeiT-A42",
+    "Pomegranate",
+    "0.9776422112123343"
+   ],
+   [
+    "F1",
+    "Peach",
+    "0.9986338571462082"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/94044571.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Satsumas",
+    "0.840136547013091"
+   ],
+   [
+    "SingleAttention",
+    "Satsumas",
+    "0.840136547013091"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Satsumas",
+    "0.840136547013091"
+   ],
+   [
+    "DeiT-A42",
+    "Carrots",
+    "0.9870958617161533"
+   ],
+   [
+    "F1",
+    "Satsumas",
+    "0.8217055316388694"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/110650695.jpg",
+  "truth": "Orange",
+  "parent": "Orange",
+  "pred": [
+   [
+    "F42",
+    "Tropicana-Juice-Smooth",
+    "0.8773090942152583"
+   ],
+   [
+    "SingleAttention",
+    "Tropicana-Juice-Smooth",
+    "0.8903667122088557"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Tropicana-Juice-Smooth",
+    "0.8903667122088557"
+   ],
+   [
+    "DeiT-A42",
+    "Carrots",
+    "0.6189802162967776"
+   ],
+   [
+    "F1",
+    "Tropicana-Juice-Smooth",
+    "0.9092294858248909"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/80657847.jpg",
+  "truth": "Orange",
+  "parent": "Orange",
+  "pred": [
+   [
+    "F42",
+    "Orange",
+    "0.7855619927826225"
+   ],
+   [
+    "SingleAttention",
+    "Orange",
+    "0.7855619927826225"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Orange",
+    "0.7855619927826225"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Grapefruit",
+    "0.9993793381182772"
+   ],
+   [
+    "F1",
+    "Orange",
+    "0.8992391724680326"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/63155196.jpg",
+  "truth": "Aubergine",
+  "parent": "Aubergine",
+  "pred": [
+   [
+    "F42",
+    "Aubergine",
+    "0.9096377393469746"
+   ],
+   [
+    "SingleAttention",
+    "Aubergine",
+    "0.9096377393469746"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Aubergine",
+    "0.9096377393469746"
+   ],
+   [
+    "DeiT-A42",
+    "Plum",
+    "0.42280887258484845"
+   ],
+   [
+    "F1",
+    "Aubergine",
+    "0.9470473805861415"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/56474095.jpg",
+  "truth": "Watermelon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Watermelon",
+    "0.8809037344178965"
+   ],
+   [
+    "SingleAttention",
+    "Watermelon",
+    "0.8389512486931832"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Watermelon",
+    "0.540530154202773"
+   ],
+   [
+    "DeiT-A42",
+    "Cantaloupe",
+    "0.8581579436608363"
+   ],
+   [
+    "F1",
+    "Watermelon",
+    "0.8879077299550816"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/176127476.jpg",
+  "truth": "Avocado",
+  "parent": "Avocado",
+  "pred": [
+   [
+    "F42",
+    "Watermelon",
+    "0.5800899690023239"
+   ],
+   [
+    "SingleAttention",
+    "Watermelon",
+    "0.6791318823010604"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Watermelon",
+    "0.38338347693196584"
+   ],
+   [
+    "DeiT-A42",
+    "Cantaloupe",
+    "0.20436161603783906"
+   ],
+   [
+    "F1",
+    "Watermelon",
+    "0.5264501075401973"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/121282039.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Solid-Potato",
+    "0.9649025574034181"
+   ],
+   [
+    "SingleAttention",
+    "Solid-Potato",
+    "0.872928206805879"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Solid-Potato",
+    "0.872928206805879"
+   ],
+   [
+    "DeiT-A42",
+    "Solid-Potato",
+    "0.5552174666198829"
+   ],
+   [
+    "F1",
+    "Solid-Potato",
+    "0.9566585026128006"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/72012455.jpg",
+  "truth": "Watermelon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Watermelon",
+    "0.9787165231021564"
+   ],
+   [
+    "SingleAttention",
+    "Watermelon",
+    "0.9914277501410851"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Watermelon",
+    "0.704216258117296"
+   ],
+   [
+    "DeiT-A42",
+    "Zucchini",
+    "0.7666567754545394"
+   ],
+   [
+    "F1",
+    "Watermelon",
+    "0.9832381666869325"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/70626713.jpg",
+  "truth": "Orange-Bell-Pepper",
+  "parent": "Pepper",
+  "pred": [
+   [
+    "F42",
+    "Yellow-Bell-Pepper",
+    "0.7083082589462338"
+   ],
+   [
+    "SingleAttention",
+    "Yellow-Bell-Pepper",
+    "0.5331156823997742"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Yellow-Bell-Pepper",
+    "0.5331156823997742"
+   ],
+   [
+    "DeiT-A42",
+    "Orange-Bell-Pepper",
+    "0.7751341371270613"
+   ],
+   [
+    "F1",
+    "Yellow-Bell-Pepper",
+    "0.8158787691124735"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/48987936.jpg",
+  "truth": "Red-Delicious",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Red-Delicious",
+    "0.8429978248217761"
+   ],
+   [
+    "SingleAttention",
+    "Red-Delicious",
+    "0.9968715774574995"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Red-Delicious",
+    "0.9968715774574995"
+   ],
+   [
+    "DeiT-A42",
+    "Pink-Lady",
+    "0.5891775785403636"
+   ],
+   [
+    "F1",
+    "Red-Delicious",
+    "0.918503120213095"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/83071315.jpg",
+  "truth": "Orange",
+  "parent": "Orange",
+  "pred": [
+   [
+    "F42",
+    "Alpro-Shelf-Soy-Milk",
+    "0.8943193334820165"
+   ],
+   [
+    "SingleAttention",
+    "Alpro-Shelf-Soy-Milk",
+    "0.8349949898970501"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Alpro-Shelf-Soy-Milk",
+    "0.8349949898970501"
+   ],
+   [
+    "DeiT-A42",
+    "Arla-Ecological-Medium-Fat-Milk",
+    "0.5179495930415551"
+   ],
+   [
+    "F1",
+    "Alpro-Shelf-Soy-Milk",
+    "0.9127458389914442"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/181911743.jpg",
+  "truth": "Lemon",
+  "parent": "Lemon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.27582609007824577"
+   ],
+   [
+    "SingleAttention",
+    "Galia-Melon",
+    "0.2866926224819342"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Lemon",
+    "0.2609592613154318"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Grapefruit",
+    "0.6712519477748412"
+   ],
+   [
+    "F1",
+    "Galia-Melon",
+    "0.2858091330668122"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/164041032.jpg",
+  "truth": "Passion-Fruit",
+  "parent": "Passion-Fruit",
+  "pred": [
+   [
+    "F42",
+    "Pomegranate",
+    "0.37283376783272565"
+   ],
+   [
+    "SingleAttention",
+    "Pomegranate",
+    "0.37283376783272565"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Pomegranate",
+    "0.37283376783272565"
+   ],
+   [
+    "DeiT-A42",
+    "Plum",
+    "0.7142145291900888"
+   ],
+   [
+    "F1",
+    "Pomegranate",
+    "0.37126917617568617"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/71017074.jpg",
+  "truth": "Cucumber",
+  "parent": "Cucumber",
+  "pred": [
+   [
+    "F42",
+    "Cucumber",
+    "0.7085840324540963"
+   ],
+   [
+    "SingleAttention",
+    "Cucumber",
+    "0.7085840324540963"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Cucumber",
+    "0.7085840324540963"
+   ],
+   [
+    "DeiT-A42",
+    "Zucchini",
+    "0.9964265146902779"
+   ],
+   [
+    "F1",
+    "Cucumber",
+    "0.6721549351564365"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/oi8618d12bef849fce.jpg",
+  "truth": "Cucumber",
+  "parent": "Cucumber",
+  "pred": [
+   [
+    "F42",
+    "Cucumber",
+    "0.6926868030437924"
+   ],
+   [
+    "SingleAttention",
+    "Cucumber",
+    "0.6926868030437924"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Cucumber",
+    "0.6926868030437924"
+   ],
+   [
+    "DeiT-A42",
+    "Zucchini",
+    "0.9919054033245268"
+   ],
+   [
+    "F1",
+    "Cucumber",
+    "0.6356807510194895"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/75331522.jpg",
+  "truth": "Pomegranate",
+  "parent": "Pomegranate",
+  "pred": [
+   [
+    "F42",
+    "Red-Grapefruit",
+    "0.5495164696147149"
+   ],
+   [
+    "SingleAttention",
+    "Red-Grapefruit",
+    "0.5495164696147149"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Red-Grapefruit",
+    "0.5495164696147149"
+   ],
+   [
+    "DeiT-A42",
+    "Pink-Lady",
+    "0.7783544003816496"
+   ],
+   [
+    "F1",
+    "Red-Grapefruit",
+    "0.5351029073065514"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/132751320.jpg",
+  "truth": "Honeydew-Melon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.7313654759659561"
+   ],
+   [
+    "SingleAttention",
+    "Galia-Melon",
+    "0.876599309851798"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Galia-Melon",
+    "0.5651173899391481"
+   ],
+   [
+    "DeiT-A42",
+    "Honeydew-Melon",
+    "0.9600927626895467"
+   ],
+   [
+    "F1",
+    "Galia-Melon",
+    "0.7973908943036665"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/103338741.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Anjou",
+    "0.3220523477048391"
+   ],
+   [
+    "SingleAttention",
+    "Granny-Smith",
+    "0.312310817214948"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Granny-Smith",
+    "0.312310817214948"
+   ],
+   [
+    "DeiT-A42",
+    "Anjou",
+    "0.7556445944030319"
+   ],
+   [
+    "F1",
+    "Papaya",
+    "0.2867964284371241"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/75307.jpg",
+  "truth": "Plum",
+  "parent": "Plum",
+  "pred": [
+   [
+    "F42",
+    "Nectarine",
+    "0.5808554142544535"
+   ],
+   [
+    "SingleAttention",
+    "Nectarine",
+    "0.5808554142544535"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Nectarine",
+    "0.5808554142544535"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Bell-Pepper",
+    "0.4555142031341338"
+   ],
+   [
+    "F1",
+    "Nectarine",
+    "0.6842898192308164"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/133797603.jpg",
+  "truth": "Golden-Delicious",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Granny-Smith",
+    "0.5517598408712497"
+   ],
+   [
+    "SingleAttention",
+    "Granny-Smith",
+    "0.45193388539637885"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Granny-Smith",
+    "0.45193388539637885"
+   ],
+   [
+    "DeiT-A42",
+    "Anjou",
+    "0.9029644537193895"
+   ],
+   [
+    "F1",
+    "Granny-Smith",
+    "0.45696719124895385"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/88426243.jpg",
+  "truth": "Carrots",
+  "parent": "Carrots",
+  "pred": [
+   [
+    "F42",
+    "Bravo-Orange-Juice",
+    "0.74202165738387"
+   ],
+   [
+    "SingleAttention",
+    "Bravo-Orange-Juice",
+    "0.6306161975208587"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Bravo-Orange-Juice",
+    "0.6306161975208587"
+   ],
+   [
+    "DeiT-A42",
+    "Carrots",
+    "0.5122069229939737"
+   ],
+   [
+    "F1",
+    "Bravo-Orange-Juice",
+    "0.7049325298302629"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/73208909.jpg",
+  "truth": "Satsumas",
+  "parent": "Satsumas",
+  "pred": [
+   [
+    "F42",
+    "Orange",
+    "0.6863222571735017"
+   ],
+   [
+    "SingleAttention",
+    "Orange",
+    "0.6863222571735017"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Orange",
+    "0.6863222571735017"
+   ],
+   [
+    "DeiT-A42",
+    "Orange",
+    "0.7733102899312728"
+   ],
+   [
+    "F1",
+    "Orange",
+    "0.799696863327151"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/48987973.jpg",
+  "truth": "Granny-Smith",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Red-Delicious",
+    "0.462952032866922"
+   ],
+   [
+    "SingleAttention",
+    "Granny-Smith",
+    "0.5739149722288966"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Granny-Smith",
+    "0.5739149722288966"
+   ],
+   [
+    "DeiT-A42",
+    "Granny-Smith",
+    "0.6422239593665615"
+   ],
+   [
+    "F1",
+    "Red-Delicious",
+    "0.6767076924342303"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/130445062.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Watermelon",
+    "0.49872530411001637"
+   ],
+   [
+    "SingleAttention",
+    "Watermelon",
+    "0.5450242762173582"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Watermelon",
+    "0.3936548425857995"
+   ],
+   [
+    "DeiT-A42",
+    "Cantaloupe",
+    "0.6764906132390484"
+   ],
+   [
+    "F1",
+    "Watermelon",
+    "0.5144688983258495"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/129705892.jpg",
+  "truth": "Garlic",
+  "parent": "Garlic",
+  "pred": [
+   [
+    "F42",
+    "Yellow-Onion",
+    "0.5290883422759729"
+   ],
+   [
+    "SingleAttention",
+    "Yellow-Onion",
+    "0.5290883422759729"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Yellow-Onion",
+    "0.5290883422759729"
+   ],
+   [
+    "DeiT-A42",
+    "Garlic",
+    "0.5386039818292448"
+   ],
+   [
+    "F1",
+    "Yellow-Onion",
+    "0.5046853258380075"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/9762505.jpg",
+  "truth": "Honeydew-Melon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Papaya",
+    "0.39489218832466466"
+   ],
+   [
+    "SingleAttention",
+    "Papaya",
+    "0.39489218832466466"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Papaya",
+    "0.39489218832466466"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Grapefruit",
+    "0.5241606784241194"
+   ],
+   [
+    "F1",
+    "Papaya",
+    "0.3889500457921013"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/202039880.jpg",
+  "truth": "Pink-Lady",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Red-Delicious",
+    "0.7912917793694656"
+   ],
+   [
+    "SingleAttention",
+    "Red-Delicious",
+    "0.6167169043240254"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Red-Delicious",
+    "0.6167169043240254"
+   ],
+   [
+    "DeiT-A42",
+    "Arla-Sour-Cream",
+    "0.5548225367466536"
+   ],
+   [
+    "F1",
+    "Red-Delicious",
+    "0.8491355349496981"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/163409311.jpg",
+  "truth": "Cucumber",
+  "parent": "Cucumber",
+  "pred": [
+   [
+    "F42",
+    "Zucchini",
+    "0.8949638041759532"
+   ],
+   [
+    "SingleAttention",
+    "Zucchini",
+    "0.8949638041759532"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Zucchini",
+    "0.8949638041759532"
+   ],
+   [
+    "DeiT-A42",
+    "Zucchini",
+    "0.33115343139111253"
+   ],
+   [
+    "F1",
+    "Zucchini",
+    "0.9296477842105875"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/146799953.jpg",
+  "truth": "Avocado",
+  "parent": "Avocado",
+  "pred": [
+   [
+    "F42",
+    "Papaya",
+    "0.35925548212424596"
+   ],
+   [
+    "SingleAttention",
+    "Papaya",
+    "0.35925548212424596"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Papaya",
+    "0.35925548212424596"
+   ],
+   [
+    "DeiT-A42",
+    "Zucchini",
+    "0.6354735202406102"
+   ],
+   [
+    "F1",
+    "Papaya",
+    "0.3721768944014864"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/167774735.jpg",
+  "truth": "Galia-Melon",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Galia-Melon",
+    "0.9662414929741353"
+   ],
+   [
+    "SingleAttention",
+    "Galia-Melon",
+    "0.916792488862591"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Galia-Melon",
+    "0.47741415869467463"
+   ],
+   [
+    "DeiT-A42",
+    "Floury-Potato",
+    "0.3460219047299087"
+   ],
+   [
+    "F1",
+    "Galia-Melon",
+    "0.9652869287183468"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/67744202.jpg",
+  "truth": "Aubergine",
+  "parent": "Aubergine",
+  "pred": [
+   [
+    "F42",
+    "Aubergine",
+    "0.9832384001475023"
+   ],
+   [
+    "SingleAttention",
+    "Aubergine",
+    "0.9832384001475023"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Aubergine",
+    "0.9832384001475023"
+   ],
+   [
+    "DeiT-A42",
+    "Carrots",
+    "0.8824626480475649"
+   ],
+   [
+    "F1",
+    "Aubergine",
+    "0.9821071722938818"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/46011213.jpg",
+  "truth": "Carrots",
+  "parent": "Carrots",
+  "pred": [
+   [
+    "F42",
+    "Carrots",
+    "0.9968720215911707"
+   ],
+   [
+    "SingleAttention",
+    "Carrots",
+    "0.9968720215911707"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Carrots",
+    "0.9968720215911707"
+   ],
+   [
+    "DeiT-A42",
+    "Vine-Tomato",
+    "0.595477786146923"
+   ],
+   [
+    "F1",
+    "Carrots",
+    "0.9976232354520772"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/54215899.jpg",
+  "truth": "Lime",
+  "parent": "Lime",
+  "pred": [
+   [
+    "F42",
+    "Red-Grapefruit",
+    "0.5151626970353388"
+   ],
+   [
+    "SingleAttention",
+    "Red-Grapefruit",
+    "0.5151626970353388"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Red-Grapefruit",
+    "0.5151626970353388"
+   ],
+   [
+    "DeiT-A42",
+    "Golden-Delicious",
+    "0.4615033207713722"
+   ],
+   [
+    "F1",
+    "Red-Grapefruit",
+    "0.5364370898101105"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/36391607.jpg",
+  "truth": "Passion-Fruit",
+  "parent": "Passion-Fruit",
+  "pred": [
+   [
+    "F42",
+    "Pomegranate",
+    "0.43945581287006186"
+   ],
+   [
+    "SingleAttention",
+    "Pomegranate",
+    "0.43945581287006186"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Pomegranate",
+    "0.43945581287006186"
+   ],
+   [
+    "DeiT-A42",
+    "Anjou",
+    "0.5003532127711611"
+   ],
+   [
+    "F1",
+    "Pomegranate",
+    "0.47952046118307495"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/128920585.jpg",
+  "truth": "Conference",
+  "parent": "Pear",
+  "pred": [
+   [
+    "F42",
+    "Conference",
+    "0.6949643866259417"
+   ],
+   [
+    "SingleAttention",
+    "Conference",
+    "0.8796996932869785"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Conference",
+    "0.8796996932869785"
+   ],
+   [
+    "DeiT-A42",
+    "Sweet-Potato",
+    "0.5813826804827669"
+   ],
+   [
+    "F1",
+    "Conference",
+    "0.706173611294378"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/159070456.jpg",
+  "truth": "Orange-Bell-Pepper",
+  "parent": "Pepper",
+  "pred": [
+   [
+    "F42",
+    "Red-Bell-Pepper",
+    "0.9565545956461401"
+   ],
+   [
+    "SingleAttention",
+    "Red-Bell-Pepper",
+    "0.8557627145846308"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Red-Bell-Pepper",
+    "0.8557627145846308"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Bell-Pepper",
+    "0.3819161177436437"
+   ],
+   [
+    "F1",
+    "Red-Bell-Pepper",
+    "0.9394602165754903"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/oi505519be2cec5a38.jpg",
+  "truth": "Lemon",
+  "parent": "Lemon",
+  "pred": [
+   [
+    "F42",
+    "Satsumas",
+    "0.5945719879260014"
+   ],
+   [
+    "SingleAttention",
+    "Satsumas",
+    "0.5945719879260014"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Satsumas",
+    "0.5945719879260014"
+   ],
+   [
+    "DeiT-A42",
+    "Lemon",
+    "0.9665313201516321"
+   ],
+   [
+    "F1",
+    "Satsumas",
+    "0.530580505603652"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/129742649.jpg",
+  "truth": "Avocado",
+  "parent": "Avocado",
+  "pred": [
+   [
+    "F42",
+    "Anjou",
+    "0.40455222341445035"
+   ],
+   [
+    "SingleAttention",
+    "Conference",
+    "0.8642924681569576"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Conference",
+    "0.8642924681569576"
+   ],
+   [
+    "DeiT-A42",
+    "Anjou",
+    "0.9839406564416847"
+   ],
+   [
+    "F1",
+    "Anjou",
+    "0.3771472654378289"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/81116865.jpg",
+  "truth": "Plum",
+  "parent": "Plum",
+  "pred": [
+   [
+    "F42",
+    "Peach",
+    "0.6819707075307316"
+   ],
+   [
+    "SingleAttention",
+    "Peach",
+    "0.6819707075307316"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Peach",
+    "0.6819707075307316"
+   ],
+   [
+    "DeiT-A42",
+    "Avocado",
+    "0.6121382745531835"
+   ],
+   [
+    "F1",
+    "Peach",
+    "0.6488854295932927"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/103534168.jpg",
+  "truth": "Cantaloupe",
+  "parent": "Melon",
+  "pred": [
+   [
+    "F42",
+    "Papaya",
+    "0.45865839989578133"
+   ],
+   [
+    "SingleAttention",
+    "Papaya",
+    "0.45865839989578133"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Papaya",
+    "0.45865839989578133"
+   ],
+   [
+    "DeiT-A42",
+    "Orange-Bell-Pepper",
+    "0.515857366010564"
+   ],
+   [
+    "F1",
+    "Papaya",
+    "0.4809211005494052"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/49402979.jpg",
+  "truth": "Royal-Gala",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Royal-Gala",
+    "0.40293237897630046"
+   ],
+   [
+    "SingleAttention",
+    "Royal-Gala",
+    "0.8726896062940835"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Royal-Gala",
+    "0.8726896062940835"
+   ],
+   [
+    "DeiT-A42",
+    "Red-Delicious",
+    "0.5958303312974998"
+   ],
+   [
+    "F1",
+    "Red-Delicious",
+    "0.3856325833372163"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/32427267.jpg",
+  "truth": "Pineapple",
+  "parent": "Pineapple",
+  "pred": [
+   [
+    "F42",
+    "Pineapple",
+    "0.6227413545299267"
+   ],
+   [
+    "SingleAttention",
+    "Pineapple",
+    "0.6227413545299267"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Pineapple",
+    "0.6227413545299267"
+   ],
+   [
+    "DeiT-A42",
+    "Avocado",
+    "0.3759834590765421"
+   ],
+   [
+    "F1",
+    "Pineapple",
+    "0.7812227498049544"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/167887180.jpg",
+  "truth": "Mango",
+  "parent": "Mango",
+  "pred": [
+   [
+    "F42",
+    "Sweet-Potato",
+    "0.32577041224689807"
+   ],
+   [
+    "SingleAttention",
+    "Floury-Potato",
+    "0.6657605363336543"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Floury-Potato",
+    "0.6657605363336543"
+   ],
+   [
+    "DeiT-A42",
+    "Floury-Potato",
+    "0.43239483695893366"
+   ],
+   [
+    "F1",
+    "Floury-Potato",
+    "0.3554171868690347"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/129232054.jpg",
+  "truth": "Kiwi",
+  "parent": "Kiwi",
+  "pred": [
+   [
+    "F42",
+    "Kiwi",
+    "0.9901314699827407"
+   ],
+   [
+    "SingleAttention",
+    "Kiwi",
+    "0.9901314699827407"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Kiwi",
+    "0.9901314699827407"
+   ],
+   [
+    "DeiT-A42",
+    "Brown-Cap-Mushroom",
+    "0.7914799508002455"
+   ],
+   [
+    "F1",
+    "Kiwi",
+    "0.991678390937219"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/151600713.jpg",
+  "truth": "Cucumber",
+  "parent": "Cucumber",
+  "pred": [
+   [
+    "F42",
+    "Zucchini",
+    "0.9179864215420027"
+   ],
+   [
+    "SingleAttention",
+    "Zucchini",
+    "0.9179864215420027"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Zucchini",
+    "0.9179864215420027"
+   ],
+   [
+    "DeiT-A42",
+    "Cucumber",
+    "0.4315543291619626"
+   ],
+   [
+    "F1",
+    "Zucchini",
+    "0.9420141018142917"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/97125534.jpg",
+  "truth": "Golden-Delicious",
+  "parent": "Apple",
+  "pred": [
+   [
+    "F42",
+    "Granny-Smith",
+    "0.5511128237543321"
+   ],
+   [
+    "SingleAttention",
+    "Royal-Gala",
+    "0.8782068589851413"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Royal-Gala",
+    "0.8782068589851413"
+   ],
+   [
+    "DeiT-A42",
+    "Yellow-Bell-Pepper",
+    "0.38582924256505013"
+   ],
+   [
+    "F1",
+    "Granny-Smith",
+    "0.5275743903296345"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/162699888.jpg",
+  "truth": "Pineapple",
+  "parent": "Pineapple",
+  "pred": [
+   [
+    "F42",
+    "Orange",
+    "0.7869497100793481"
+   ],
+   [
+    "SingleAttention",
+    "Orange",
+    "0.7869497100793481"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Orange",
+    "0.7869497100793481"
+   ],
+   [
+    "DeiT-A42",
+    "Asparagus",
+    "0.6671434239431502"
+   ],
+   [
+    "F1",
+    "Orange",
+    "0.7071317348929218"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/29162382.jpg",
+  "truth": "Avocado",
+  "parent": "Avocado",
+  "pred": [
+   [
+    "F42",
+    "Avocado",
+    "0.997960453193914"
+   ],
+   [
+    "SingleAttention",
+    "Avocado",
+    "0.997960453193914"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Avocado",
+    "0.997960453193914"
+   ],
+   [
+    "DeiT-A42",
+    "Lime",
+    "0.883175549089432"
+   ],
+   [
+    "F1",
+    "Avocado",
+    "0.999202065919245"
+   ]
+  ]
+ },
+ {
+  "group": "web_v2 · fixed 42",
+  "path": "pool/51439261.jpg",
+  "truth": "Cucumber",
+  "parent": "Cucumber",
+  "pred": [
+   [
+    "F42",
+    "Avocado",
+    "0.5952147037622565"
+   ],
+   [
+    "SingleAttention",
+    "Avocado",
+    "0.5952147037622565"
+   ],
+   [
+    "SingleAttention+Melon",
+    "Avocado",
+    "0.5952147037622565"
+   ],
+   [
+    "DeiT-A42",
+    "Cucumber",
+    "0.8965773854777692"
+   ],
+   [
+    "F1",
+    "Avocado",
+    "0.6091977521150609"
+   ]
+  ]
+ }
+]

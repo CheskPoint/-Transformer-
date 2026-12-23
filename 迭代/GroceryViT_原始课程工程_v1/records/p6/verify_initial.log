@@ -1,0 +1,41 @@
+M1_42 OK (2485, 81)
+M1_43 OK (2485, 81)
+M1_44 OK (2485, 81)
+M2_42 OK (2485, 81)
+M2_43 OK (2485, 81)
+M2_44 OK (2485, 81)
+M3_42 OK (2485, 124)
+M3_43 OK (2485, 124)
+M3_44 OK (2485, 124)
+M4_42 OK (2485, 124)
+M4_43 OK (2485, 124)
+M4_44 OK (2485, 124)
+M5_42 OK (2485, 81)
+M5_43 OK (2485, 81)
+M5_44 OK (2485, 81)
+P5 268 hashes, 30 weights/checkpoints, 2485 files, 15 predictions OK c6bbef6c839ce5ee53313dd6b5a8969356a7a9470c7f58621b6a2b969154e7cf
+C:\Users\local-user\Desktop\课程实践\GroceryViT\scripts\p6_verify.py:22: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return df.set_index(['model','seed','condition']+extra,verify_integrity=True).sort_index()
+C:\Users\local-user\Desktop\课程实践\GroceryViT\scripts\p6_verify.py:22: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return df.set_index(['model','seed','condition']+extra,verify_integrity=True).sort_index()
+C:\Users\local-user\Desktop\课程实践\GroceryViT\scripts\p6_verify.py:22: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return df.set_index(['model','seed','condition']+extra,verify_integrity=True).sort_index()
+C:\Users\local-user\Desktop\课程实践\GroceryViT\scripts\p6_verify.py:22: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return df.set_index(['model','seed','condition']+extra,verify_integrity=True).sort_index()
+C:\Users\local-user\Desktop\课程实践\GroceryViT\scripts\p6_verify.py:22: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  return df.set_index(['model','seed','condition']+extra,verify_integrity=True).sort_index()
+Clean 15 x 2485 logits, probabilities, predictions, classes, transitions and S0-S4 OK
+Brightness-Low 15 x 2485 logits, probabilities, predictions, classes, transitions and S0-S4 OK
+Brightness-High 15 x 2485 logits, probabilities, predictions, classes, transitions and S0-S4 OK
+Blur-Light 15 x 2485 logits, probabilities, predictions, classes, transitions and S0-S4 OK
+Blur-Strong 15 x 2485 logits, probabilities, predictions, classes, transitions and S0-S4 OK
+Occlusion-Light 15 x 2485 logits, probabilities, predictions, classes, transitions and S0-S4 OK
+Occlusion-Strong 15 x 2485 logits, probabilities, predictions, classes, transitions and S0-S4 OK
+classification 210 summary OK
+classes 13020 summary OK
+strategies 525 summary OK
+changes 210 summary OK
+transitions 105 summary OK
+classification_paired 42 summary OK
+strategies_paired 105 summary OK
+15 timings, 10 distinct cases and 13 figures OK

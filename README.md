@@ -1,53 +1,57 @@
-# GroceryViT · 识物与视觉实验平台
+# GroceryViT 课程实践 · v1–v5
 
-课程版提供单张、摄像头和多图识别。默认高精度模式使用 SingleAttention+Melon seed 42，启动时加载并核对权重。快速模式使用 DeiT-A42。F42、F1、SingleAttention 和 ResNet18 可在模型对比及测试中心使用，M1–M5 保存在早期基准实验中。网页仅在本机运行。
+本仓库按开发顺序收录十个版本。最终版为 F42-Attention。源码和小型结果位于主分支，模型、特征和较大的运行数据位于[本次 Release](https://github.com/CheskPoint/-Transformer-/releases/tag/groceryvit-editions)。
 
-## 运行
+| 版本 | 项目目录 | 运行资料 | 清单中的数据文件数 |
+|---|---|---|---:|
+| v1 | [GroceryViT_原始课程工程_v1](迭代/GroceryViT_原始课程工程_v1/) | P0–P6 运行、15 组模型与预测 | 508 |
+| v2 | [GroceryViT_独立重训练_v2](迭代/GroceryViT_独立重训练_v2/) | 独立重训与冒烟验证 | 23 |
+| v3 | [GroceryViT_V3训练工程_v3](迭代/GroceryViT_V3训练工程_v3/) | V3 训练与验证 | 2,762 |
+| v3.1 | [GroceryViT_V3.1核心实验_v3.1](迭代/GroceryViT_V3.1核心实验_v3.1/) | V3.1 对照实验和跨域评测表 | 2,774 |
+| v3.2 | [GroceryViT_V3.2核心工程_v3.2](迭代/GroceryViT_V3.2核心工程_v3.2/) | V3.2 五阶段实验、候选模型与结果 | 1,350 |
+| v4 | [GroceryViT_课程基础版_v4](迭代/GroceryViT_课程基础版_v4/) | 基础课程演示与评测 | 311 |
+| v4.1 | [GroceryViT_课程网页版_v4.1](迭代/GroceryViT_课程网页版_v4.1/) | 网页演示与评测 | 311 |
+| v4.2 | [GroceryViT_课程模型对比版_v4.2](迭代/GroceryViT_课程模型对比版_v4.2/) | 多模型对照结果 | 311 |
+| v4.3 | [GroceryViT_考核复现版_v4.3](迭代/GroceryViT_考核复现版_v4.3/) | 考核复现与独立评测 | 5,441 |
+| v5 | [GroceryViT_F42-Attention_v5](迭代/GroceryViT_F42-Attention_v5/) | 25 轮训练、三种学习率、三种子复验 | 14,041 |
 
-以本文件所在目录为起点。Windows x64、Python 3.13.9、CPU，使用与封存环境一致的版本。直接解压到较短路径（例如 D:\Grocery），不要从压缩包中双击运行。原电脑可直接双击 course/start.bat，或在 PowerShell 中运行以下命令。新环境先用同版本 Python 安装 shared/requirements.txt，内含 PyTorch 2.12.1 和 torchvision 0.27.1。运行时要求对应的 CPU 构建，见 candidates.json 的 versions。前端已经构建，推理不需要 Node 或联网。
+## 还原与运行
 
-~~~powershell
-python -B -X utf8 course/freeze.py
-python -B -X utf8 course/app.py
-~~~
+在仓库根目录使用 Python 3.13.9。只运行最终版网站时，先运行下列命令。脚本下载 v5 需要的分包并核验文件哈希，已还原的文件可复用。
 
-打开 [识物首页](http://127.0.0.1:8795/) 或 [原研究室](http://127.0.0.1:8795/#/study)。Ctrl+C 停止。端口被占用时，运行前在当前终端设置 $env:GROCERY_PORT='18795'，再访问对应端口。旧工程入口保留用于备份，请勿同时抢占 8795。日志、数据库、足迹图片和备份密钥只写入 course/local，初始为空。默认不自动保存，足迹支持手动保存，设置中可选自动保存、是否保存图片、隐私模式及语音。不会自动导入旧数据库。
+```powershell
+python restore_data.py --version v5
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --index-url https://download.pytorch.org/whl/cpu --no-deps torch==2.12.1+cpu torchvision==0.27.1+cpu
+.\.venv\Scripts\python.exe -m pip install -r .\迭代\GroceryViT_F42-Attention_v5\requirements-windows.txt
+.\启动新版网站.cmd
+```
 
-~~~powershell
-python -B -X utf8 course/app.py shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_003.jpg
-python -B -X utf8 course/app.py shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_003.jpg DeiT-A42
-python -B -X utf8 course/check.py
-python -B -X utf8 course/parity.py
-python -B -X utf8 course/qkv.py
-python -B -X utf8 course/verify_results.py
-~~~
+完整恢复全部版本使用 `python restore_data.py`。也可通过 `--version dataset v1 v3.1 v3.2 v5` 选择课程批量训练所需版本。已有下载包时加 `--assets 本地ZIP文件夹`。Windows 训练环境执行 `.\初始化工作区.ps1` 建立早期代码所需的相对路径，安装相应版本的训练依赖后，以 `.\.venv\Scripts\python.exe Train-Course.py --plan` 查看 36 项计划。新训练使用 `--tag 新批次名` 独立保存输出。
 
-check.py 使用临时数据库，验收六模型同图、F42 主干计算复用、两种日常模式与原版预测一致、异常请求、足迹、29 图开发批测和正式重跑保护。parity.py 比对迁移前的 27 组开发集参考。verify_results.py 从逐样本导出重新核算。使用单独端口和临时数据目录启动验收实例后，可执行 `python -B -X utf8 course/browser_test.py 18795` 核验综合表与源文件一致，并验收各实验页面。另可运行 `python -B -X utf8 course/recognition_browser.py 18795`，用 Chrome、Playwright、模拟摄像头与语音接口检查上传、重新识别、裁剪旋转和批量识别。可在独立终端执行以下自主注意力单测。
+在最终版目录运行 `python reproduce.py verify-public` 可核验公开文件和官方数据；`python course/verify25.py` 可从已分发的逐图预测复算指标。完整网络原图校验需自行备齐获准使用的样本。
 
-~~~powershell
-Push-Location shared/archive/GroceryViT
-python -B -m pytest -p no:cacheprovider -q tests/test_attention.py
-Pop-Location
-~~~
+## 公开范围
 
-## 页面
+各版保留源码、配置、可分发模型、指标、逐样本预测和实验结果。大型数据按照 SHA-256 去重，ZIP 中的对象按清单还原到各自版本。网页本地数据库、密钥、上传记录、依赖环境、现场采集记录和未经逐图核实的网络评测图片不随本次发布分发。网络评测仍可查看已发表的数值结果；从图像重新运行该部分需要自行准备获准使用的图片。正式数据清单收录 Grocery Store Dataset 的训练、验证、测试拆分；数据来源和许可随共用数据保存。
 
-|入口|用途|
-|---|---|
-|[识别](http://127.0.0.1:8795/#/scan) 与 [简易模式](http://127.0.0.1:8795/#/easy)|单张上传、相机、旋转裁剪、两种日常模式、Top-5、粗类回退、拒识与语音。普通识别页可选择多张图片逐张执行，结果在本页查看。语音需本机已安装中文语音包。|
-|[同图对比](http://127.0.0.1:8795/#/study/1)|选择至少两个模型，查看即时预测、参数和文件大小。每行耗时包含解码、变换、主干及分类计算，首次加载单独计入单张识别的全程耗时。共用主干只运行一次，其耗时计入各对应模型的行。|
-|[研究室](http://127.0.0.1:8795/#/study) 与 [实验中心](http://127.0.0.1:8795/#/study/2)|研究室综合表可切换细类、粗类、单种子和多种子，分别展示官方分类、web_v2 跨域与未知误接收、CPU 耗时。ResNet18 无 web_v2 封存结果，耗时引用历史 P6。早期基准可展开查看原 M1–M5 图表。实验中心按阶段、数据集和指标查看及导出训练曲线、混淆矩阵、风险覆盖与历史实验。|
-|[测试中心](http://127.0.0.1:8795/#/study/3)|开发验证 296 张或 29 张重复错例。单任务运行，显示进度、细类正确/错误、耗时和指标。可取消，已完成与取消记录均用唯一文件名保存。官方与 web_v2 已有正式结果，Web 拒绝重复执行，无调参入口。|
-|[错误案例](http://127.0.0.1:8795/#/study/4)|查看 29 张 Grid 重复错例及网络已知类错误，按 Melon、Yoghurt 等筛选。插画仅用于图鉴与识别结果。|
-|[技术决策](http://127.0.0.1:8795/#/study/5)|沿问题、改进、实现、结果、利弊和决策追溯实验。|
-|[足迹](http://127.0.0.1:8795/#/journal)|查询、导出、纠错和删除已保存记录。图鉴、收藏、语音与无障碍设置继续使用原站。|
+公开版的文件完整性清单对应本次发布的文件。历史报告中的绝对路径、旧版压缩包名称和本机目录结构用于描述原实验。
 
-## 文件与资源
+上一版的 [808 MB F42-Attention 交付包](https://github.com/CheskPoint/-Transformer-/releases/tag/f42-attention-final) 保留在历史 Release 中。
 
-- [课程核验](course/audit.md)、[模型选择与正式评价](course/selection.md)、[证据索引](course/evidence/index.json)。该包不含课程报告或答辩 PPT。
-- shared 提供模型推理、评价、任务、站点和公共资源。shared/site 是原 Vue、FastAPI 与 SQLite 站点的集成版，shared/web 是研究室新增页面。shared/archive 的历史目录名用于保持锁定路径兼容。提交包仅提取运行必需文件和证据。大权重已包含，无需访问原训练目录。course/snapshot.json 记录发布快照摘要。请勿自动转换锁定文件行尾。
-- 本地完整版保留原始封存记录。对外版本将 3 个 experts.json 中的 base 绝对路径相对化，重新生成部署清单及摘要。Stage5/source-candidates.json 保留评测时的原清单，原协议摘要与评测回执对应。未改变模型张量、变换、门限、类别映射或统计。official.py、network.py、baseline.py 是正式流程证据，未携带完整历史输入，不是日常测试入口。
-- 数据来源为 [Grocery Store Dataset](https://github.com/marcusklasson/GroceryStoreDataset/tree/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc)，附原许可和引文。附开发集原图。完整训练和官方测试数据可从该版本取得，按原相对路径补入 shared/archive/GroceryStoreDataset-master/dataset/train 与 test，使用 manifest 核对；请不要覆盖已有数据。网络照片的原始链接、署名、许可、哈希和来源组在 shared/archive/GroceryViT_V3.2_Core/web_v2/release/manifest.csv 中，仅收录展示所需的已知类原图，不打包抓取池。各图遵循各自许可。
-- 本地完整版和 GitHub 最终工程还提供 project 研发入口及 [后续清单](project/README.md)，课程独立压缩包不包含 project。原工程备份、训练中间文件、私人数据和历史缓存不随仓库发布。
+## 历史编号对照
 
-从最终 GitHub 检出目录可以运行 `python -B -X utf8 package_course.py` 重建独立课程 ZIP。首次部署请先安装 shared/requirements.txt 中的依赖。课程 ZIP 包含编译好的原站前端，从源码构建可在 shared/site/frontend 运行 `npm ci` 和 `npm run build`。
+| 原归档序号 | 发布版本 | 本次变化 |
+|---|---|---|
+| 1 | v1 | P0–P6 商品识别实验与本机应用 |
+| 2 | v2 | 独立工程，支持 flat、dual 和 hier 层次分类训练 |
+| 3 | v3 | GLH-ViT 训练体系，接入 DINOv2 和冻结特征 |
+| 4 | v3.1 | 沿用 V3 工程，新增 F1 对照与跨域评测 |
+| 5 | v3.2 | V3 增量核心，增加池化、校准、检索与阶段实验 |
+| 6 | v4 | 封装为可运行的课程交付包，默认 SingleAttention+Melon |
+| 7 | v4.1 | 扩展网页、摄像头和多图识别 |
+| 8 | v4.2 | 扩展多模型对照与测试中心 |
+| 9 | v4.3 | 增加冻结训练复现、独立评测与验收材料 |
+| 10 | v5 | 默认模型换为 F42-Attention，25 轮重训并以三个种子复验 |
+
+[逐版改进记录](迭代/版本改进记录.md)

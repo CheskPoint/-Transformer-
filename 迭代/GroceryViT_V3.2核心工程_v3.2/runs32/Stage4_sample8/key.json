@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "train_key": "e073d40947d16c13b5ab9d88a37787315a41076ac56d66b1a6fcac5ea2684cc7",
+  "val_key": "34865b9d1ba223fec220647bab902d72d2700a7770ce821b852fe35565874091",
+  "weight": "51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093",
+  "manifest": "4593f88c09b9fbee44e125df9a4a7bce9d0bf2fc0e08fe7c7ea56d3aed0b8014",
+  "aspect": "resize",
+  "half": true,
+  "keep": true,
+  "grid": [
+    37,
+    37
+  ],
+  "prefix": 1,
+  "dim": 384,
+  "shard": 8,
+  "indices": [
+    [
+      "train",
+      515
+    ],
+    [
+      "train",
+      587
+    ],
+    [
+      "train",
+      1825
+    ],
+    [
+      "train",
+      1954
+    ],
+    [
+      "val",
+      51
+    ],
+    [
+      "val",
+      62
+    ],
+    [
+      "val",
+      191
+    ],
+    [
+      "val",
+      201
+    ]
+  ]
+}

@@ -1,0 +1,61 @@
+C:\Users\local-user\Desktop\�γ�ʵ��\GroceryViT_V3.2_Core\web_v2\collect.py:33: MarkupResemblesLocatorWarning: The input passed in on this line looks more like a URL than HTML or XML.
+
+If you meant to use Beautiful Soup to parse the web page found at a certain URL, then something has gone wrong. You should use an Python package like 'requests' to fetch the content behind the URL. Once you have the content as a string, you can feed that string into Beautiful Soup.
+
+However, if you want to parse some data that happens to look like a URL, then nothing has gone wrong: you are using Beautiful Soup correctly, and this warning is spurious and can be filtered. To make this warning go away, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import MarkupResemblesLocatorWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
+    
+  return ' '.join(BeautifulSoup(str(x),'html.parser').stripped_strings)
+0 Galia melon 3 0
+1 Cantaloupe 45 0
+2 Honeydew melon 21 0
+3 Watermelons 45 0
+4 Arla mild yoghurt 0 0
+5 Yoggi yoghurt 0 0
+6 Valio vanilla yoghurt 0 0
+7 Granny Smith apples 21 0
+8 Golden Delicious apples 4 0
+9 Pink Lady apples 5 0
+10 Conference pears 3 0
+11 Limes fruit 0 0
+12 Lemons 45 0
+13 Avocados 45 0
+14 Bananas 45 0
+15 Kiwifruit 45 0
+16 Mangoes 45 0
+17 Pineapples 45 0
+18 Pomegranates 45 0
+19 Carrots 45 0
+20 Cucumbers 45 0
+21 Eggplants 45 0
+22 Garlic bulbs 11 0
+23 Asparagus 45 0
+24 Orange bell pepper 3 0
+25 Red bell peppers 22 0
+26 Yellow bell peppers 3 0
+27 Green bell peppers 12 0
+28 Oranges fruit 5 0
+29 Satsuma mandarins 1 0
+30 Zucchini 45 0
+31 Ginger root 15 0
+32 Strawberries 45 0
+33 Blueberries 45 0
+34 Broccoli 45 0
+35 Cauliflower 45 0
+36 Dragon fruit 45 0
+37 Rambutan 45 0
+38 Cherries fruit 1 0
+39 Radishes 45 0
+40 Grapes market 1 0
+41 Watermelon market 15 0
+42 Banana market 15 0
+43 Mango market 5 0
+44 Avocado market 0 0
+45 Bell peppers market 0 0
+46 Cucumbers market 0 0
+47 Lemons market 0 0
+48 Carrots market 0 0

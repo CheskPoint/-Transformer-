@@ -1,0 +1,106 @@
+import hashlib
+import json
+from pathlib import Path
+
+from .data import preprocessing, sha
+from .model import MODELS, Grocery
+
+BASE = Path(__file__).resolve().parents[1] / "configs" / "V2-Repro.json"
+
+
+def digest(data):
+    return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
+
+
+def config(path=None, **overrides):
+    defaults = json.loads(BASE.read_text(encoding="utf8"))
+    cfg = dict(defaults, legacy_floor=False)
+    if path:
+        cfg.update(json.loads(Path(path).read_text(encoding="utf-8-sig")))
+    cfg.update({k: v for k, v in overrides.items() if v is not None})
+    if set(cfg) != set(defaults):
+        raise ValueError("配置项错误 " + str(set(cfg) - set(defaults)))
+    for k, options in {
+        "arch": [*MODELS, "resnet"],
+        "mode": ["hier", "single", "flat", "dual"],
+        "pool": ["cls", "mean", "attention"],
+        "augment": ["none", "moderate", "original"],
+        "tta": ["single_view", "adaptive_tta", "fixed_tta"],
+        "calibration": ["grid", "nll", "raw"],
+    }.items():
+        if cfg[k] not in options:
+            raise ValueError(k)
+    if cfg["cache"] and (
+        cfg["unfreeze"]
+        or cfg["progressive"]
+        or cfg["augment"] != "none"
+        or cfg["mixup"]
+    ):
+        raise ValueError("缓存只支持固定冻结、无随机增强、无图像 Mixup")
+    if cfg["progressive"] and (
+        cfg["unfreeze"] != 2 or not 1 < cfg["stages"][0] < cfg["stages"][1]
+    ):
+        raise ValueError("解冻阶段错误")
+    if cfg["weights"] and cfg["scratch"]:
+        raise ValueError("权重冲突")
+    if cfg["hard"] and cfg["mixup"]:
+        raise ValueError("难例逐样本统计要求关闭 Mixup")
+    if (
+        min(cfg["epochs"], cfg["batch"], cfg["min_support"]) < 1
+        or not 0 <= cfg["warmup"] < cfg["epochs"]
+        or cfg["cap"] < 1
+    ):
+        raise ValueError("训练配置错误")
+    for k in (
+        "smooth",
+        "dropout",
+        "target",
+        "wilson_floor",
+        "margin",
+        "agreement",
+        "trigger",
+    ):
+        if not 0 <= cfg[k] <= 1:
+            raise ValueError(k)
+    for k in (
+        "aux",
+        "projection",
+        "lr",
+        "head_lr",
+        "weight_decay",
+        "clip",
+        "mixup",
+        "entropy",
+        "error_cost",
+        "patience",
+    ):
+        if cfg[k] < 0:
+            raise ValueError(k)
+    cfg["spec"] = preprocessing(cfg["arch"])
+    cfg["source"] = MODELS.get(cfg["arch"], "resnet18")
+    cfg["weights_sha"] = sha(cfg["weights"]) if cfg["weights"] else None
+    return cfg
+
+
+def build(meta, cfg, init=False):
+    if init and not cfg["scratch"] and not cfg["weights"] and not cfg["allow_download"]:
+        raise ValueError(
+            "请显式提供 --weights 本地文件，或 --allow-download 允许 timm 获取预训练权重"
+        )
+    if cfg["source"] != MODELS.get(cfg["arch"], "resnet18"):
+        raise ValueError("模型配置不匹配")
+    return Grocery(
+        cfg["arch"],
+        cfg["mode"],
+        meta["parents"],
+        len(meta["coarse_ids"]),
+        cfg["unfreeze"],
+        init and not cfg["scratch"],
+        cfg["pool"],
+        cfg["projection"],
+        cfg["dropout"],
+        cfg["smooth"],
+        cfg["aux"],
+        cfg["weights"] if init else None,
+        cfg["legacy_floor"],
+    )

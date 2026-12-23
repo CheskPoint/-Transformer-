@@ -1,12 +1,1 @@
 * -text
-*.py diff=python
-*.pt binary
-*.jpg binary
-*.png binary
-*.md diff
-*.csv diff
-*.json diff
-*.vue diff
-*.js diff
-*.ts diff
-*.css diff

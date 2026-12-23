@@ -1,0 +1,39 @@
+M1_42 OK (2485, 81)
+M1_43 OK (2485, 81)
+M1_44 OK (2485, 81)
+M2_42 OK (2485, 81)
+M2_43 OK (2485, 81)
+M2_44 OK (2485, 81)
+M3_42 OK (2485, 124)
+M3_43 OK (2485, 124)
+M3_44 OK (2485, 124)
+M4_42 OK (2485, 124)
+M4_43 OK (2485, 124)
+M4_44 OK (2485, 124)
+M5_42 OK (2485, 81)
+M5_43 OK (2485, 81)
+M5_44 OK (2485, 81)
+P5 268 hashes, 30 weights/checkpoints, 2485 files, 15 predictions OK c6bbef6c839ce5ee53313dd6b5a8969356a7a9470c7f58621b6a2b969154e7cf
+M1_42 full frozen
+M1_43 full frozen
+M1_44 full frozen
+M2_42 full frozen
+M2_43 full frozen
+M2_44 full frozen
+M3_42 full frozen
+M3_43 full frozen
+M3_44 full frozen
+M4_42 frozen through block index 10, separate tail
+M4_43 frozen through block index 10, separate tail
+M4_44 frozen through block index 10, separate tail
+M5_42 frozen through block index 10, separate tail
+M5_43 frozen through block index 10, separate tail
+M5_44 frozen through block index 10, separate tail
+15/15 full vs shared logits exactly equal on 16 real perturbed images
+Brightness-Low 32 0.9894406999956118
+Brightness-High 32 0.988175799997407
+Blur-Light 32 1.0282070999965072
+Blur-Strong 32 0.9880086000048323
+Occlusion-Light 32 0.9634637999988627
+Occlusion-Strong 32 0.9514561000105459
+projected seconds for six conditions excluding export 458.8515302659175

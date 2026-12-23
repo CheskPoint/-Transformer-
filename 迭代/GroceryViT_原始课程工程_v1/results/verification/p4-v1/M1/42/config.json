@@ -1,0 +1,69 @@
+{
+  "config": {
+    "status": "integration",
+    "device": "cpu",
+    "threads": 8,
+    "workers": 0,
+    "batch_size": 16,
+    "epochs": 2,
+    "seeds": [
+      42
+    ],
+    "optimizer": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0001,
+    "head_lr": 0.001,
+    "backbone_lr": 1e-05,
+    "lambda_coarse": 0.5,
+    "scheduler": null,
+    "early_stopping": false,
+    "selection": "highest_val_fine_accuracy_earliest_tie",
+    "augmentation": false,
+    "train_shuffle": "paired_epoch_seed",
+    "frozen_cache": [
+      [
+        "M1"
+      ],
+      [
+        "M2",
+        "M3"
+      ]
+    ],
+    "online_only": [
+      "M4",
+      "M5"
+    ],
+    "unfreeze_blocks": 1,
+    "unfreeze_final_norm": true,
+    "full": {
+      "models": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    "seed": 42
+  },
+  "samples": {
+    "train": "7c03255bc3727c6b28277bb7f257c8a96f61794d950b225a466e447007d7d0ec",
+    "val": "dfacf4a67d44d8d7ac1fadfe282ebeaa823aa070137c797af3ed40f134a5289c"
+  },
+  "labels": "c2098df699c2eaa23814c774586c68497be7d7ac087344ac1976aa3e4122f2d5",
+  "pretrained": {
+    "resnet18": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "deit_tiny": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e"
+  },
+  "torch": "2.12.1+cpu",
+  "model": "M1"
+}

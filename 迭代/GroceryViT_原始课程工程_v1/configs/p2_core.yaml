@@ -1,0 +1,9 @@
+device: cpu
+threads: 4
+workers: 0
+seed: 42
+batch_size: 8
+warmup: 2
+repetitions: 5
+lambda_coarse: 0.5
+unfreeze_blocks: 1

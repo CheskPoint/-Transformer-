@@ -1,0 +1,604 @@
+[
+  {
+    "coverage": 0.95,
+    "fine": 0.95,
+    "coarse": 0.93,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 77,
+      "coverage": 60
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.95,
+    "fine": 0.95,
+    "coarse": 0.93,
+    "max_wrong": 0.05,
+    "feasible": 1,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 67,
+      "coverage": 60
+    },
+    "threshold_ids": [
+      93
+    ],
+    "pareto": [
+      {
+        "tf": 0.98,
+        "tc": 0.6,
+        "n": 296,
+        "fine_n": 106,
+        "coarse_n": 178,
+        "coarse_correct_coverage": 0.5675675675675675,
+        "fine_output_coverage": 0.3581081081081081,
+        "reject_rate": 0.04054054054054054,
+        "selective_accuracy": 0.954225352112676,
+        "reject_n": 12,
+        "fine_acc": 0.9716981132075472,
+        "fine_correct_coverage": 0.34797297297297297,
+        "coarse_acc": 0.9438202247191011,
+        "coverage": 0.9594594594594594,
+        "wrong_rate": 0.04391891891891892,
+        "selective_error": 0.045774647887323945,
+        "correct_output_rate": 0.9155405405405406,
+        "consistency": 0.9898648858070374,
+        "fine_ci95": [
+          0.9200729964539736,
+          0.990328891355381
+        ],
+        "coarse_ci95": [
+          0.8996864012187442,
+          0.9692016859956225
+        ],
+        "utility": 0.543918918918919,
+        "feasible": true
+      }
+    ],
+    "winners": [
+      {
+        "wc": 0.4,
+        "cost": 2,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.4871621621621621
+      },
+      {
+        "wc": 0.4,
+        "cost": 3,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.44324324324324316
+      },
+      {
+        "wc": 0.4,
+        "cost": 5,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.35540540540540533
+      },
+      {
+        "wc": 0.6,
+        "cost": 2,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.6006756756756756
+      },
+      {
+        "wc": 0.6,
+        "cost": 3,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.5567567567567566
+      },
+      {
+        "wc": 0.6,
+        "cost": 5,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.4689189189189188
+      },
+      {
+        "wc": 0.8,
+        "cost": 2,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.7141891891891893
+      },
+      {
+        "wc": 0.8,
+        "cost": 3,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.6702702702702703
+      },
+      {
+        "wc": 0.8,
+        "cost": 5,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.5824324324324325
+      }
+    ]
+  },
+  {
+    "coverage": 0.95,
+    "fine": 0.95,
+    "coarse": 0.95,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 77,
+      "coverage": 60
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.95,
+    "fine": 0.95,
+    "coarse": 0.95,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 67,
+      "coverage": 60
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.95,
+    "fine": 0.97,
+    "coarse": 0.93,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 77,
+      "coverage": 60
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.95,
+    "fine": 0.97,
+    "coarse": 0.93,
+    "max_wrong": 0.05,
+    "feasible": 1,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 67,
+      "coverage": 60
+    },
+    "threshold_ids": [
+      93
+    ],
+    "pareto": [
+      {
+        "tf": 0.98,
+        "tc": 0.6,
+        "n": 296,
+        "fine_n": 106,
+        "coarse_n": 178,
+        "coarse_correct_coverage": 0.5675675675675675,
+        "fine_output_coverage": 0.3581081081081081,
+        "reject_rate": 0.04054054054054054,
+        "selective_accuracy": 0.954225352112676,
+        "reject_n": 12,
+        "fine_acc": 0.9716981132075472,
+        "fine_correct_coverage": 0.34797297297297297,
+        "coarse_acc": 0.9438202247191011,
+        "coverage": 0.9594594594594594,
+        "wrong_rate": 0.04391891891891892,
+        "selective_error": 0.045774647887323945,
+        "correct_output_rate": 0.9155405405405406,
+        "consistency": 0.9898648858070374,
+        "fine_ci95": [
+          0.9200729964539736,
+          0.990328891355381
+        ],
+        "coarse_ci95": [
+          0.8996864012187442,
+          0.9692016859956225
+        ],
+        "utility": 0.543918918918919,
+        "feasible": true
+      }
+    ],
+    "winners": [
+      {
+        "wc": 0.4,
+        "cost": 2,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.4871621621621621
+      },
+      {
+        "wc": 0.4,
+        "cost": 3,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.44324324324324316
+      },
+      {
+        "wc": 0.4,
+        "cost": 5,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.35540540540540533
+      },
+      {
+        "wc": 0.6,
+        "cost": 2,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.6006756756756756
+      },
+      {
+        "wc": 0.6,
+        "cost": 3,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.5567567567567566
+      },
+      {
+        "wc": 0.6,
+        "cost": 5,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.4689189189189188
+      },
+      {
+        "wc": 0.8,
+        "cost": 2,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.7141891891891893
+      },
+      {
+        "wc": 0.8,
+        "cost": 3,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.6702702702702703
+      },
+      {
+        "wc": 0.8,
+        "cost": 5,
+        "tf": 0.98,
+        "tc": 0.6,
+        "utility": 0.5824324324324325
+      }
+    ]
+  },
+  {
+    "coverage": 0.95,
+    "fine": 0.97,
+    "coarse": 0.95,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 77,
+      "coverage": 60
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.95,
+    "fine": 0.97,
+    "coarse": 0.95,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 67,
+      "coverage": 60
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.95,
+    "coarse": 0.93,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 77,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.95,
+    "coarse": 0.93,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 67,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.95,
+    "coarse": 0.95,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 77,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.95,
+    "coarse": 0.95,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 67,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.97,
+    "coarse": 0.93,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 77,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.97,
+    "coarse": 0.93,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 67,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.97,
+    "coarse": 0.95,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 77,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.97,
+    "fine": 0.97,
+    "coarse": 0.95,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 67,
+      "coverage": 70
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.95,
+    "coarse": 0.93,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 77,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.95,
+    "coarse": 0.93,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 67,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.95,
+    "coarse": 0.95,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 77,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.95,
+    "coarse": 0.95,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 66,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 67,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.97,
+    "coarse": 0.93,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 77,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.97,
+    "coarse": 0.93,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 32,
+      "wrong_rate": 67,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.97,
+    "coarse": 0.95,
+    "max_wrong": 0.04,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 77,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  },
+  {
+    "coverage": 0.98,
+    "fine": 0.97,
+    "coarse": 0.95,
+    "max_wrong": 0.05,
+    "feasible": 0,
+    "failures": {
+      "fine_accuracy": 90,
+      "coarse_support": 28,
+      "coarse_accuracy": 45,
+      "wrong_rate": 67,
+      "coverage": 80
+    },
+    "threshold_ids": [],
+    "pareto": [],
+    "winners": []
+  }
+]

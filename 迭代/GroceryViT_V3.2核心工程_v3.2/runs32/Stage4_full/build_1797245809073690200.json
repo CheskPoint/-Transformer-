@@ -1,0 +1,11 @@
+{
+  "extract_s": 1990.0110729000007,
+  "forwards": 2928,
+  "reused": 8,
+  "rows": 2936,
+  "cache_bytes": 3173215237,
+  "max_fp16_delta": 0.0078125,
+  "max_embedding_delta": 0.0,
+  "estimated_payload": 3172080824,
+  "key": "bfb39e020682f598ffa0e7828bd0267845fd3505b984a85a3b6a0659de32df25"
+}

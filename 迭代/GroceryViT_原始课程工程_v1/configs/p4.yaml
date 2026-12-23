@@ -1,0 +1,24 @@
+status: formal_p4
+device: cpu
+threads: 8
+workers: 0
+batch_size: 16
+epochs: 20
+seeds: [42, 43, 44]
+optimizer: AdamW
+betas: [0.9, 0.999]
+eps: 1.0e-8
+weight_decay: 0.0001
+head_lr: 0.001
+backbone_lr: 0.00001
+lambda_coarse: 0.5
+scheduler: null
+early_stopping: false
+selection: highest_val_fine_accuracy_earliest_tie
+augmentation: false
+train_shuffle: paired_epoch_seed
+frozen_cache: [[M1], [M2, M3]]
+online_only: [M4, M5]
+unfreeze_blocks: 1
+unfreeze_final_norm: true
+full: {models: [M1, M2, M3, M4, M5], seeds: [42, 43, 44]}

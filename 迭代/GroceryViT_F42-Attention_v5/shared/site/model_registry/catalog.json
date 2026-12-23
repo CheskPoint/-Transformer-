@@ -1,0 +1,837 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "苹果",
+      "en": "Apple"
+    },
+    {
+      "id": 1,
+      "name": "牛油果",
+      "en": "Avocado"
+    },
+    {
+      "id": 2,
+      "name": "香蕉",
+      "en": "Banana"
+    },
+    {
+      "id": 3,
+      "name": "猕猴桃",
+      "en": "Kiwi"
+    },
+    {
+      "id": 4,
+      "name": "柠檬",
+      "en": "Lemon"
+    },
+    {
+      "id": 5,
+      "name": "青柠",
+      "en": "Lime"
+    },
+    {
+      "id": 6,
+      "name": "芒果",
+      "en": "Mango"
+    },
+    {
+      "id": 7,
+      "name": "瓜类",
+      "en": "Melon"
+    },
+    {
+      "id": 8,
+      "name": "油桃",
+      "en": "Nectarine"
+    },
+    {
+      "id": 9,
+      "name": "橙子",
+      "en": "Orange"
+    },
+    {
+      "id": 10,
+      "name": "木瓜",
+      "en": "Papaya"
+    },
+    {
+      "id": 11,
+      "name": "百香果",
+      "en": "Passion-Fruit"
+    },
+    {
+      "id": 12,
+      "name": "桃子",
+      "en": "Peach"
+    },
+    {
+      "id": 13,
+      "name": "梨",
+      "en": "Pear"
+    },
+    {
+      "id": 14,
+      "name": "菠萝",
+      "en": "Pineapple"
+    },
+    {
+      "id": 15,
+      "name": "李子",
+      "en": "Plum"
+    },
+    {
+      "id": 16,
+      "name": "石榴",
+      "en": "Pomegranate"
+    },
+    {
+      "id": 17,
+      "name": "红西柚",
+      "en": "Red-Grapefruit"
+    },
+    {
+      "id": 18,
+      "name": "温州蜜柑",
+      "en": "Satsumas"
+    },
+    {
+      "id": 19,
+      "name": "果汁",
+      "en": "Juice"
+    },
+    {
+      "id": 20,
+      "name": "牛奶",
+      "en": "Milk"
+    },
+    {
+      "id": 21,
+      "name": "燕麦酸奶",
+      "en": "Oatghurt"
+    },
+    {
+      "id": 22,
+      "name": "燕麦奶",
+      "en": "Oat-Milk"
+    },
+    {
+      "id": 23,
+      "name": "酸奶油",
+      "en": "Sour-Cream"
+    },
+    {
+      "id": 24,
+      "name": "酸牛奶",
+      "en": "Sour-Milk"
+    },
+    {
+      "id": 25,
+      "name": "大豆酸奶",
+      "en": "Soyghurt"
+    },
+    {
+      "id": 26,
+      "name": "豆奶",
+      "en": "Soy-Milk"
+    },
+    {
+      "id": 27,
+      "name": "酸奶",
+      "en": "Yoghurt"
+    },
+    {
+      "id": 28,
+      "name": "芦笋",
+      "en": "Asparagus"
+    },
+    {
+      "id": 29,
+      "name": "茄子",
+      "en": "Aubergine"
+    },
+    {
+      "id": 30,
+      "name": "卷心菜",
+      "en": "Cabbage"
+    },
+    {
+      "id": 31,
+      "name": "胡萝卜",
+      "en": "Carrots"
+    },
+    {
+      "id": 32,
+      "name": "黄瓜",
+      "en": "Cucumber"
+    },
+    {
+      "id": 33,
+      "name": "大蒜",
+      "en": "Garlic"
+    },
+    {
+      "id": 34,
+      "name": "生姜",
+      "en": "Ginger"
+    },
+    {
+      "id": 35,
+      "name": "大葱",
+      "en": "Leek"
+    },
+    {
+      "id": 36,
+      "name": "蘑菇",
+      "en": "Mushroom"
+    },
+    {
+      "id": 37,
+      "name": "洋葱",
+      "en": "Onion"
+    },
+    {
+      "id": 38,
+      "name": "甜椒",
+      "en": "Pepper"
+    },
+    {
+      "id": 39,
+      "name": "马铃薯类",
+      "en": "Potato"
+    },
+    {
+      "id": 40,
+      "name": "甜菜根",
+      "en": "Red-Beet"
+    },
+    {
+      "id": 41,
+      "name": "番茄",
+      "en": "Tomato"
+    },
+    {
+      "id": 42,
+      "name": "西葫芦",
+      "en": "Zucchini"
+    }
+  ],
+  "products": [
+    {
+      "id": 0,
+      "name": "金冠苹果",
+      "en": "Golden-Delicious",
+      "parent": 0
+    },
+    {
+      "id": 1,
+      "name": "澳洲青苹果",
+      "en": "Granny-Smith",
+      "parent": 0
+    },
+    {
+      "id": 2,
+      "name": "粉红佳人苹果",
+      "en": "Pink-Lady",
+      "parent": 0
+    },
+    {
+      "id": 3,
+      "name": "红蛇果",
+      "en": "Red-Delicious",
+      "parent": 0
+    },
+    {
+      "id": 4,
+      "name": "皇家嘎啦苹果",
+      "en": "Royal-Gala",
+      "parent": 0
+    },
+    {
+      "id": 5,
+      "name": "牛油果",
+      "en": "Avocado",
+      "parent": 1
+    },
+    {
+      "id": 6,
+      "name": "香蕉",
+      "en": "Banana",
+      "parent": 2
+    },
+    {
+      "id": 7,
+      "name": "猕猴桃",
+      "en": "Kiwi",
+      "parent": 3
+    },
+    {
+      "id": 8,
+      "name": "柠檬",
+      "en": "Lemon",
+      "parent": 4
+    },
+    {
+      "id": 9,
+      "name": "青柠",
+      "en": "Lime",
+      "parent": 5
+    },
+    {
+      "id": 10,
+      "name": "芒果",
+      "en": "Mango",
+      "parent": 6
+    },
+    {
+      "id": 11,
+      "name": "哈密瓜",
+      "en": "Cantaloupe",
+      "parent": 7
+    },
+    {
+      "id": 12,
+      "name": "加利亚甜瓜",
+      "en": "Galia-Melon",
+      "parent": 7
+    },
+    {
+      "id": 13,
+      "name": "蜜瓜",
+      "en": "Honeydew-Melon",
+      "parent": 7
+    },
+    {
+      "id": 14,
+      "name": "西瓜",
+      "en": "Watermelon",
+      "parent": 7
+    },
+    {
+      "id": 15,
+      "name": "油桃",
+      "en": "Nectarine",
+      "parent": 8
+    },
+    {
+      "id": 16,
+      "name": "橙子",
+      "en": "Orange",
+      "parent": 9
+    },
+    {
+      "id": 17,
+      "name": "木瓜",
+      "en": "Papaya",
+      "parent": 10
+    },
+    {
+      "id": 18,
+      "name": "百香果",
+      "en": "Passion-Fruit",
+      "parent": 11
+    },
+    {
+      "id": 19,
+      "name": "水蜜桃",
+      "en": "Peach",
+      "parent": 12
+    },
+    {
+      "id": 20,
+      "name": "安茹梨",
+      "en": "Anjou",
+      "parent": 13
+    },
+    {
+      "id": 21,
+      "name": "康佛伦斯梨",
+      "en": "Conference",
+      "parent": 13
+    },
+    {
+      "id": 22,
+      "name": "凯撒梨",
+      "en": "Kaiser",
+      "parent": 13
+    },
+    {
+      "id": 23,
+      "name": "菠萝",
+      "en": "Pineapple",
+      "parent": 14
+    },
+    {
+      "id": 24,
+      "name": "李子",
+      "en": "Plum",
+      "parent": 15
+    },
+    {
+      "id": 25,
+      "name": "石榴",
+      "en": "Pomegranate",
+      "parent": 16
+    },
+    {
+      "id": 26,
+      "name": "红西柚",
+      "en": "Red-Grapefruit",
+      "parent": 17
+    },
+    {
+      "id": 27,
+      "name": "温州蜜柑",
+      "en": "Satsumas",
+      "parent": 18
+    },
+    {
+      "id": 28,
+      "name": "Bravo 苹果汁",
+      "en": "Bravo-Apple-Juice",
+      "parent": 19
+    },
+    {
+      "id": 29,
+      "name": "Bravo 橙汁",
+      "en": "Bravo-Orange-Juice",
+      "parent": 19
+    },
+    {
+      "id": 30,
+      "name": "God Morgon 苹果汁",
+      "en": "God-Morgon-Apple-Juice",
+      "parent": 19
+    },
+    {
+      "id": 31,
+      "name": "God Morgon 橙汁",
+      "en": "God-Morgon-Orange-Juice",
+      "parent": 19
+    },
+    {
+      "id": 32,
+      "name": "God Morgon 橙与红西柚汁",
+      "en": "God-Morgon-Orange-Red-Grapefruit-Juice",
+      "parent": 19
+    },
+    {
+      "id": 33,
+      "name": "God Morgon 红西柚汁",
+      "en": "God-Morgon-Red-Grapefruit-Juice",
+      "parent": 19
+    },
+    {
+      "id": 34,
+      "name": "Tropicana 苹果汁",
+      "en": "Tropicana-Apple-Juice",
+      "parent": 19
+    },
+    {
+      "id": 35,
+      "name": "Tropicana 金西柚汁",
+      "en": "Tropicana-Golden-Grapefruit",
+      "parent": 19
+    },
+    {
+      "id": 36,
+      "name": "Tropicana 柔滑果汁",
+      "en": "Tropicana-Juice-Smooth",
+      "parent": 19
+    },
+    {
+      "id": 37,
+      "name": "Tropicana 晨间柑橘汁",
+      "en": "Tropicana-Mandarin-Morning",
+      "parent": 19
+    },
+    {
+      "id": 38,
+      "name": "Arla 有机中脂牛奶",
+      "en": "Arla-Ecological-Medium-Fat-Milk",
+      "parent": 20
+    },
+    {
+      "id": 39,
+      "name": "Arla 乳糖系列中脂牛奶",
+      "en": "Arla-Lactose-Medium-Fat-Milk",
+      "parent": 20
+    },
+    {
+      "id": 40,
+      "name": "Arla 中脂牛奶",
+      "en": "Arla-Medium-Fat-Milk",
+      "parent": 20
+    },
+    {
+      "id": 41,
+      "name": "Arla 标准牛奶",
+      "en": "Arla-Standard-Milk",
+      "parent": 20
+    },
+    {
+      "id": 42,
+      "name": "Garant 有机中脂牛奶",
+      "en": "Garant-Ecological-Medium-Fat-Milk",
+      "parent": 20
+    },
+    {
+      "id": 43,
+      "name": "Garant 有机标准牛奶",
+      "en": "Garant-Ecological-Standard-Milk",
+      "parent": 20
+    },
+    {
+      "id": 44,
+      "name": "Oatly 原味燕麦酸奶",
+      "en": "Oatly-Natural-Oatghurt",
+      "parent": 21
+    },
+    {
+      "id": 45,
+      "name": "Oatly 燕麦奶",
+      "en": "Oatly-Oat-Milk",
+      "parent": 22
+    },
+    {
+      "id": 46,
+      "name": "Arla 有机酸奶油",
+      "en": "Arla-Ecological-Sour-Cream",
+      "parent": 23
+    },
+    {
+      "id": 47,
+      "name": "Arla 酸奶油",
+      "en": "Arla-Sour-Cream",
+      "parent": 23
+    },
+    {
+      "id": 48,
+      "name": "Arla 酸牛奶",
+      "en": "Arla-Sour-Milk",
+      "parent": 24
+    },
+    {
+      "id": 49,
+      "name": "Alpro 蓝莓大豆酸奶",
+      "en": "Alpro-Blueberry-Soyghurt",
+      "parent": 25
+    },
+    {
+      "id": 50,
+      "name": "Alpro 香草大豆酸奶",
+      "en": "Alpro-Vanilla-Soyghurt",
+      "parent": 25
+    },
+    {
+      "id": 51,
+      "name": "Alpro 鲜豆奶",
+      "en": "Alpro-Fresh-Soy-Milk",
+      "parent": 26
+    },
+    {
+      "id": 52,
+      "name": "Alpro 常温豆奶",
+      "en": "Alpro-Shelf-Soy-Milk",
+      "parent": 26
+    },
+    {
+      "id": 53,
+      "name": "Arla 温和香草酸奶",
+      "en": "Arla-Mild-Vanilla-Yoghurt",
+      "parent": 27
+    },
+    {
+      "id": 54,
+      "name": "Arla 原味温和低脂酸奶",
+      "en": "Arla-Natural-Mild-Low-Fat-Yoghurt",
+      "parent": 27
+    },
+    {
+      "id": 55,
+      "name": "Arla 原味酸奶",
+      "en": "Arla-Natural-Yoghurt",
+      "parent": 27
+    },
+    {
+      "id": 56,
+      "name": "Valio 香草酸奶",
+      "en": "Valio-Vanilla-Yoghurt",
+      "parent": 27
+    },
+    {
+      "id": 57,
+      "name": "Yoggi 草莓酸奶",
+      "en": "Yoggi-Strawberry-Yoghurt",
+      "parent": 27
+    },
+    {
+      "id": 58,
+      "name": "Yoggi 香草酸奶",
+      "en": "Yoggi-Vanilla-Yoghurt",
+      "parent": 27
+    },
+    {
+      "id": 59,
+      "name": "芦笋",
+      "en": "Asparagus",
+      "parent": 28
+    },
+    {
+      "id": 60,
+      "name": "茄子",
+      "en": "Aubergine",
+      "parent": 29
+    },
+    {
+      "id": 61,
+      "name": "卷心菜",
+      "en": "Cabbage",
+      "parent": 30
+    },
+    {
+      "id": 62,
+      "name": "胡萝卜",
+      "en": "Carrots",
+      "parent": 31
+    },
+    {
+      "id": 63,
+      "name": "黄瓜",
+      "en": "Cucumber",
+      "parent": 32
+    },
+    {
+      "id": 64,
+      "name": "大蒜",
+      "en": "Garlic",
+      "parent": 33
+    },
+    {
+      "id": 65,
+      "name": "生姜",
+      "en": "Ginger",
+      "parent": 34
+    },
+    {
+      "id": 66,
+      "name": "大葱",
+      "en": "Leek",
+      "parent": 35
+    },
+    {
+      "id": 67,
+      "name": "褐帽蘑菇",
+      "en": "Brown-Cap-Mushroom",
+      "parent": 36
+    },
+    {
+      "id": 68,
+      "name": "黄洋葱",
+      "en": "Yellow-Onion",
+      "parent": 37
+    },
+    {
+      "id": 69,
+      "name": "青甜椒",
+      "en": "Green-Bell-Pepper",
+      "parent": 38
+    },
+    {
+      "id": 70,
+      "name": "橙甜椒",
+      "en": "Orange-Bell-Pepper",
+      "parent": 38
+    },
+    {
+      "id": 71,
+      "name": "红甜椒",
+      "en": "Red-Bell-Pepper",
+      "parent": 38
+    },
+    {
+      "id": 72,
+      "name": "黄甜椒",
+      "en": "Yellow-Bell-Pepper",
+      "parent": 38
+    },
+    {
+      "id": 73,
+      "name": "粉质马铃薯",
+      "en": "Floury-Potato",
+      "parent": 39
+    },
+    {
+      "id": 74,
+      "name": "紧实马铃薯",
+      "en": "Solid-Potato",
+      "parent": 39
+    },
+    {
+      "id": 75,
+      "name": "红薯",
+      "en": "Sweet-Potato",
+      "parent": 39
+    },
+    {
+      "id": 76,
+      "name": "甜菜根",
+      "en": "Red-Beet",
+      "parent": 40
+    },
+    {
+      "id": 77,
+      "name": "牛排番茄",
+      "en": "Beef-Tomato",
+      "parent": 41
+    },
+    {
+      "id": 78,
+      "name": "普通番茄",
+      "en": "Regular-Tomato",
+      "parent": 41
+    },
+    {
+      "id": 79,
+      "name": "串番茄",
+      "en": "Vine-Tomato",
+      "parent": 41
+    },
+    {
+      "id": 80,
+      "name": "西葫芦",
+      "en": "Zucchini",
+      "parent": 42
+    }
+  ],
+  "art": {
+    "fine": [
+      "/art/fine0.svg",
+      "/art/fine1.svg",
+      "/art/fine2.svg",
+      "/art/fine3.svg",
+      "/art/fine4.svg",
+      "/art/fine5.svg",
+      "/art/fine6.svg",
+      "/art/fine7.svg",
+      "/art/fine8.svg",
+      "/art/fine9.svg",
+      "/art/fine10.svg",
+      "/art/fine11.svg",
+      "/art/fine12.svg",
+      "/art/fine13.svg",
+      "/art/fine14.svg",
+      "/art/fine15.svg",
+      "/art/fine16.svg",
+      "/art/fine17.svg",
+      "/art/fine18.svg",
+      "/art/fine19.svg",
+      "/art/fine20.svg",
+      "/art/fine21.svg",
+      "/art/fine22.svg",
+      "/art/fine23.svg",
+      "/art/fine24.svg",
+      "/art/fine25.svg",
+      "/art/fine26.svg",
+      "/art/fine27.svg",
+      "/art/fine28.svg",
+      "/art/fine29.svg",
+      "/art/fine30.svg",
+      "/art/fine31.svg",
+      "/art/fine32.svg",
+      "/art/fine33.svg",
+      "/art/fine34.svg",
+      "/art/fine35.svg",
+      "/art/fine36.svg",
+      "/art/fine37.svg",
+      "/art/fine38.svg",
+      "/art/fine39.svg",
+      "/art/fine40.svg",
+      "/art/fine41.svg",
+      "/art/fine42.svg",
+      "/art/fine43.svg",
+      "/art/fine44.svg",
+      "/art/fine45.svg",
+      "/art/fine46.svg",
+      "/art/fine47.svg",
+      "/art/fine48.svg",
+      "/art/fine49.svg",
+      "/art/fine50.svg",
+      "/art/fine51.svg",
+      "/art/fine52.svg",
+      "/art/fine53.svg",
+      "/art/fine54.svg",
+      "/art/fine55.svg",
+      "/art/fine56.svg",
+      "/art/fine57.svg",
+      "/art/fine58.svg",
+      "/art/fine59.svg",
+      "/art/fine60.svg",
+      "/art/fine61.svg",
+      "/art/fine62.svg",
+      "/art/fine63.svg",
+      "/art/fine64.svg",
+      "/art/fine65.svg",
+      "/art/fine66.svg",
+      "/art/fine67.svg",
+      "/art/fine68.svg",
+      "/art/fine69.svg",
+      "/art/fine70.svg",
+      "/art/fine71.svg",
+      "/art/fine72.svg",
+      "/art/fine73.svg",
+      "/art/fine74.svg",
+      "/art/fine75.svg",
+      "/art/fine76.svg",
+      "/art/fine77.svg",
+      "/art/fine78.svg",
+      "/art/fine79.svg",
+      "/art/fine80.svg"
+    ],
+    "coarse": [
+      "/art/coarse0.svg",
+      "/art/coarse1.svg",
+      "/art/coarse2.svg",
+      "/art/coarse3.svg",
+      "/art/coarse4.svg",
+      "/art/coarse5.svg",
+      "/art/coarse6.svg",
+      "/art/coarse7.svg",
+      "/art/coarse8.svg",
+      "/art/coarse9.svg",
+      "/art/coarse10.svg",
+      "/art/coarse11.svg",
+      "/art/coarse12.svg",
+      "/art/coarse13.svg",
+      "/art/coarse14.svg",
+      "/art/coarse15.svg",
+      "/art/coarse16.svg",
+      "/art/coarse17.svg",
+      "/art/coarse18.svg",
+      "/art/coarse19.svg",
+      "/art/coarse20.svg",
+      "/art/coarse21.svg",
+      "/art/coarse22.svg",
+      "/art/coarse23.svg",
+      "/art/coarse24.svg",
+      "/art/coarse25.svg",
+      "/art/coarse26.svg",
+      "/art/coarse27.svg",
+      "/art/coarse28.svg",
+      "/art/coarse29.svg",
+      "/art/coarse30.svg",
+      "/art/coarse31.svg",
+      "/art/coarse32.svg",
+      "/art/coarse33.svg",
+      "/art/coarse34.svg",
+      "/art/coarse35.svg",
+      "/art/coarse36.svg",
+      "/art/coarse37.svg",
+      "/art/coarse38.svg",
+      "/art/coarse39.svg",
+      "/art/coarse40.svg",
+      "/art/coarse41.svg",
+      "/art/coarse42.svg"
+    ]
+  }
+}

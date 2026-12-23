@@ -1,0 +1,14 @@
+{
+  "bytes_payload": 909312,
+  "views": 1,
+  "seed": 42,
+  "flip_ids": [],
+  "view_schedule": "original; v%3=0,1 jitter .12; v%3=2 crop .88-1; v%3=0 allowed flip",
+  "expected_forwards": 296,
+  "extract_s": 0.0,
+  "read_s": 0.2136065000522649,
+  "migrated": 0,
+  "computed": 0,
+  "max_abs_error": 0.0,
+  "bytes_disk": 923807
+}

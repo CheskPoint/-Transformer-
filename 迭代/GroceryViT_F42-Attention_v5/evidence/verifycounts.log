@@ -1,0 +1,17 @@
+M1 0.660362 0.633642
+M2 0.654326 0.625864
+M3 0.654326 0.625864
+M4 0.677666 0.651904
+M5 0.673239 0.649467
+F42 0.863984 0.844095
+F42-CLS 0.877666 0.863819
+F42-Attention 0.929175 0.927884
+F1 0.8833 0.871786
+DeiT-A42 0.75493 0.742254
+SingleAttention 0.923139 0.922218
+SingleAttention+Melon 0.922334 0.921547
+PASS 12 models, official order, Accuracy and Macro-F1
+PASS seed 42 official and web
+PASS seed 43 official and web
+PASS seed 44 official and web
+PASS multi-seed means and sample standard deviations

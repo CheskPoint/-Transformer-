@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "models": [
+    "SingleAttention-Sibling"
+  ],
+  "prepare_s": 3.781230999986292,
+  "cache_check_s": 5.24183240000275
+}

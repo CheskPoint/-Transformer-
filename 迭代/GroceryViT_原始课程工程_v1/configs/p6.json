@@ -1,0 +1,9 @@
+{
+  "p5_sha256": "c6bbef6c839ce5ee53313dd6b5a8969356a7a9470c7f58621b6a2b969154e7cf",
+  "conditions": {"Clean":1,"Brightness-Low":0.6,"Brightness-High":1.4,"Blur-Light":1,"Blur-Strong":2,"Occlusion-Light":0.1,"Occlusion-Strong":0.25},
+  "seed": 2026, "threads":8, "batch":16, "chunk":128,
+  "blur":"reflect, kernel=2*ceil(3*sigma)+1",
+  "occlusion":"black RGB, side round(224*sqrt(area)), SHA256(seed:sample_id), first two big-endian uint64 modulo valid offsets",
+  "efficiency":{"batch":1,"warmup":20,"measure":100,"threads":8,"input":"120 evenly spaced official images, same order, independent process per run, full forward"},
+  "cases":"P5 index priority then official order, distinct IDs, descriptive only"
+}

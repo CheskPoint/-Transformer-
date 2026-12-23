@@ -1,0 +1,17 @@
+{
+  "epochs": 40,
+  "lr": 0.01,
+  "decay": 0.001,
+  "alphas": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "gap": 0.2,
+  "base": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3.2_Core\\runs32\\Stage4_Formal\\43\\SingleAttention",
+  "seed": 43,
+  "fit_s": {
+    "7": 0.0444982000044547,
+    "27": 0.04925939999520779
+  }
+}

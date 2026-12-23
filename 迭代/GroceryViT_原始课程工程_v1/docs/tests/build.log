@@ -1,0 +1,19 @@
+
+> frontend@1.0.0 build
+> vue-tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 2840 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:   0.31 kB
+dist/assets/index-BTG_8dw2.css   11.99 kB │ gzip:   3.94 kB
+dist/assets/index-l9BsKl7F.js   150.15 kB │ gzip:  58.06 kB
+dist/assets/Study-BXURq3Bz.js   592.02 kB │ gzip: 201.95 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 9.39s

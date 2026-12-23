@@ -1,0 +1,27 @@
+﻿model,reference,mean_pp,boot_low_pp,boot_high_pp,always_corrected,always_introduced
+SingleAttention,Mean,1.4639639639639637,-0.11261261261261254,3.153153153153153,2,0
+SingleAttention,Projection-Sibling,2.0270270270270268,0.3378378378378378,3.941441441441441,2,0
+SingleAttention / Both-0.25,SingleAttention,-0.1126126126126126,-0.3378378378378378,0.0,0,0
+SingleAttention / Both-0.25,Projection-Sibling,1.9144144144144142,0.2252252252252252,3.7162162162162162,2,0
+SingleAttention / Both-0.5,SingleAttention,-0.2252252252252252,-0.563063063063063,0.0,0,0
+SingleAttention / Both-0.5,Projection-Sibling,1.8018018018018016,0.11261261261261264,3.603603603603603,2,0
+SingleAttention / Both-1.0,SingleAttention,-0.1126126126126126,-0.7882882882882882,0.4504504504504504,0,0
+SingleAttention / Both-1.0,Projection-Sibling,1.9144144144144142,0.1126126126126126,3.8288288288288284,2,0
+SingleAttention / Melon-0.25,SingleAttention,-0.1126126126126126,-0.3378378378378378,0.0,0,0
+SingleAttention / Melon-0.25,Projection-Sibling,1.9144144144144142,0.2252252252252252,3.7162162162162162,2,0
+SingleAttention / Melon-0.5,SingleAttention,-0.1126126126126126,-0.3378378378378378,0.0,0,0
+SingleAttention / Melon-0.5,Projection-Sibling,1.9144144144144142,0.2252252252252252,3.7162162162162162,2,0
+SingleAttention / Melon-1.0,SingleAttention,0.0,-0.3378378378378378,0.3378378378378378,0,0
+SingleAttention / Melon-1.0,Projection-Sibling,2.027027027027027,0.3378378378378378,3.941441441441441,2,0
+SingleAttention / Uncertain-0.25,SingleAttention,0.0,0.0,0.0,0,0
+SingleAttention / Uncertain-0.25,Projection-Sibling,2.0270270270270268,0.3378378378378378,3.941441441441441,2,0
+SingleAttention / Uncertain-0.5,SingleAttention,0.0,0.0,0.0,0,0
+SingleAttention / Uncertain-0.5,Projection-Sibling,2.0270270270270268,0.3378378378378378,3.941441441441441,2,0
+SingleAttention / Uncertain-1.0,SingleAttention,0.0,0.0,0.0,0,0
+SingleAttention / Uncertain-1.0,Projection-Sibling,2.0270270270270268,0.3378378378378378,3.941441441441441,2,0
+SingleAttention / Yoghurt-0.25,SingleAttention,0.0,0.0,0.0,0,0
+SingleAttention / Yoghurt-0.25,Projection-Sibling,2.0270270270270268,0.3378378378378378,3.941441441441441,2,0
+SingleAttention / Yoghurt-0.5,SingleAttention,0.0,0.0,0.0,0,0
+SingleAttention / Yoghurt-0.5,Projection-Sibling,2.0270270270270268,0.3378378378378378,3.941441441441441,2,0
+SingleAttention / Yoghurt-1.0,SingleAttention,-0.1126126126126126,-0.6756756756756755,0.3378378378378378,0,0
+SingleAttention / Yoghurt-1.0,Projection-Sibling,1.9144144144144142,0.11261261261261264,3.941441441441441,2,0

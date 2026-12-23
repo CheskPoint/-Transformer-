@@ -1,0 +1,31 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\local-user\Desktop\课程实践\GroceryViT\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\local-user\Desktop\课程实践\GroceryViT
+plugins: anyio-4.12.0, platformdirs-4.13.5
+collecting ... collected 20 items
+
+tests/test_attention.py::test_mhsa_matches_torch_and_backpropagates[5-12] MHSA shape=(2, 5, 12) max_output_diff=0 max_attention_diff=0 rtol=atol=1e-5
+PASSED
+tests/test_attention.py::test_mhsa_matches_torch_and_backpropagates[197-192] MHSA shape=(2, 197, 192) max_output_diff=0 max_attention_diff=0 rtol=atol=1e-5
+PASSED
+tests/test_attention.py::test_mhsa_rejects_nondivisible_heads PASSED
+tests/test_classification.py::test_raw_logit_joint_ce_and_independent_fine_gradient PASSED
+tests/test_classification.py::test_class_probabilities_use_parent_sums_or_coarse_head PASSED
+tests/test_classification.py::test_graded_rule_includes_threshold_equalities_and_rejects_conflicts PASSED
+tests/test_classification.py::test_cache_round_trip_rejects_misaligned_samples_or_labels PASSED
+tests/test_data_audit.py::test_label_indices_follow_ids_and_parent_mapping PASSED
+tests/test_data_audit.py::test_label_conflicts_are_rejected[A,1,Root,3\nB,1,Other,7\n-Repeated fine ID] PASSED
+tests/test_data_audit.py::test_label_conflicts_are_rejected[A,1,Root,3\nB,2,Other,3\n-Conflicting names] PASSED
+tests/test_data_audit.py::test_paths_reject_external_or_special_locations[] PASSED
+tests/test_data_audit.py::test_paths_reject_external_or_special_locations[/outside.jpg] PASSED
+tests/test_data_audit.py::test_paths_reject_external_or_special_locations[..\\outside.jpg] PASSED
+tests/test_data_audit.py::test_paths_reject_external_or_special_locations[x/../outside.jpg] PASSED
+tests/test_data_audit.py::test_paths_reject_external_or_special_locations[C:outside.jpg] PASSED
+tests/test_data_audit.py::test_paths_reject_external_or_special_locations[\\\\host\\share\\outside.jpg] PASSED
+tests/test_data_audit.py::test_paths_reject_external_or_special_locations[x.jpg:stream] PASSED
+tests/test_data_audit.py::test_paths_accept_official_separators PASSED
+tests/test_data_audit.py::test_exact_duplicate_checks_path_and_content_independently PASSED
+tests/test_data_audit.py::test_near_duplicate_band_search_includes_boundary_and_excludes_exact_bytes PASSED
+
+============================= 20 passed in 8.17s ==============================

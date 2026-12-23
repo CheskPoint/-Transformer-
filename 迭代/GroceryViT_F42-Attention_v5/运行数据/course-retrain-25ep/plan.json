@@ -1,0 +1,326 @@
+[
+  {
+    "method": "M1",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\M1\\42"
+  },
+  {
+    "method": "M2",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\M2\\42"
+  },
+  {
+    "method": "M3",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\M3\\42"
+  },
+  {
+    "method": "M4",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\M4\\42"
+  },
+  {
+    "method": "M5",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\M5\\42"
+  },
+  {
+    "method": "F42",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\F42"
+  },
+  {
+    "method": "F42-CLS",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\F42-CLS"
+  },
+  {
+    "method": "F42-Attention",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\F42-Attention"
+  },
+  {
+    "method": "F1",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\F1"
+  },
+  {
+    "method": "DeiT-A42",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\DeiT-A42"
+  },
+  {
+    "method": "SingleAttention",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\SingleAttention"
+  },
+  {
+    "method": "SingleAttention+Melon",
+    "head_lr": "0.0003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.0003\\SingleAttention+Melon"
+  },
+  {
+    "method": "M1",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\M1\\42"
+  },
+  {
+    "method": "M2",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\M2\\42"
+  },
+  {
+    "method": "M3",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\M3\\42"
+  },
+  {
+    "method": "M4",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\M4\\42"
+  },
+  {
+    "method": "M5",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\M5\\42"
+  },
+  {
+    "method": "F42",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\F42"
+  },
+  {
+    "method": "F42-CLS",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\F42-CLS"
+  },
+  {
+    "method": "F42-Attention",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\F42-Attention"
+  },
+  {
+    "method": "F1",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\F1"
+  },
+  {
+    "method": "DeiT-A42",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\DeiT-A42"
+  },
+  {
+    "method": "SingleAttention",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\SingleAttention"
+  },
+  {
+    "method": "SingleAttention+Melon",
+    "head_lr": "0.001",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": true,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.001\\SingleAttention+Melon"
+  },
+  {
+    "method": "M1",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\M1\\42"
+  },
+  {
+    "method": "M2",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\M2\\42"
+  },
+  {
+    "method": "M3",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\M3\\42"
+  },
+  {
+    "method": "M4",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\M4\\42"
+  },
+  {
+    "method": "M5",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\M5\\42"
+  },
+  {
+    "method": "F42",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\F42"
+  },
+  {
+    "method": "F42-CLS",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\F42-CLS"
+  },
+  {
+    "method": "F42-Attention",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\F42-Attention"
+  },
+  {
+    "method": "F1",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\F1"
+  },
+  {
+    "method": "DeiT-A42",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\DeiT-A42"
+  },
+  {
+    "method": "SingleAttention",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\SingleAttention"
+  },
+  {
+    "method": "SingleAttention+Melon",
+    "head_lr": "0.003",
+    "epochs": 25,
+    "early_stopping": false,
+    "seed": 42,
+    "official_test": false,
+    "output": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\SingleAttention+Melon"
+  }
+]

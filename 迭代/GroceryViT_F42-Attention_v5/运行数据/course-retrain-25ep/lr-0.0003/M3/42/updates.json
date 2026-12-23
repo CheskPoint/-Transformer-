@@ -1,0 +1,10 @@
+{
+  "updated_max_abs": {
+    "fine_head.weight": 0.41389942169189453,
+    "fine_head.bias": 0.04098179563879967,
+    "coarse_head.weight": 0.29101046919822693,
+    "coarse_head.bias": 0.04313843324780464
+  },
+  "unchanged": 150,
+  "steps": 3960
+}

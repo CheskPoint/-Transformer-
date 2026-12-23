@@ -1,0 +1,9 @@
+{
+  "seed": 43,
+  "models": [
+    "Mean",
+    "SingleAttention"
+  ],
+  "prepare_s": 2.6924456999986432,
+  "cache_check_s": 5.842310499996529
+}

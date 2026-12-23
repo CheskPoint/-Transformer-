@@ -1,0 +1,15 @@
+{
+  "model": "M4_43",
+  "version": "p4-v1 / p5 S4",
+  "route": "fine",
+  "fine": {
+    "id": 0,
+    "logit": 14.30299186706543,
+    "softmax": 0.9966169137110995,
+    "score": 0.9959565465283763
+  },
+  "expected": "0.995956572354594",
+  "sample": "708678e51c74cae6d6b3db30b35c09d7798e3a62c59629df9d76b0a58fc5287d",
+  "records": 0,
+  "front": 200
+}

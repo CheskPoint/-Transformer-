@@ -1,0 +1,43 @@
+2026-12-12T20:55:11.165421 start eee87548ef06602b47cfd76a46a8e7edd57c6d02
+2026-12-12T20:55:11.167086 begin M1 42 1
+M1 42 cache {'train': 0.42913550000230316, 'val': 0.35342369999852963}
+M1 42 1 loss 4.79304/4.71942 acc 0.0000/0.0000 time 0.02s best 1
+M1 42 cache {'train': 'reuse', 'val': 'reuse'}
+resume M1 42 1
+M1 42 2 loss 3.67533/5.05173 acc 0.1667/0.0000 time 0.00s best 1
+completed M1 42
+skip verified M1 42
+2026-12-12T20:55:14.056834 done M1 42
+2026-12-12T20:55:14.058667 begin M2 42 1
+M2 42 cache {'train': 0.2909797000029357, 'val': 0.2629387999913888}
+M2 42 1 loss 4.66820/5.26661 acc 0.0000/0.0000 time 0.01s best 1
+M2 42 cache {'train': 'reuse', 'val': 'reuse'}
+resume M2 42 1
+M2 42 2 loss 4.06322/5.25517 acc 0.1111/0.0000 time 0.01s best 1
+completed M2 42
+skip verified M2 42
+2026-12-12T20:55:15.976545 done M2 42
+2026-12-12T20:55:15.978071 begin M3 42 1
+M3 42 cache {'train': 'reuse', 'val': 'reuse'}
+M3 42 1 loss 7.01653/7.66860 acc 0.0000/0.0000 time 0.01s best 1
+M3 42 cache {'train': 'reuse', 'val': 'reuse'}
+resume M3 42 1
+M3 42 2 loss 6.12572/7.59274 acc 0.1111/0.0000 time 0.01s best 1
+completed M3 42
+skip verified M3 42
+2026-12-12T20:55:17.242593 done M3 42
+2026-12-12T20:55:17.244328 begin M4 42 1
+M4 42 1 loss 7.01663/7.66510 acc 0.0000/0.0000 time 0.59s best 1
+resume M4 42 1
+M4 42 2 loss 6.09941/7.58784 acc 0.1111/0.0000 time 0.63s best 1
+completed M4 42
+skip verified M4 42
+2026-12-12T20:55:20.006200 done M4 42
+2026-12-12T20:55:20.007627 begin M5 42 1
+M5 42 1 loss 4.66828/5.26476 acc 0.0000/0.0000 time 0.59s best 1
+resume M5 42 1
+M5 42 2 loss 4.04019/5.25286 acc 0.1111/0.0000 time 0.60s best 1
+completed M5 42
+skip verified M5 42
+2026-12-12T20:55:22.829296 done M5 42
+2026-12-12T20:55:22.831748 all complete

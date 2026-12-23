@@ -1,0 +1,9 @@
+{
+  "train": 2640,
+  "val": 296,
+  "test": 2485,
+  "extra_train": 0,
+  "extra_val": 0,
+  "extra_test": 0,
+  "unknown_test": 0
+}

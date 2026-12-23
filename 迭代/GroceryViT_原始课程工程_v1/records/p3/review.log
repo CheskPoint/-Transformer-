@@ -1,0 +1,31 @@
+sklearn 1.9.0 {'elapsed_s': 27.45612250000704, 'peak_wset': 762138624, 'models': ['M1', 'M2', 'M3', 'M4']}
+M1
+fine 0.03333333333333333 0.03333333333333333 0.03333333333333333 0.03333333333333333 zero predicted supported classes 35
+coarse 0.11666666666666667 0.016461916461916463 0.033783783783783786 0.014325801211047111 zero predicted supported classes 34
+consistent 15 / 60
+weights, checkpoint, reload 44951051 45299901 {'1': 9.5367431640625e-07, '16': 0.0}
+extract 4.156897900014883 img/s 53.40520872528651 bytes 480130 estimated full extract s 55.4076503676246
+online batch median 0.2701725999941118 estimated 20 epochs s 1002.0307566507083 max diff {'train': 0.0, 'val': 0.0}
+cached batch median 0.00174459999834653 estimated 20 epochs s 29.301717182949048 max diff {'train': 0.0, 'val': 0.0}
+M2
+fine 0.0 0.0 0.0 0.0 zero predicted supported classes 37
+coarse 0.15 0.0682952182952183 0.057207207207207206 0.04675444675444675 zero predicted supported classes 25
+consistent 24 / 60
+weights, checkpoint, reload 22220111 22361601 {'1': 8.344650268554688e-07, '16': 0.0}
+extract 3.277880000008736 img/s 67.72670140438586 bytes 195970 estimated full extract s 42.981283534904165
+online batch median 0.22914459998719394 estimated 20 epochs s 856.2451323829721 max diff {'train': 0.0, 'val': 0.0}
+cached batch median 0.001561600001878105 estimated 20 epochs s 6.534495730448894 max diff {'train': 0.0, 'val': 0.0}
+M3
+fine 0.0 0.0 0.0 0.0 zero predicted supported classes 37
+coarse 0.05 0.01509009009009009 0.016666666666666666 0.014478764478764478 zero predicted supported classes 22
+consistent 5 / 60
+weights, checkpoint, reload 22253899 22463281 {'1': 8.344650268554688e-07, '16': 0.0}
+online batch median 0.24087709999002982 estimated 20 epochs s 892.9973450394916 max diff {'train': 0.0, 'val': 0.0}
+cached batch median 0.0020623000018531457 estimated 20 epochs s 12.70680699262906 max diff {'train': 0.0, 'val': 0.0}
+M4
+fine 0.0 0.0 0.0 0.0 zero predicted supported classes 37
+coarse 0.05 0.01509009009009009 0.016666666666666666 0.014478764478764478 zero predicted supported classes 22
+consistent 5 / 60
+weights, checkpoint, reload 22253899 26036701 {'1': 9.5367431640625e-07, '16': 0.0}
+online batch median 0.280029800007469 estimated 20 epochs s 1039.306387229271 max diff None
+Estimated seconds: minimum, 4 single, 5 single, 4 triple, 5 triple 146.93195380855576 1186.2383410378268 2225.5447282670975 3361.9371553084225 6479.856316996235

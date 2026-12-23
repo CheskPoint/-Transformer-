@@ -1,0 +1,45 @@
+{
+  "protocol": {
+    "files": {
+      "runs32\\Stage5\\candidates.json": "60202e6d8951fb7e93d12e76ffae52deef1b3dc2dfab418e7ae7a981a34cb42c",
+      "web_v2\\release\\manifest.csv": "92b37a171bc2ef0faaab1f2cc3f1fb0ae171d0b58dbf31e75a937e626c96c404",
+      "web_v2\\release\\screen.csv": "9dbb0c5d840ec593dc68252d06e4f7ec5a724135f363bcc8fb5fcc444d9780e5",
+      "web_v2\\protocol.py": "8053a2c6471b1f5b461d1fa4e739dfd29d8f91f4335ac9f35d09a909ffac9299",
+      "web_v2\\audit.py": "54a65b2df3a638a7b19bd788ced9534f15b0b4e1a73c5961b39a02bb3365e2be",
+      "web_v2\\fingerprints.py": "e89f2b05192f7fd4672d2fcda795943de581fc0498a8fb2a05f79241c89f643b",
+      "web_v2\\historical_hashes.json": "8fef8b159862ccf0e9a01a8b1a245850637fde94d455c5a6019f911d2083cfa9",
+      "web_v2\\selection.json": "88229f42821a5725586f51b948707ee06e38747406da6dd579cd8e44bd2d5769",
+      "web_v2\\staging_history.csv": "35c1416e6e78924304ed28f5dd300b399b304db7c62325635350729adcb7684f",
+      "web_v2\\staging_pairs.csv": "b34fa4b893a7d41427ffce8d8c7ef5d78df980c885b038e53d7b5ac4e4ae62a1",
+      "web_v2\\pool_audit.py": "8b6f05048f4ff6790e05dd660c2ef3c61d75b41591b09ef64b089d3cd5f1f88a",
+      "web_v2\\run.ps1": "82aed659ee4858a5a4835891497ac9b08eee8d6df7660f03fb2d6407a8c3997c",
+      "web_v2\\PROTOCOL.md": "c9c7d777e8fdd4f133722a86264abaa379250d5be0530a92478cf3c68d93d048",
+      "..\\GroceryViT_V3\\runs\\GLH-DeiT-Tiny-A42\\best.pt": "ed9efe3da5edd6f013a95663297b868f858ea44d0310293deea2b63e128505c9",
+      "..\\GroceryViT_V3\\runs\\GLH-DeiT-Tiny-A42\\labels.json": "3a4da70b84ad56dde957e041c491437065db8d39a00562670e408b9ed1902e00",
+      "..\\GroceryViT_V3\\runs\\GLH-DeiT-Tiny-A42\\locked.json": "7f8124f2d1049e78fed223bf2852acd7c8e299d1e7140912efce3e079bf1403e",
+      "..\\GroceryViT_V3\\runs\\GLH-DeiT-Tiny-A42\\config.json": "5f577943d934d4ae783e49d5a7fc5cd6f09dfeb4ebe26cc86f94a8d8feb0d320",
+      "..\\GroceryViT_V3\\runs\\GLH-DINOv2-F1-42\\best.pt": "0763956120a5e90b4e2601fdb45e78fbc8a7d24bd668dbc79e7d78536e8186b5",
+      "..\\GroceryViT_V3\\runs\\GLH-DINOv2-F1-42\\labels.json": "3a4da70b84ad56dde957e041c491437065db8d39a00562670e408b9ed1902e00",
+      "..\\GroceryViT_V3\\runs\\GLH-DINOv2-F1-42\\locked.json": "0e2970bf762bafa342cb560b703678035519c9d9413e34f4af646ed63b32a058",
+      "..\\GroceryViT_V3\\runs\\GLH-DINOv2-F1-42\\config.json": "45fbc96041457930b0b5b83513af89f874ebec737cbc11c95497502f54b89160"
+    },
+    "splits": {
+      "known_test": 130,
+      "calibration": 30,
+      "unknown_test": 40
+    },
+    "primary": [
+      2,
+      1,
+      0.98,
+      0.4
+    ],
+    "target": false,
+    "threads": 4
+  },
+  "host": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "adapter": "c88044a91bef0cbf27a2c2c11bf46c985b555d1df0a439e8f8478a8b19e0aa5e",
+  "repair": "stats: z=parents[y] only for missing z argument",
+  "original_receipt": "713bd4a685d96f87f0e9a7d87940c3ca41a22c7313c65ab9c975a893b246d555"
+}

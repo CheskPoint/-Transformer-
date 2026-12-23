@@ -1,0 +1,14 @@
+{
+  "best_epoch": 15,
+  "parameters": {
+    "total": 5548348,
+    "trainable": 469180
+  },
+  "stats": {
+    "seconds": 34.96193150000181,
+    "batches": 156,
+    "sampled_rss": 609771520,
+    "loss": 1.438958631060133,
+    "accuracy": 0.6776659959758551
+  }
+}

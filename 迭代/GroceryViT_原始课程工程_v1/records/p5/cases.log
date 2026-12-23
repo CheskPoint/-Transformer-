@@ -1,0 +1,9 @@
+                            min   max    sum
+kind                                        
+fine_correct               1593  1721  24645
+high_confidence_error        15    45    416
+inconsistent                 41   330   2344
+paired_difference           585  1057   2363
+rejection                   223  1172   7765
+successful_fallback         667  1411  17427
+wrong_fine_correct_coarse   341   469   5907

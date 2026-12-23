@@ -1,0 +1,17 @@
+{
+  "epochs": 25,
+  "lr": 0.003,
+  "decay": 0.001,
+  "alphas": [
+    1.0
+  ],
+  "gap": 0.2,
+  "weights_sha256": {
+    "Melon": "481269ed66711de3462c979b28e0fb18df9b11c7fee22ac664265c95d38844a7"
+  },
+  "base": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\runs\\course-retrain-25ep\\lr-0.003\\SingleAttention",
+  "seed": 42,
+  "fit_s": {
+    "7": 0.02403159998357296
+  }
+}

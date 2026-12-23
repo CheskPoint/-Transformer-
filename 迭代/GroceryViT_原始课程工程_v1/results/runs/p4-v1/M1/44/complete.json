@@ -1,0 +1,134 @@
+{
+  "identity": {
+    "config": {
+      "status": "formal_p4",
+      "device": "cpu",
+      "threads": 8,
+      "workers": 0,
+      "batch_size": 16,
+      "epochs": 20,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "optimizer": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "head_lr": 0.001,
+      "backbone_lr": 1e-05,
+      "lambda_coarse": 0.5,
+      "scheduler": null,
+      "early_stopping": false,
+      "selection": "highest_val_fine_accuracy_earliest_tie",
+      "augmentation": false,
+      "train_shuffle": "paired_epoch_seed",
+      "frozen_cache": [
+        [
+          "M1"
+        ],
+        [
+          "M2",
+          "M3"
+        ]
+      ],
+      "online_only": [
+        "M4",
+        "M5"
+      ],
+      "unfreeze_blocks": 1,
+      "unfreeze_final_norm": true,
+      "full": {
+        "models": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ]
+      },
+      "seed": 44
+    },
+    "samples": {
+      "train": "e740006ce44dcb3f9d70629d225a026c69d5818030f8a7a1285098dcaacd6949",
+      "val": "aeed4008ee68ad1ca48e2b8ab5368ead12bce4999f1c4fa3ba891324e0de8f10"
+    },
+    "labels": "c2098df699c2eaa23814c774586c68497be7d7ac087344ac1976aa3e4122f2d5",
+    "pretrained": {
+      "resnet18": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "deit_tiny": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e"
+    },
+    "torch": "2.12.1+cpu",
+    "model": "M1"
+  },
+  "counts": {
+    "total": 11218065,
+    "trainable": 41553
+  },
+  "best_epoch": 8,
+  "hashes": {
+    "best.pt": "8ef29b3e0de2271bb24ac130d7f501a086ff586a366e55deadbdf273e6fc98a4",
+    "cache.json": "d32e9bd208a00aa8a36847b73ec73f82f84bd7f3fd4e3d0aa05cb5739b295db3",
+    "coarse_confusion.csv": "c0da99eb5c8012d2ea8b026da0694cda575a723fa4ebcd56b3d3fc67babf3c4a",
+    "config.json": "db8bf19c41fc461d6f1ee181e534e039635dbce2df0ea4da50d00d2a71cb9395",
+    "epoch_log.csv": "976f47e70081a123725199340519f3f6ac6e85c2a2fbc7e4d7e4429b60b4adb1",
+    "fine_confusion.csv": "d5a6d71bdab33b9d6c51cdbcb946ab606e134338ca7418a91ce265aef4ffbb25",
+    "initial.json": "22265e530e94143a2a9101f3b50f52117110bfc23f0a1a7ab24308b28d88a680",
+    "last.pt": "ee949f6d36716fe600396479d77062a7056bd659c6bc5c3fa6cf59fb41f9a5d5",
+    "metrics.json": "176aa3470efd85e35ba741c0a3297b5df4486990c032b3a2884118de0e40e58b",
+    "predictions.csv": "410f0194a17e45ad1732171594a6cbd34fcd03a4753ece489b5e02ec78bdffdf",
+    "train_01.csv": "f3d44a44da7c527f5dca3e6aed16baf8985f48f3ce60d80ab0d2161fea796eb4",
+    "train_02.csv": "33c46897de1d3896f012b59ce7e47324f9cac4b0253b47b05004b72129076bfc",
+    "train_03.csv": "7bb4ded11824e23ff09dc54adf42cb9cb8569081dbd166b842be54468b892152",
+    "train_04.csv": "2c3f5965e1915aae69a5a9c7252a252af0126d114f264ead50df267f3bdb27f9",
+    "train_05.csv": "9986acff77aeb1689bedc651b15241943a5ff01d7fa15b9228550ae08e00d36b",
+    "train_06.csv": "f4399d9b48b1e8bef6fe9f80ee20242776d16eea4a4d7d10ca124c21b3ede672",
+    "train_07.csv": "694b688d5c3675ffa9ab6ac977cbb1c1cf01de649297716d242aa1d37bf3c840",
+    "train_08.csv": "2929a7f8d95f6761026aaf6108dd641b57382cbcf5f177b8fbeb7838eaaa943e",
+    "train_09.csv": "272db3a2c9abfd081c5bf1398dc0299dc4f63a4ef76048d08f8d7c18192a8c98",
+    "train_10.csv": "21abd916f56ae4c28b03e0a7151427e83ecd5fae8dc94394ed7abbdcf12b53a2",
+    "train_11.csv": "a00e400c51deaeff219116227361ee6bcae55e6558c65dc0717adbfaa33c422a",
+    "train_12.csv": "659d374dfdaf94bb7b506ebcf81c75f15f324c5c6cee0b4521fa73b60d361a03",
+    "train_13.csv": "2381bf74aca49add12831f8f640b1ab1fd305a5b0046cb6b6a63300cd57122e3",
+    "train_14.csv": "7a859c146feb837888c927c8a9cfa9539e912e1814cbdae5590a35d97c68cd9e",
+    "train_15.csv": "f36b5eb3b59d56fee643f5600637524189594042f51547e113a80a0fe8777bdb",
+    "train_16.csv": "682adcd3614de4f5fc3a070891087969fb34f0349dcaa2cdffca1c6e601eb0f6",
+    "train_17.csv": "e568014ad5fd794801679f3437939059ad255922511552b08c140b780bdc1327",
+    "train_18.csv": "e6a2de79d0210427e5fc1d1d3cb5ec44dd9a6dbc47baa1b24f1ed4fb82bd0bec",
+    "train_19.csv": "75b4533a9bbb890d55018c81091fe8775eca66ebf8106f828e6cd08de10549ad",
+    "train_20.csv": "990d827110af6af1862410181eb3b4a3bd4fb8198583d27969376223b157b578",
+    "updates.json": "39d5aa55cf15822b8ddcdda8b6e5734f5c6c96f152488fb7432084666f8720fe",
+    "val_01.csv": "1a5e0d5bee833686ffe644b564e2d7eeb729566745804d76bd8ecaedbe8b66b7",
+    "val_02.csv": "5b3e89a7c40844d9bf1198793bb4a677614dbebc472dd5843983a4d5a5624e48",
+    "val_03.csv": "00f90dd8976c1784273102c225356479b28f1326f746a405c87c51a9dda6a2f9",
+    "val_04.csv": "a71c34c695936854a9005aa114d95102594245ace9b86835c2610a1f2e1aa87f",
+    "val_05.csv": "a5bd5550db32ac136441174c76392bf654fb234c012203a3fbf7b0c96ccbc6ad",
+    "val_06.csv": "a009cc5be30b083ecd23a4695df1e0bdc35c3a6603e007338e6c2385b0079a3b",
+    "val_07.csv": "3d5ed688c27f3f138f5eb59032ccc19b24b08a384ddc827690fea8367975f5b8",
+    "val_08.csv": "f216f80626d28ad0d4d42d1a936876d6ebaef2fb729e5c18810f957c318d22bc",
+    "val_09.csv": "8a54990adec06300295d24b04134d494e944463b6bc332493eb5a18dc60d3627",
+    "val_10.csv": "0ad533a01d9c4bace18053a63ab0f1f1dcfae50e2b335aecdc7847e73d237587",
+    "val_11.csv": "e3a62bc26d9dc51527bd46eedcf660afe21ea7c52f74a8ad30741430a5e08b7e",
+    "val_12.csv": "caa2fbdc2b13d1e813033d7a3a1c05c9ca8df65571e15139621d32296bac4d82",
+    "val_13.csv": "2cefc6cc538a766b46ec10334e2528dc238dd0d37d14f4fc4fae562cc0e6a776",
+    "val_14.csv": "fdb1aef4e683e7ee8d15eea0b89ee6ad73717652c6b7481defa536e3339492e7",
+    "val_15.csv": "1560f5d263270b663ad6f8b85b41e699fe3e537d602393639a5c3fab0c612bf1",
+    "val_16.csv": "b7824cb8c155d520b5a60650b38496413df4cf33eff4dca1c57f015d9bb05d49",
+    "val_17.csv": "16c8fa97a97f39d18211cd2f5b3ae67a0ccc36c0ca3dbb0b29fff9967c91f5f3",
+    "val_18.csv": "9694b33dcb0792255c669cfd6b405040d828474618d13e948dad706f2cfbdf3e",
+    "val_19.csv": "a575c05ee4da6ba1ca2de45f32bbaadbbc53949f4fd84004320ca760ca75a908",
+    "val_20.csv": "3a43044c5bc3b45bf15414ae958ce32c27c630019f33492230c76849ea3fcf64",
+    "weights.pt": "2f24e06652cde3e522d3d6b27ee61b1993e0a8010a2f1ab47a6c36c810a42317"
+  },
+  "invocation_s": 9.179452100011986,
+  "peak_wset": 656420864
+}

@@ -1,0 +1,418 @@
+[
+ {
+  "stage": "V3.2 · 封存",
+  "split": "官方测试",
+  "title": "均值与标准差",
+  "source": "official/means.csv",
+  "file": "51f2a93774-means.csv",
+  "sha256": "14dc9bf74278946dc9b7540483c98301c09ec48b3abda6a30cf4d81b43305f24"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "官方测试",
+  "title": "逐种子指标",
+  "source": "official/scores.csv",
+  "file": "18d8a8e38a-scores.csv",
+  "sha256": "c3796390aacaa4953896161cf51a60093429172b7831e97c126379e9c4b55b22"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "官方测试",
+  "title": "逐图预测",
+  "source": "official/samples.csv",
+  "file": "38936c39c1-samples.csv",
+  "sha256": "cef9df1997af19f34fca4ec9c061e30b7d21c4dda842c130ac60ec2251e9a80b"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "web_v2",
+  "title": "均值与标准差",
+  "source": "web_v2/means.csv",
+  "file": "44d212896d-means.csv",
+  "sha256": "95e929922e4fe63c7f6d2addd50fae4b469a47efea2097a1b73cd5ab848e7ce0"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "web_v2",
+  "title": "逐种子指标",
+  "source": "web_v2/scores.csv",
+  "file": "2f1322e7bc-scores.csv",
+  "sha256": "b17bdd5248eea4d41b9bb762b8e9cc8458fa5306412a566bfda21b40c47da4ee"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "web_v2",
+  "title": "逐图预测",
+  "source": "web_v2/samples.csv",
+  "file": "9676d93e18-samples.csv",
+  "sha256": "89dced8486ccfc333a01ead89235ef880598ade9b356e27dc0fc8d4483923eb8"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "web_v2",
+  "title": "来源配对区间",
+  "source": "web_v2/pairs.csv",
+  "file": "1a3a234a8a-pairs.csv",
+  "sha256": "e406f76986298b5703eb1c450fdf02a9de393a5fb27b87465d2a6c7636d29184"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "web_v2",
+  "title": "分层与未知类",
+  "source": "web_v2/groups.csv",
+  "file": "c6e39b43e6-groups.csv",
+  "sha256": "bfb9abe85c04f75718c41bb4b6dab94e4338d9488a0dc8d35c54de0632fc09e7"
+ },
+ {
+  "stage": "V3.2 · 封存",
+  "split": "web_v2",
+  "title": "纠错变化",
+  "source": "web_v2/changes.csv",
+  "file": "af64a550a5-changes.csv",
+  "sha256": "b525be0164c3d707b1a95068902157c0aa137924a6245cfe2f5cd4548df0beb6"
+ },
+ {
+  "stage": "V3.2 · S5",
+  "split": "开发集",
+  "title": "候选与部署依据",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage5/development_history.csv",
+  "file": "42e66d0079-development_history.csv",
+  "sha256": "0f91925a5b959f3ea9a7e22a4c15d5455ef3354546bc352d8a562b2164be3eef"
+ },
+ {
+  "stage": "V3.2 · S4",
+  "split": "开发集",
+  "title": "池化与专家 · 全指标",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/Report/all.csv",
+  "file": "92415af1e4-all.csv",
+  "sha256": "4afb9a3709e7ab8156b0ae837bf15322b2ec903f9b3d5decedb8062c7e5d789d"
+ },
+ {
+  "stage": "V3.2 · S4",
+  "split": "开发集",
+  "title": "多种子统计",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/Report/stats.csv",
+  "file": "8105465867-stats.csv",
+  "sha256": "4a6275dca641073753c121fbae55ee96d51a905dba92510ad3677c3ec830e235"
+ },
+ {
+  "stage": "V3.2 · S4",
+  "split": "开发集",
+  "title": "时间与内存",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/Report/resources.csv",
+  "file": "34c8f609a1-resources.csv",
+  "sha256": "b67cebd39b01b2606ae45b92ca625cc602147f095820e6cc42a3760f92ee0da6"
+ },
+ {
+  "stage": "V3.2 · S4",
+  "split": "开发集",
+  "title": "配对变化",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/Report/paired.csv",
+  "file": "2a3d0b8b0e-paired.csv",
+  "sha256": "550baff6eec57f3e1a283a1a20467c0ef9870b6b5bc9f52b8210e652b04051c5"
+ },
+ {
+  "stage": "V3.2 · S3",
+  "split": "开发集",
+  "title": "Cosine / Sibling / Projection",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage3_42/summary.csv",
+  "file": "c38b89e492-summary.csv",
+  "sha256": "1f06f518997a6fa9beb508becddccd3a60e03c9e6e5be7de57ad31f36fed12c3"
+ },
+ {
+  "stage": "V3.2 · S2",
+  "split": "开发集",
+  "title": "KNN / Prototype / Fusion",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage2_01/summary.csv",
+  "file": "20f5e7a7d1-summary.csv",
+  "sha256": "f107168b074dbea236e14e764ee559c72f21f345fd3450ed8eeb903b6253f3f1"
+ },
+ {
+  "stage": "V3.2 · S2",
+  "split": "开发集",
+  "title": "等覆盖风险",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage2_01/matched_risk.csv",
+  "file": "13b87e50b2-matched_risk.csv",
+  "sha256": "da68aeb30f87bfdd99f051199dedba555c75e97e3496ce8d06a6701047f366cd"
+ },
+ {
+  "stage": "V3.2 · S1",
+  "split": "开发集",
+  "title": "Utility / Singleton",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage1_01/summary-20261214-005122-579.csv",
+  "file": "84ae694d0b-summary-20261214-005122-579.csv",
+  "sha256": "6962bc77e4b261c09fcc5cbdffd6083a8f129c2d0e6d8d9039c2740e180112ec"
+ },
+ {
+  "stage": "V2 · P5",
+  "split": "开发集 + 官方测试",
+  "title": "CNN / Transformer · 均值和标准差",
+  "source": "GroceryViT/results/p5/classification_summary.csv",
+  "file": "72f1c4d05a-classification_summary.csv",
+  "sha256": "a7bc50f8f904f99f581ee8fd978fc22ff8506622b57ebead5feeb33a0237938f"
+ },
+ {
+  "stage": "V2 · P5",
+  "split": "开发集 + 官方测试",
+  "title": "冻结与微调 · 逐种子",
+  "source": "GroceryViT/results/p5/classification.csv",
+  "file": "4dd4e2e600-classification.csv",
+  "sha256": "0709d377ce594ecb85bab3ccef2004447f23b25045391c0ddefbd71ca1c6dfe3"
+ },
+ {
+  "stage": "V2 · P5",
+  "split": "开发集 + 官方测试",
+  "title": "校准表现",
+  "source": "GroceryViT/results/p5/calibration_summary.csv",
+  "file": "b2190b9b3e-calibration_summary.csv",
+  "sha256": "8159d00617fbe320d476ec79357f7d1c0be9218bdc0e5c893c159f989b2dee81"
+ },
+ {
+  "stage": "V2 · P5",
+  "split": "开发集 + 官方测试",
+  "title": "分级策略",
+  "source": "GroceryViT/results/p5/strategies_summary.csv",
+  "file": "6cc1dc7884-strategies_summary.csv",
+  "sha256": "d36523c597b15cf1d8de834720ff490dbd448cd91e2985efab7b67ae11cbe535"
+ },
+ {
+  "stage": "V2 · P6",
+  "split": "官方测试",
+  "title": "资源消耗",
+  "source": "GroceryViT/results/p6/speed/summary.csv",
+  "file": "ffb1176c33-summary.csv",
+  "sha256": "d7491fe3b7beba7464017f9caa68fe43c0431e49cf2b6e2e585a85339e912365"
+ },
+ {
+  "stage": "V2 · P6",
+  "split": "官方测试",
+  "title": "扰动鲁棒性",
+  "source": "GroceryViT/results/p6/classification_summary.csv",
+  "file": "9a80c8bbce-classification_summary.csv",
+  "sha256": "09402be890d94313d6640361a0b9b017067eb32c2469f5a0f66ae9c339f4b593"
+ },
+ {
+  "stage": "V2 · Retrain",
+  "split": "官方测试",
+  "title": "hier42",
+  "source": "GroceryViT_Retrain/runs/hier42/test/metrics.json",
+  "file": "70260a5399-metrics.json",
+  "sha256": "327d4adf2cf2e647314918d33f338e51d6ce47cb0c0d8c3cd4468b0f61db3058"
+ },
+ {
+  "stage": "V2 · Retrain",
+  "split": "开发集",
+  "title": "hier42",
+  "source": "GroceryViT_Retrain/runs/hier42/val_metrics.json",
+  "file": "c3e87c0e59-val_metrics.json",
+  "sha256": "d9fbf6f27efa9d34d4b20c3c96c0ccc34ea5ab9f86f7d1f8128ca4fb4513cf5e"
+ },
+ {
+  "stage": "V3",
+  "split": "官方测试",
+  "title": "GLH-DeiT-Tiny-A42",
+  "source": "GroceryViT_V3/runs/GLH-DeiT-Tiny-A42/test/metrics.json",
+  "file": "70cbc77bec-metrics.json",
+  "sha256": "85b4ca2619ad197719518b17c0f4de68c318d432b8d1636d6d3b347478c6000d"
+ },
+ {
+  "stage": "V3",
+  "split": "开发集",
+  "title": "GLH-DeiT-Tiny-A42",
+  "source": "GroceryViT_V3/runs/GLH-DeiT-Tiny-A42/val_metrics.json",
+  "file": "887c559885-val_metrics.json",
+  "sha256": "d1960a856b504852f91494e6cac2645cd13472505c8b1011494288043ff15f3e"
+ },
+ {
+  "stage": "V3",
+  "split": "开发集",
+  "title": "GLH-DINOv2-F1-42",
+  "source": "GroceryViT_V3/runs/GLH-DINOv2-F1-42/val_metrics.json",
+  "file": "302e41a519-val_metrics.json",
+  "sha256": "dc2d818ce943f6be335b4980675017e0799f3dc1737e58e525eacb2975020bf2"
+ },
+ {
+  "stage": "V3",
+  "split": "web_v1",
+  "title": "GLH-DINOv2-F1-42",
+  "source": "GroceryViT_V3/web_v1/results/GLH-DINOv2-F1-42/web_test/metrics.json",
+  "file": "fbb7839ba4-metrics.json",
+  "sha256": "1000fef9033e178312c7710954bd0ed1626e321e570139e2908f8334cb03aadc"
+ },
+ {
+  "stage": "V3",
+  "split": "开发集",
+  "title": "GLH-DINOv2-F1-Control-42",
+  "source": "GroceryViT_V3/runs/GLH-DINOv2-F1-Control-42/val_metrics.json",
+  "file": "8138c74bde-val_metrics.json",
+  "sha256": "9a30229b3fe2a4f9588738a291c3730f4a93b4cc12bdcdbb68e434ce39d9b08e"
+ },
+ {
+  "stage": "V3",
+  "split": "web_v1",
+  "title": "GLH-DINOv2-F1-Control-42",
+  "source": "GroceryViT_V3/web_v1/results/GLH-DINOv2-F1-Control-42/web_test/metrics.json",
+  "file": "3ae22dc3d3-metrics.json",
+  "sha256": "3b6caa5212dc59752392c22443d7447742e801f3b606aefd998979af33e1beb8"
+ },
+ {
+  "stage": "V3",
+  "split": "官方测试",
+  "title": "GLH-DINOv2-F42",
+  "source": "GroceryViT_V3/runs/GLH-DINOv2-F42/test/metrics.json",
+  "file": "1dfc6e6920-metrics.json",
+  "sha256": "de1bf93b48dea6acba1af12f9789208735f93912890897b9c8a43a8a590dff39"
+ },
+ {
+  "stage": "V3",
+  "split": "开发集",
+  "title": "GLH-DINOv2-F42",
+  "source": "GroceryViT_V3/runs/GLH-DINOv2-F42/val_metrics.json",
+  "file": "6a69f1bfd7-val_metrics.json",
+  "sha256": "1a1173488cdd448ee55e081ae51a5c4a388e6023491510ba85b0ddf2bc831374"
+ },
+ {
+  "stage": "V3",
+  "split": "web_v1",
+  "title": "GLH-DINOv2-F42",
+  "source": "GroceryViT_V3/web_v1/results/GLH-DINOv2-F42/web_test/metrics.json",
+  "file": "b2e03b898b-metrics.json",
+  "sha256": "e3d2112771d0e8dc335df4bcfe179c4a729924c7f74ddac798147b0d2157626b"
+ },
+ {
+  "stage": "训练曲线",
+  "split": "开发集",
+  "title": "SingleAttention",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/SingleAttention/history.csv",
+  "file": "7fbd9af6b0-history.csv",
+  "sha256": "f02ec03901ced16904e853406d3b2cad5326f7e381390c9460edc5aa49f09d99"
+ },
+ {
+  "stage": "训练曲线",
+  "split": "开发集",
+  "title": "GLH-DINOv2-F42",
+  "source": "GroceryViT_V3/runs/GLH-DINOv2-F42/history.csv",
+  "file": "c798345c53-history.csv",
+  "sha256": "3533f5a1ff30ab4e163a7fa2cdd8befe690412fdc70199c52a6becfdb5cf0d2c"
+ },
+ {
+  "stage": "训练曲线",
+  "split": "开发集",
+  "title": "M1",
+  "source": "GroceryViT/results/runs/p4-v1/M1/42/epoch_log.csv",
+  "file": "7938fbe0dc-epoch_log.csv",
+  "sha256": "11f3c565f17315f6a5b1c1e1c5a5940d1050691f7f344ed804ba6b67bb040c28"
+ },
+ {
+  "stage": "训练曲线",
+  "split": "开发集",
+  "title": "M2",
+  "source": "GroceryViT/results/runs/p4-v1/M2/42/epoch_log.csv",
+  "file": "c0e81b6489-epoch_log.csv",
+  "sha256": "08a1280ce168b0b55e845d5fddf6de9dd239053ba861089eb48b6a3b48e41997"
+ },
+ {
+  "stage": "训练曲线",
+  "split": "开发集",
+  "title": "M3",
+  "source": "GroceryViT/results/runs/p4-v1/M3/42/epoch_log.csv",
+  "file": "ce0c2ce042-epoch_log.csv",
+  "sha256": "54496f3355c19f027ca8bfc081c554c293f43effea07d309f5ffce6f2a3d368e"
+ },
+ {
+  "stage": "训练曲线",
+  "split": "开发集",
+  "title": "M4",
+  "source": "GroceryViT/results/runs/p4-v1/M4/42/epoch_log.csv",
+  "file": "e1495e625c-epoch_log.csv",
+  "sha256": "4296befe29f986516bced6fa10de7215a4d59cd414e25943fda163b5dbfd076a"
+ },
+ {
+  "stage": "训练曲线",
+  "split": "开发集",
+  "title": "M5",
+  "source": "GroceryViT/results/runs/p4-v1/M5/42/epoch_log.csv",
+  "file": "a9ffeb2bdf-epoch_log.csv",
+  "sha256": "1d4af0c037e2a275cb466ead831f9b95451567406fcb45bc6ad334280cc928e1"
+ },
+ {
+  "stage": "部署",
+  "split": "本机",
+  "title": "参数量与权重字节",
+  "source": "resources.csv",
+  "file": "b43f1c259c-resources.csv",
+  "sha256": "55af05362da1a8c4680b1c1d1eeedec52d923b3821ec2df2c2271b28f6e3d0d8"
+ },
+ {
+  "stage": "V2 · P5",
+  "split": "官方测试",
+  "title": "ResNet18 · raw 重算",
+  "source": "resnet.csv",
+  "file": "cec27005b9-resnet.csv",
+  "sha256": "68488a2f8975397f83ff81f42207fafe1d522f53ef4b38fda04c2875a5a69384"
+ },
+ {
+  "stage": "V2 · P5",
+  "split": "开发集 + 官方测试",
+  "title": "风险覆盖统计",
+  "source": "GroceryViT/results/p5/curves_summary.csv",
+  "file": "20c476983a-curves_summary.csv",
+  "sha256": "cb0fc49ec9bf4988bc8692601bd31bd6a07be30d63a2e09f75f3397b6796064e"
+ },
+ {
+  "stage": "V3.2 · 图表",
+  "split": "开发集",
+  "title": "SingleAttention · Grid 42 · 风险覆盖",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/SingleAttention/grid/risk.csv",
+  "file": "591d37610e-risk.csv",
+  "sha256": "ad4770a52239cbf52a053d41cc03430c1fe6aa91cfc45c8ebfd2c62de8829d83"
+ },
+ {
+  "stage": "V3.2 · 图表",
+  "split": "开发集",
+  "title": "SingleAttention · Grid 42 · 细类混淆矩阵",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/SingleAttention/grid/fine_confusion.csv",
+  "file": "be5a62d0f1-fine_confusion.csv",
+  "sha256": "6f0ffc681d4d065c641aa43c7ea8faec14874f8ed935d9a75714d6ee370aaccb"
+ },
+ {
+  "stage": "V3.2 · 图表",
+  "split": "开发集",
+  "title": "SingleAttention · Grid 42 · 粗类混淆矩阵",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/SingleAttention/grid/coarse_confusion.csv",
+  "file": "f1904a40bc-coarse_confusion.csv",
+  "sha256": "aa995b2506dc7c6df2875df4d53e336fb529d2497ecdea6b51a7b3a3f2d8a931"
+ },
+ {
+  "stage": "V3.2 · 图表",
+  "split": "开发集",
+  "title": "Experts-SingleAttention/Melon-1.0 · Grid 42 · 风险覆盖",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/Experts-SingleAttention/Melon-1.0/grid/risk.csv",
+  "file": "b57401f76f-risk.csv",
+  "sha256": "f4dcca154e333c7d94b911f98dd74f35bebd826d477bf7d4725e711f56b7f3a5"
+ },
+ {
+  "stage": "V3.2 · 图表",
+  "split": "开发集",
+  "title": "Experts-SingleAttention/Melon-1.0 · Grid 42 · 细类混淆矩阵",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/Experts-SingleAttention/Melon-1.0/grid/fine_confusion.csv",
+  "file": "35c7b0913c-fine_confusion.csv",
+  "sha256": "6f0ffc681d4d065c641aa43c7ea8faec14874f8ed935d9a75714d6ee370aaccb"
+ },
+ {
+  "stage": "V3.2 · 图表",
+  "split": "开发集",
+  "title": "Experts-SingleAttention/Melon-1.0 · Grid 42 · 粗类混淆矩阵",
+  "source": "GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/Experts-SingleAttention/Melon-1.0/grid/coarse_confusion.csv",
+  "file": "bc2add22fe-coarse_confusion.csv",
+  "sha256": "aa995b2506dc7c6df2875df4d53e336fb529d2497ecdea6b51a7b3a3f2d8a931"
+ },
+ {
+  "stage": "V2 · P6",
+  "split": "官方测试",
+  "title": "CPU 耗时 · 逐种子",
+  "source": "GroceryViT/results/p6/speed/efficiency.csv",
+  "file": "d8a611843c-efficiency.csv",
+  "sha256": "722f8bc70b8edd0bfba0fa5cafb1f7e5dde5ec23e03021c38963cf40e1d5ab28"
+ }
+]

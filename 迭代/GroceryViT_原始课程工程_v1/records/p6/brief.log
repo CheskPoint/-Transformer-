@@ -1,0 +1,223 @@
+fine
+accuracy_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         65.661          62.240           59.946      58.632       41.784           57.653            44.494
+M2         64.856          61.932           61.932      59.920       46.720           63.246            57.586
+M3         64.856          61.932           61.932      59.920       46.720           63.246            57.586
+M4         67.928          64.279           64.883      63.273       48.773           65.902            58.685
+M5         67.284          63.769           64.453      62.857       48.317           65.607            58.256
+accuracy_drop_pp_mean
+condition  Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                        
+M1           0.0           3.421            5.714       7.029       23.877            8.008            21.167
+M2           0.0           2.924            2.924       4.936       18.135            1.610             7.270
+M3           0.0           2.924            2.924       4.936       18.135            1.610             7.270
+M4           0.0           3.649            3.045       4.655       19.155            2.025             9.242
+M5           0.0           3.514            2.830       4.427       18.967            1.677             9.027
+macro_f1_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         63.275          59.837           57.421      55.944       38.402           54.419            39.806
+M2         62.011          58.524           59.383      57.009       43.295           59.813            54.548
+M3         62.011          58.524           59.383      57.009       43.295           59.813            54.548
+M4         65.248          61.089           62.421      60.612       45.689           62.938            55.634
+M5         64.695          60.624           61.946      60.280       45.368           62.590            55.230
+Most frequent directed confusions, summed over seeds
+model        condition level    truth    prediction   n
+   M1  Brightness-High  fine Satsumas        Orange 159
+   M4 Occlusion-Strong  fine Satsumas        Orange 152
+   M5 Occlusion-Strong  fine Satsumas        Orange 149
+   M5   Brightness-Low  fine Satsumas        Orange 135
+   M4   Brightness-Low  fine Satsumas        Orange 132
+   M1            Clean  fine Satsumas        Orange 131
+   M5      Blur-Strong  fine Satsumas        Orange 131
+   M4      Blur-Strong  fine Satsumas        Orange 130
+   M1  Occlusion-Light  fine Satsumas        Orange 122
+   M1 Occlusion-Strong  fine Satsumas        Orange 119
+   M1   Brightness-Low  fine Satsumas        Orange 113
+   M4  Occlusion-Light  fine Satsumas        Orange 112
+   M5  Occlusion-Light  fine Satsumas        Orange 112
+   M5       Blur-Light  fine Satsumas        Orange 111
+   M4       Blur-Light  fine Satsumas        Orange 108
+   M4  Brightness-High  fine Satsumas        Orange 102
+   M5  Brightness-High  fine Satsumas        Orange  99
+   M5            Clean  fine Satsumas        Orange  88
+   M4            Clean  fine Satsumas        Orange  85
+   M1       Blur-Light  fine Satsumas        Orange  69
+   M1      Blur-Strong  fine    Lemon Floury-Potato  56
+coarse
+accuracy_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         79.705          76.808           74.608      74.125       57.760           73.159            61.167
+M2         79.088          76.995           76.164      74.433       61.797           77.800            73.816
+M3         79.370          77.612           76.687      74.554       62.535           78.457            74.688
+M4         81.422          79.182           78.632      76.620       64.775           80.040            74.460
+M5         80.858          77.733           78.243      76.030       62.710           78.940            73.494
+accuracy_drop_pp_mean
+condition  Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                        
+M1           0.0           2.897            5.097       5.580       21.945            6.546            18.538
+M2           0.0           2.093            2.924       4.655       17.290            1.288             5.272
+M3           0.0           1.757            2.683       4.816       16.834            0.912             4.681
+M4           0.0           2.240            2.790       4.802       16.647            1.382             6.962
+M5           0.0           3.125            2.616       4.829       18.149            1.918             7.364
+macro_f1_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         72.550          68.237           66.276      64.242       45.905           65.591            52.174
+M2         71.586          68.744           68.453      66.594       51.699           70.665            66.355
+M3         70.172          68.551           67.802      64.948       49.686           69.456            66.406
+M4         73.185          71.313           70.653      67.568       53.171           72.440            67.310
+M5         74.032          70.637           71.488      68.658       53.807           72.603            66.746
+Most frequent directed confusions, summed over seeds
+model        condition  level    truth prediction   n
+   M1  Brightness-High coarse Satsumas     Orange 159
+   M4 Occlusion-Strong coarse Satsumas     Orange 150
+   M5 Occlusion-Strong coarse Satsumas     Orange 149
+   M4   Brightness-Low coarse Satsumas     Orange 138
+   M4      Blur-Strong coarse Satsumas     Orange 135
+   M5   Brightness-Low coarse Satsumas     Orange 135
+   M5      Blur-Strong coarse    Apple       Lime 132
+   M1            Clean coarse Satsumas     Orange 131
+   M1  Occlusion-Light coarse Satsumas     Orange 122
+   M4       Blur-Light coarse Satsumas     Orange 119
+   M1 Occlusion-Strong coarse Satsumas     Orange 116
+   M4  Occlusion-Light coarse Satsumas     Orange 114
+   M1   Brightness-Low coarse Satsumas     Orange 113
+   M5  Occlusion-Light coarse Satsumas     Orange 112
+   M5       Blur-Light coarse Satsumas     Orange 111
+   M5  Brightness-High coarse Satsumas     Orange  99
+   M4  Brightness-High coarse Satsumas     Orange  96
+   M5            Clean coarse Satsumas     Orange  88
+   M4            Clean coarse Satsumas     Orange  86
+   M1      Blur-Strong coarse    Apple       Pear  80
+   M1       Blur-Light coarse Satsumas     Orange  69
+coverage_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         83.877          79.370           80.335      75.265       58.994           77.934            66.573
+M2         81.328          70.704           78.739      75.801       64.158           77.814            67.954
+M3         76.579          66.935           75.426      72.381       61.891           72.569            64.373
+M4         79.316          73.467           76.700      74.286       61.891           76.620            69.188
+M5         74.742          68.035           71.294      68.786       53.481           72.327            62.871
+error_rate_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         12.086          12.461           14.219      11.858       15.117           14.152            17.357
+M2         11.281           8.424           11.737      12.797       16.258           10.530             9.269
+M3         10.060           7.914           11.147      11.777       14.889            8.853             9.242
+M4          8.773           8.612            9.269      10.490       13.199            8.920             9.886
+M5          8.115           7.740            8.263       9.323       11.013            8.370             7.847
+risk_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         14.413          15.705           17.702      15.757       25.624           18.154            26.075
+M2         13.687          11.700           14.727      16.670       24.966           13.343            13.323
+M3         12.008          10.128           13.365      14.633       21.358           10.894            11.934
+M4         10.691          11.253           11.645      13.516       20.010           11.182            13.571
+M5         10.875          11.385           11.607      13.573       20.618           11.598            12.506
+correct_rate_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         71.791          66.908           66.117      63.407       43.877           63.783            49.215
+M2         70.047          62.280           67.002      63.005       47.901           67.284            58.685
+M3         66.519          59.021           64.279      60.604       47.002           63.716            55.131
+M4         70.543          64.856           67.431      63.796       48.692           67.700            59.302
+M5         66.626          60.295           63.032      59.463       42.468           63.957            55.023
+fine_rate_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         27.592          22.374           25.339      18.954       10.436           22.669            15.775
+M2         19.463          10.758           19.276      15.238        8.424           16.190             9.430
+M3         18.873          10.382           18.712      14.849        8.008           15.587             9.054
+M4         24.655          18.028           22.280      19.705       10.020           21.838            15.681
+M5         29.618          23.058           27.418      24.628       14.380           27.176            20.805
+coarse_rate_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         56.284          56.995           54.997      56.311       48.558           55.265            50.798
+M2         61.865          59.946           59.463      60.563       55.734           61.623            58.524
+M3         57.706          56.553           56.714      57.532       53.883           56.982            55.319
+M4         54.661          55.439           54.420      54.581       51.871           54.782            53.508
+M5         45.124          44.977           43.877      44.158       39.101           45.151            42.066
+consistency_mean
+condition   Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                         
+M1         97.357          96.056           96.351      96.284       93.991           95.547            93.722
+M2         97.505          96.110           97.706      96.365       95.023           97.049            95.292
+M3         87.418          85.674           86.063      83.796       73.722           86.157            82.938
+M4         88.263          85.526           86.801      84.507       74.286           86.184            82.643
+M5         98.015          97.344           97.894      97.290       96.003           97.800            96.204
+fine_lost_mean
+condition  Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                        
+M1           0.0         196.667          243.667     314.000      736.333          327.000           651.333
+M2           0.0         171.000          186.667     232.667      594.000          152.000           310.000
+M3           0.0         171.000          186.667     232.667      594.000          152.000           310.000
+M4           0.0         185.333          192.000     228.667      615.667          153.000           346.333
+M5           0.0         180.667          188.667     229.667      615.333          153.667           343.000
+lost_rescued_mean
+condition  Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                        
+M1           0.0          63.333           77.667      86.000      125.333           98.667           130.333
+M2           0.0          50.000           54.667      63.667      103.000           52.667            86.667
+M3           0.0          72.000           76.667      92.667      167.667           71.000           118.333
+M4           0.0          86.333           83.333      84.667      183.000           69.333           131.667
+M5           0.0          52.333           54.000      52.000       91.667           41.333            75.333
+lost_rejected_mean
+condition  Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                        
+M1           0.0          86.333          101.000     157.000      419.333          147.333           339.333
+M2           0.0         105.000           95.667     115.333      314.333           77.000           179.667
+M3           0.0          80.000           80.333      93.333      283.333           64.667           145.667
+M4           0.0          75.000           77.000     100.333      292.667           60.333           158.667
+M5           0.0         113.667          115.333     139.000      399.667           98.000           230.667
+lost_wrong_output_mean
+condition  Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                        
+M1           0.0          47.000           65.000      71.000      191.667           81.000           181.667
+M2           0.0          16.000           36.333      53.667      176.667           22.333            43.667
+M3           0.0          19.000           29.667      46.667      143.000           16.333            46.000
+M4           0.0          24.000           31.667      43.667      140.000           23.333            56.000
+M5           0.0          14.667           19.333      38.667      124.000           14.333            37.000
+avoided_mean
+condition    Clean  Brightness-Low  Brightness-High  Blur-Light  Blur-Strong  Occlusion-Light  Occlusion-Strong
+model                                                                                                          
+M1         294.667         301.333          312.000     308.333      288.000          313.000           273.000
+M2         300.333         275.667          296.667     286.333      258.333          299.333           283.333
+M3         358.333         340.000          356.667     361.333      377.333          355.333           349.667
+M4         339.000         338.000          347.333     334.667      369.333          342.000           348.667
+M5         239.667         229.333          246.333     223.667      206.333          235.667           227.333
+M4 - M5 (percentage points)
+                         accuracy_mean  accuracy_std  macro_f1_mean  macro_f1_std
+level  condition                                                                 
+coarse Blur-Light                0.590         0.101         -1.089         0.369
+fine   Blur-Light                0.416         0.342          0.331         0.210
+coarse Blur-Strong               2.066         0.921         -0.636         1.366
+fine   Blur-Strong               0.456         0.347          0.321         0.426
+coarse Brightness-High           0.389         0.480         -0.834         1.591
+fine   Brightness-High           0.429         0.207          0.475         0.181
+coarse Brightness-Low            1.449         1.265          0.675         0.917
+fine   Brightness-Low            0.510         0.129          0.465         0.197
+coarse Clean                     0.563         0.139         -0.847         0.972
+fine   Clean                     0.644         0.314          0.553         0.349
+coarse Occlusion-Light           1.100         0.452         -0.163         0.323
+fine   Occlusion-Light           0.295         0.023          0.348         0.096
+coarse Occlusion-Strong          0.966         1.016          0.564         0.849
+fine   Occlusion-Strong          0.429         0.168          0.405         0.349
+       condition                              name  support_mean  recall_mean  recall_drop_pp_mean
+     Blur-Strong                           Cabbage          19.0     0.122807            77.192982
+Occlusion-Strong   Garant-Ecological-Standard-Milk          11.0     0.181818            48.484848
+      Blur-Light                              Plum          22.0     0.287879            45.454545
+ Occlusion-Light Arla-Natural-Mild-Low-Fat-Yoghurt          23.0     0.188406            43.478261
+  Brightness-Low            God-Morgon-Apple-Juice          19.0     0.543860            38.596491
+ Brightness-High                           Cabbage          19.0     0.526316            36.842105
+       total_mean  trainable_mean  frozen_mean  weight_bytes_mean  train_s_sum  preprocess_ms_median_mean  forward_ms_median_mean  forward_ms_p95_mean  decision_ms_median_mean  post_ms_median_mean  total_ms_median_mean  total_ms_p95_mean  peak_wset_mib_mean
+model                                                                                                                                                                                                                                                            
+M1     11218065.0         41553.0   11176512.0         44951051.0     14.94936                    3.49117                17.84372             22.46849                  0.02333              0.40310              21.82447           26.68444           487.64453
+M2      5540049.0         15633.0    5524416.0         22220111.0     16.10672                    3.46208                15.38970             17.16011                  0.02320              0.39615              19.33765           21.29756           447.77995
+M3      5548348.0         23932.0    5524416.0         22253899.0     19.98648                    3.38952                15.51465             17.43502                  0.02285              0.20940              19.17975           21.01788           446.55990
+M4      5548348.0        469180.0    5079168.0         22253899.0   2622.21156                    3.37180                15.54147             18.43525                  0.02335              0.21177              19.15478           22.29329           447.21484
+M5      5540049.0        460881.0    5079168.0         22220111.0   2619.32236                    3.67757                16.96795             19.96063                  0.02640              0.41195              21.11007           24.47523           447.35547

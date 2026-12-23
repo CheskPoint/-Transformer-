@@ -1,0 +1,47 @@
+{
+  "torch": "2.12.1+cpu",
+  "timm": "1.0.32",
+  "F42": "51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093",
+  "smoke": {
+    "224": {
+      "tokens": [
+        1,
+        257,
+        384
+      ],
+      "single_backbone_ms": 104.6786999941105
+    },
+    "336": {
+      "tokens": [
+        1,
+        577,
+        384
+      ],
+      "single_backbone_ms": 174.224399990635
+    },
+    "518": {
+      "tokens": [
+        1,
+        1370,
+        384
+      ],
+      "single_backbone_ms": 580.3516999876592
+    },
+    "max_logit_delta": 0.0,
+    "max_parent_delta": 1.4551915228366852e-11,
+    "legacy_sample_delta": 0.0,
+    "trainable": 96892,
+    "total": 22153084
+  },
+  "web_metadata": {
+    "n": 72,
+    "sources": 1,
+    "entities": 72,
+    "batches": 1,
+    "classes": 18,
+    "mapping_errors": 0,
+    "duplicate_sha": 0,
+    "official_overlap": 0,
+    "sha_mismatch": 0
+  }
+}

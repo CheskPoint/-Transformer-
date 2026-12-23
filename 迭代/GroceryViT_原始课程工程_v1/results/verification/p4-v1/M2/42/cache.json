@@ -1,0 +1,88 @@
+{
+  "train": {
+    "metadata": {
+      "manifest_sha256": "da408c59ac6c2961bdf945c91473dc0a427bba469c7342652f3624c9bf21f800",
+      "split": "train",
+      "backbone": "deit_tiny",
+      "weight_sha256": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e",
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "resize": "direct_bilinear_antialias",
+        "color": "exif_transpose_rgb",
+        "scaling": "uint8_div_255"
+      },
+      "feature_dim": 192,
+      "device": "cpu",
+      "dataset_commit": "fc80ba90f803d79d0383df52c5a4ac5de99ff6fc",
+      "subset_sha256": "7c03255bc3727c6b28277bb7f257c8a96f61794d950b225a466e447007d7d0ec",
+      "labels_sha256": "c2098df699c2eaa23814c774586c68497be7d7ac087344ac1976aa3e4122f2d5",
+      "architecture": "deit_tiny_patch16_224.fb_in1k.num_classes=0",
+      "format_version": 2,
+      "torch": "2.12.1+cpu",
+      "torchvision": "0.27.1+cpu",
+      "timm": "1.0.32",
+      "pillow": "11.1.0"
+    },
+    "file": "ebe19e356ae11d961dc55164975db2086bc087344c1406aecc142f477bda1bd5.pt",
+    "extract_s": 0.2909797000029357,
+    "write_s": 0.02294880000408739,
+    "load_s": 0.011547200003406033,
+    "bytes": 18465
+  },
+  "val": {
+    "metadata": {
+      "manifest_sha256": "da408c59ac6c2961bdf945c91473dc0a427bba469c7342652f3624c9bf21f800",
+      "split": "val",
+      "backbone": "deit_tiny",
+      "weight_sha256": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e",
+      "preprocess": {
+        "size": [
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "resize": "direct_bilinear_antialias",
+        "color": "exif_transpose_rgb",
+        "scaling": "uint8_div_255"
+      },
+      "feature_dim": 192,
+      "device": "cpu",
+      "dataset_commit": "fc80ba90f803d79d0383df52c5a4ac5de99ff6fc",
+      "subset_sha256": "dfacf4a67d44d8d7ac1fadfe282ebeaa823aa070137c797af3ed40f134a5289c",
+      "labels_sha256": "c2098df699c2eaa23814c774586c68497be7d7ac087344ac1976aa3e4122f2d5",
+      "architecture": "deit_tiny_patch16_224.fb_in1k.num_classes=0",
+      "format_version": 2,
+      "torch": "2.12.1+cpu",
+      "torchvision": "0.27.1+cpu",
+      "timm": "1.0.32",
+      "pillow": "11.1.0"
+    },
+    "file": "e0af21f680a4bfc5a7d99af48c51f47d37327ddf264feadf917d85a36ddd967a.pt",
+    "extract_s": 0.2629387999913888,
+    "write_s": 0.004967400003806688,
+    "load_s": 0.011484300004667602,
+    "bytes": 18465
+  }
+}

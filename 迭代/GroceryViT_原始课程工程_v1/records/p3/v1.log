@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\local-user\Desktop\�γ�ʵ��\GroceryViT\scripts\p3_smoke.py", line 102, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\local-user\Desktop\�γ�ʵ��\GroceryViT\scripts\p3_smoke.py", line 68, in main
+    assert model.preprocess == data["train"].transform.spec
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'RGBTransform' object has no attribute 'spec'

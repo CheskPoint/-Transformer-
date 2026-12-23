@@ -1,0 +1,96 @@
+{
+  "identity": {
+    "config": {
+      "status": "integration",
+      "device": "cpu",
+      "threads": 8,
+      "workers": 0,
+      "batch_size": 16,
+      "epochs": 2,
+      "seeds": [
+        42
+      ],
+      "optimizer": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "head_lr": 0.001,
+      "backbone_lr": 1e-05,
+      "lambda_coarse": 0.5,
+      "scheduler": null,
+      "early_stopping": false,
+      "selection": "highest_val_fine_accuracy_earliest_tie",
+      "augmentation": false,
+      "train_shuffle": "paired_epoch_seed",
+      "frozen_cache": [
+        [
+          "M1"
+        ],
+        [
+          "M2",
+          "M3"
+        ]
+      ],
+      "online_only": [
+        "M4",
+        "M5"
+      ],
+      "unfreeze_blocks": 1,
+      "unfreeze_final_norm": true,
+      "full": {
+        "models": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5"
+        ],
+        "seeds": [
+          42,
+          43,
+          44
+        ]
+      },
+      "seed": 42
+    },
+    "samples": {
+      "train": "7c03255bc3727c6b28277bb7f257c8a96f61794d950b225a466e447007d7d0ec",
+      "val": "dfacf4a67d44d8d7ac1fadfe282ebeaa823aa070137c797af3ed40f134a5289c"
+    },
+    "labels": "c2098df699c2eaa23814c774586c68497be7d7ac087344ac1976aa3e4122f2d5",
+    "pretrained": {
+      "resnet18": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "deit_tiny": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e"
+    },
+    "torch": "2.12.1+cpu",
+    "model": "M1"
+  },
+  "counts": {
+    "total": 11218065,
+    "trainable": 41553
+  },
+  "best_epoch": 1,
+  "hashes": {
+    "best.pt": "b5249b7a70682b01834ea93cadaeffdbd1418e9017266ac2527ba843f10d8322",
+    "cache.json": "3a3856c79c7892a8d996275664eb3bad52eaac23544f973a592d54e6e96f9406",
+    "coarse_confusion.csv": "deca9be0f6accc584102bc754d1c51897e79b395c9d5df1e1386b1568c904fab",
+    "config.json": "14faebefb662b9cdbbb1997698c9c69de9617db501ba240b280491013dffae43",
+    "epoch_log.csv": "51b5dd3056e85d7b0574d4790746afd6ca48f60368161f60c915f9c821537b1d",
+    "fine_confusion.csv": "c78cdce1835ffae3d6832f004d60b20e6a3d2b850883b8377d336857bdd42648",
+    "initial.json": "c192e8708f75c42a518da9cc8813865bbb9e070a112e9022f52daba23af6b39a",
+    "last.pt": "1745c85ce4721cda25f987a380a1dfd261a0552982c4452597476a436dafffc0",
+    "metrics.json": "ebc8588b9f4dc6237efd525822055317a950dc3310cbb604caaf77b8e168467d",
+    "predictions.csv": "93edd3574d0d95beb183f62c011f28bb3d83c91d03fb96833946f9103a095cc1",
+    "train_01.csv": "94d585768c7100ddca0b89917e681efa30db4dd956fa98f368ce82613bec8901",
+    "train_02.csv": "2ecfaeeb650a23ac8b734711e008eabc3bb4b3e6b7743788e9d00f942549da84",
+    "updates.json": "9f0e057a34fda8ac84ad9549a1fe86fa29792805a2152503f578f304125ec14b",
+    "val_01.csv": "1f084301226568b796a1677af4bf505c1ba008f1efbf3bb4018eda166ce984ac",
+    "val_02.csv": "63e80e7eb09af6f3582ace9a49189ec2c18fe7447f216005135e514be7440130",
+    "weights.pt": "567ec1c769033d65efe2462ac202aff6ebbc5b7af95d871781752d6de9b29dc0"
+  },
+  "invocation_s": 1.1854454999993322,
+  "peak_wset": 605462528
+}

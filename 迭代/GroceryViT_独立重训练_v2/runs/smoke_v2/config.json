@@ -1,0 +1,14 @@
+{
+  "arch": "deit",
+  "mode": "hier",
+  "unfreeze": 2,
+  "epochs": 1,
+  "batch": 8,
+  "seed": 42,
+  "lr": 3e-05,
+  "head_lr": 0.001,
+  "patience": 5,
+  "no_augment": false,
+  "scratch": false,
+  "pretrained": true
+}

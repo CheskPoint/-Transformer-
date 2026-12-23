@@ -1,0 +1,4 @@
+....                                                                     [100%]
+4 passed in 6.39s
+
+Synthetic temporary fixture (not formal experimental data): one epoch randomly initialized ResNet, validation calibration/lock, evaluation, and independent single-image prediction all produced outputs. DeiT/timm and real grocery training not verified in this environment.

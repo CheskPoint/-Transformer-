@@ -1,0 +1,9 @@
+M1: loading verified pretrained backbone
+M1: parameters {'total': 11218065, 'trainable': 41553}, features [2, 512], finite backward passed
+M2: loading verified pretrained backbone
+M2: parameters {'total': 5540049, 'trainable': 15633}, features [2, 192], finite backward passed
+M3: loading verified pretrained backbone
+M3: parameters {'total': 5548348, 'trainable': 23932}, features [2, 192], finite backward passed
+M4: loading verified pretrained backbone
+M4: parameters {'total': 5548348, 'trainable': 469180}, features [2, 192], finite backward passed
+P2 verification record: results\verification\p2-core-v2\core_verification.json

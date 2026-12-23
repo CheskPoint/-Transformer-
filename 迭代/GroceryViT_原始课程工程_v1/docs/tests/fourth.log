@@ -1,0 +1,32 @@
+Grocery Vision http://127.0.0.1:8876 {'app': 'GroceryVision', 'version': '1.0.0', 'model': '已校验', 'device': 'cpu'}
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\local-user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\local-user\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+screen home
+screen result
+screen journal
+screen home
+screen atlas
+screen atlas-5
+screen scan
+screen stars
+screen easy
+screen study
+screen settings
+screen mobile-home
+screen mobile-atlas
+screen mobile-atlas-5
+screen mobile-scan
+screen mobile-stars
+screen mobile-easy
+screen mobile-study
+screen mobile-settings
+PASS Chrome 158.0.8127.109 desktop + mobile, upload/drop, camera fixture and denial, saved/restore, privacy, navigation, no console errors
+Stopped.

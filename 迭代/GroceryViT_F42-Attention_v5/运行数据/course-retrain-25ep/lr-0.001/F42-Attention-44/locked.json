@@ -1,0 +1,37 @@
+{
+  "checkpoint_sha256": "61df4d63b66e4c84261ac8d3d156f2b3bc2f6b272b667ccb3f209456daedb3ab",
+  "config_sha256": "9e290f52141274c747f5f4a31e2cc43bfee51b342c81bd872f575787734c0012",
+  "temperatures": [
+    2.0,
+    1.2
+  ],
+  "fine_threshold": 0.98,
+  "coarse_threshold": 0.3,
+  "validation_target_met": true,
+  "validation_stats": {
+    "tf": 0.98,
+    "tc": 0.3,
+    "n": 296,
+    "fine_n": 129,
+    "coarse_n": 167,
+    "reject_n": 0,
+    "fine_acc": 0.9767441860465116,
+    "fine_correct_coverage": 0.42567567567567566,
+    "coarse_acc": 0.9520958083832335,
+    "coverage": 1.0,
+    "wrong_rate": 0.037162162162162164,
+    "selective_error": 0.037162162162162164,
+    "correct_output_rate": 0.9628378378378378,
+    "consistency": 1.0,
+    "fine_ci95": [
+      0.9338547672904618,
+      0.9920600063948898
+    ],
+    "coarse_ci95": [
+      0.9083302148025331,
+      0.9755294540369064
+    ]
+  },
+  "calibration_split": "official val",
+  "policy": "single_view"
+}

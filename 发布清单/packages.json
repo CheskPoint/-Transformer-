@@ -1,0 +1,246 @@
+{
+ "GroceryViT-dataset-data-01.zip": {
+  "bytes": 121928301,
+  "sha256": "361d79a794622f81c787f938209d4620049778e45a234c5328f7203c6fd77463"
+ },
+ "GroceryViT-v1-data-01.zip": {
+  "bytes": 362995878,
+  "sha256": "50b118d4eaa55e0e1d6968d222f405d1ab38f712ecdf43d92aaab0ff7d519a9e"
+ },
+ "GroceryViT-v1-data-02.zip": {
+  "bytes": 334641255,
+  "sha256": "f7e70fd9b1b16c41782e39cf678223d4e82e9ac7a3d206930710429481a7b6cf"
+ },
+ "GroceryViT-v1-data-03.zip": {
+  "bytes": 381943324,
+  "sha256": "06d455c644ce617a9eada3d293c268fb1301cf55383d685d8b5144ad651f6a8e"
+ },
+ "GroceryViT-v1-data-04.zip": {
+  "bytes": 378272161,
+  "sha256": "4808c9ae5df974347cf0429f1e53310e5375993007cbf06ee2b18952b5016e93"
+ },
+ "GroceryViT-v1-data-05.zip": {
+  "bytes": 377351785,
+  "sha256": "052bdd969dd6b1dc1f430b670554942ef58d659bf06b3bec9accc9c466d5ce32"
+ },
+ "GroceryViT-v1-data-06.zip": {
+  "bytes": 383985932,
+  "sha256": "fb87a6226bf60e1bf22292e625b66911ca8fcf9e5ebab1cd95b3c9a0fb982b2e"
+ },
+ "GroceryViT-v1-data-07.zip": {
+  "bytes": 242328635,
+  "sha256": "fb336653ece4867b338dfa9a883786ae0313a3553e7a8f2b15409681aaee65d9"
+ },
+ "GroceryViT-v5-data-01.zip": {
+  "bytes": 359564538,
+  "sha256": "5743c8d5507919079d7670bd46feaa6722870fcbdb3c3f9261bee526935c2d27"
+ },
+ "GroceryViT-v5-data-02.zip": {
+  "bytes": 333552600,
+  "sha256": "08f64efd59d0b3e6599b2c8c08bbb9c47230abea84ff00708905838145a68f2f"
+ },
+ "GroceryViT-v5-data-03.zip": {
+  "bytes": 375844539,
+  "sha256": "1aef499f482ffd92b814641de6f17d01da61d80a95aa99cb310b2ee374b2ddeb"
+ },
+ "GroceryViT-v5-data-04.zip": {
+  "bytes": 314449303,
+  "sha256": "0c4846c5b2ebc1dc9b1256fcd93626ceca6b0a23c3c1bc22ee7d6a53db0edae9"
+ },
+ "GroceryViT-v5-data-05.zip": {
+  "bytes": 351690685,
+  "sha256": "2fc7f91a17bf9bb874b3647cd09c6d4f046249e0e81fcc32c760e87e11295b9f"
+ },
+ "GroceryViT-v5-data-06.zip": {
+  "bytes": 333607255,
+  "sha256": "6e625fd04a7753d06a15ff59b7dd1b755a1e4ec8b3a5c7f5c3cacad04a78256c"
+ },
+ "GroceryViT-v5-data-07.zip": {
+  "bytes": 384386330,
+  "sha256": "0b4fe4e33182711f251a1a845f93a547436c0cb24e00e081af76a02699b7ea9c"
+ },
+ "GroceryViT-v5-data-08.zip": {
+  "bytes": 387113384,
+  "sha256": "aae86bda523c517f1c7b10abf9f4daf5c66c1a9fb4316ab6058cbed57e5e8336"
+ },
+ "GroceryViT-v5-data-09.zip": {
+  "bytes": 390019463,
+  "sha256": "30e5e91dc26ccdd71e881ee239b76c1d9df6f771977d16f1ec181e26eb416e7d"
+ },
+ "GroceryViT-v5-data-10.zip": {
+  "bytes": 390072442,
+  "sha256": "8ffa9bfcec178ba296e185efdc0f5fc7cb893b52e2f41b5642ef1ab1f305c3aa"
+ },
+ "GroceryViT-v5-data-11.zip": {
+  "bytes": 390088384,
+  "sha256": "5afa0e9ee957a1fcd38a6f32dd9600d8872df3e84ce383c8741ff7d55a4c6d19"
+ },
+ "GroceryViT-v5-data-12.zip": {
+  "bytes": 390061533,
+  "sha256": "8bd54f395ceba36e7ba99cdb7cb384433df238eff071020a4894f663e93648ca"
+ },
+ "GroceryViT-v5-data-13.zip": {
+  "bytes": 390028472,
+  "sha256": "030d17c82c6ba9b3abe62f92008f729b5398db47e44da756e9422260c0f0658f"
+ },
+ "GroceryViT-v5-data-14.zip": {
+  "bytes": 389915773,
+  "sha256": "1bf3548239839aa4ea42dc97277b79547c792d906862aa0a831f9393aa075759"
+ },
+ "GroceryViT-v5-data-15.zip": {
+  "bytes": 389853185,
+  "sha256": "3341578fb099a94514bbb7d7fc6e25f1a9936b3b21bcf242c922485897716323"
+ },
+ "GroceryViT-v5-data-16.zip": {
+  "bytes": 389916162,
+  "sha256": "b78faec59e5cad7e845f68a9ba7625b551e35ffe5ecd15a494d276f14cccc76c"
+ },
+ "GroceryViT-v5-data-17.zip": {
+  "bytes": 389846796,
+  "sha256": "af7b88853a50120c4ceffc35be0e0db90cbc614f44e08618c5dafaddfabb122b"
+ },
+ "GroceryViT-v5-data-18.zip": {
+  "bytes": 389889097,
+  "sha256": "954b0f35fb16c9ffdba2474db41b85298f17e305821e265715588ba9cc9bcdd0"
+ },
+ "GroceryViT-v5-data-19.zip": {
+  "bytes": 389819055,
+  "sha256": "b83dafbcd71df7f8394453ec15758711302973e97f2b85cfa3a95229f6b3e314"
+ },
+ "GroceryViT-v5-data-20.zip": {
+  "bytes": 389899889,
+  "sha256": "1e5bac398c440f66cd54c56f6e4e12032aa4fa5341d63d6f68d471af637429e5"
+ },
+ "GroceryViT-v5-data-21.zip": {
+  "bytes": 378108115,
+  "sha256": "2a8ef413fa5631e1049c14c64be45e2624dab6f9d54a1a4020e0f53d1e49297a"
+ },
+ "GroceryViT-v5-data-22.zip": {
+  "bytes": 376115853,
+  "sha256": "1299de992585bf3e2f0c6ff21d2eaeb1c2cfc5ea14b6fd8753e667321ae69510"
+ },
+ "GroceryViT-v5-data-23.zip": {
+  "bytes": 376191086,
+  "sha256": "d29c1ce9adc231a3a13d3ff0aee71c464031d8fe26153750a9a938f5dc9e83dd"
+ },
+ "GroceryViT-v5-data-24.zip": {
+  "bytes": 376166062,
+  "sha256": "26edc4194c8f357af952ce769ea9d7378b7a4d177aa9c0719982962bfab21004"
+ },
+ "GroceryViT-v5-data-25.zip": {
+  "bytes": 376184744,
+  "sha256": "88bf44809ee759799e2333fc1c957c60f9dc809ffcac27e26ca2e3e00b8b12e0"
+ },
+ "GroceryViT-v5-data-26.zip": {
+  "bytes": 376122471,
+  "sha256": "f588a40f8725c07b37f5ab181b8f4d7b69c7c511bed07f8e08baa28bf3d188d8"
+ },
+ "GroceryViT-v5-data-27.zip": {
+  "bytes": 376049087,
+  "sha256": "4b88019f33a2032c3a05ac5f80c14948a8197d79564cd3c7a3d140b123d4dc6b"
+ },
+ "GroceryViT-v5-data-28.zip": {
+  "bytes": 376000386,
+  "sha256": "0ded2934f25198bdc60fd6ee4ef286e603ffb255a665af6ade68c37175ce6b8b"
+ },
+ "GroceryViT-v5-data-29.zip": {
+  "bytes": 375970094,
+  "sha256": "42f1166eea2fef493c9c27a37eb54ee915dba76571bec94c0b64a179fd2fb39d"
+ },
+ "GroceryViT-v5-data-30.zip": {
+  "bytes": 385765668,
+  "sha256": "ff382f4589a3e6b5309de376e15518d4850164feeb0e1b95cfbd3fcd05eada8c"
+ },
+ "GroceryViT-v5-data-31.zip": {
+  "bytes": 376019152,
+  "sha256": "f95cc2502984aba19008a88f4e8e73e19a155ae025a119ea1d5cdf1497c90fec"
+ },
+ "GroceryViT-v5-data-32.zip": {
+  "bytes": 375965188,
+  "sha256": "1a882f9df8ecb0a8590f70be4e3d2bcdd206e972a1037ad12b1e7a314e9f0f89"
+ },
+ "GroceryViT-v5-data-33.zip": {
+  "bytes": 376033973,
+  "sha256": "88f2d5b86597bc164d78287a93e5d6bbf7c4f6e90422493b8e5cd65767617bee"
+ },
+ "GroceryViT-v5-data-34.zip": {
+  "bytes": 376060057,
+  "sha256": "f9009c9e54fd0714746b7be03d68ea5eb61dcc13800862900d44db05064f0eec"
+ },
+ "GroceryViT-v5-data-35.zip": {
+  "bytes": 372457353,
+  "sha256": "9eab3c5fc4cd585256bf0ad5fd120440794a6d2237df74f4da176ac22f56fb70"
+ },
+ "GroceryViT-v5-data-36.zip": {
+  "bytes": 387781423,
+  "sha256": "f2d908494ff226ff85c21b877a443e4df4ae29394489c252a5c63f12d10ff95c"
+ },
+ "GroceryViT-v5-data-37.zip": {
+  "bytes": 374602141,
+  "sha256": "6ab2183409e70e43c72f6293031f8b710f6f7a681425a7bdd83339104077e4ec"
+ },
+ "GroceryViT-v5-data-38.zip": {
+  "bytes": 352851110,
+  "sha256": "e3dab71ae9925caaf41e9b7af105faec9d58cbd6f9cb5491774777d1e9925e0e"
+ },
+ "GroceryViT-v2-data-01.zip": {
+  "bytes": 85916418,
+  "sha256": "6e42c93c6707bf9cdd3eaa9a1762271136d89a6e8ccba6184840dd49391444c1"
+ },
+ "GroceryViT-v3-data-01.zip": {
+  "bytes": 366643199,
+  "sha256": "d8830b2e6a7a080da550e4806b6533cca99eb78e28b28ef2fc71783d1c6c657c"
+ },
+ "GroceryViT-v3-data-02.zip": {
+  "bytes": 201948683,
+  "sha256": "a9991e957f5db2ccfd2d13721ce0a06d2f5ec75edbc4a66e9682ea36c5500ce1"
+ },
+ "GroceryViT-v3.1-data-01.zip": {
+  "bytes": 359836985,
+  "sha256": "e38e54c5463d8abcfc281c1befdebc5387a59db7c5df28191bf538363739045c"
+ },
+ "GroceryViT-v3.2-data-01.zip": {
+  "bytes": 366115498,
+  "sha256": "a741a2249108d551b3b4cabeb8c1490956aca50cf546ee4fbd41766c3d7def48"
+ },
+ "GroceryViT-v3.2-data-02.zip": {
+  "bytes": 358560778,
+  "sha256": "3c18fa87576aa41d72bb0815b55c797320e01510e0dac6a6c642e5ddb7aff51b"
+ },
+ "GroceryViT-v3.2-data-03.zip": {
+  "bytes": 383679881,
+  "sha256": "6c49fe04b906cb12aff0566c0be90d85f4a93fc3410359aa53b730e6403e0723"
+ },
+ "GroceryViT-v3.2-data-04.zip": {
+  "bytes": 383725384,
+  "sha256": "69ece6b12ee18d516353a4cf77fe90b47a1ffbd31acf36e46ebbec124351bebe"
+ },
+ "GroceryViT-v3.2-data-05.zip": {
+  "bytes": 383389979,
+  "sha256": "46f5d875a5d5a591e5e555897b5de7efb2653392da76d4aa3839fb1475728017"
+ },
+ "GroceryViT-v3.2-data-06.zip": {
+  "bytes": 383305988,
+  "sha256": "c380bd382d6252dca4b60ca3b85ba9ab13d82d5fb333647e6d66e6d491da7604"
+ },
+ "GroceryViT-v3.2-data-07.zip": {
+  "bytes": 383416095,
+  "sha256": "d9621a202ce44ea946826d58424e9a0147e5d4e6b6575d251b4f4cdb2dafc557"
+ },
+ "GroceryViT-v3.2-data-08.zip": {
+  "bytes": 383272938,
+  "sha256": "bd35ecf668bfda4c0bba785d639bedd158fe1b600eae05b41b11b4c51714f819"
+ },
+ "GroceryViT-v3.2-data-09.zip": {
+  "bytes": 351792524,
+  "sha256": "f3b2641921ed313354ab142d6461e9cca2411a1e45ff300287abd3bf37389f95"
+ },
+ "GroceryViT-v4-data-01.zip": {
+  "bytes": 797952,
+  "sha256": "7b82bdb6f6a96fbe3385dbcb09c7ed4fee0c26ca51280965f9db77b7d490197c"
+ },
+ "GroceryViT-v4.3-data-01.zip": {
+  "bytes": 8685686,
+  "sha256": "352af3360b977437a98378d0d3b42b4c8df893a2b08cc510f1a06628700b5c70"
+ }
+}

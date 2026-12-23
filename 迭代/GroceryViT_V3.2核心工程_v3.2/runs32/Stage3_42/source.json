@@ -1,0 +1,27 @@
+{
+  "weight": "51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093",
+  "manifest": "4593f88c09b9fbee44e125df9a4a7bce9d0bf2fc0e08fe7c7ea56d3aed0b8014",
+  "val_cache": "34865b9d1ba223fec220647bab902d72d2700a7770ce821b852fe35565874091",
+  "train_cache": "e073d40947d16c13b5ab9d88a37787315a41076ac56d66b1a6fcac5ea2684cc7",
+  "val_load_s": 0.02413669999805279,
+  "train_load_s": 1.811811099993065,
+  "logits": "1890e7f8881de251b46e5f144b844081e4ba7f9b14fcffc7e66c52bc3a2545ef",
+  "training_rows": 2640,
+  "val_rows": 296,
+  "backbone_calls": 0,
+  "preparation_s": 2.4938170999957947,
+  "train_norm": {
+    "mean": 31.33837890625,
+    "std": 1.0069587230682373,
+    "min": 29.23329734802246,
+    "max": 33.30630111694336
+  },
+  "val_norm": {
+    "mean": 31.569438934326172,
+    "std": 0.9384015202522278,
+    "min": 29.31575584411621,
+    "max": 33.201873779296875
+  },
+  "embedding_bytes": 9019392,
+  "frozen_parameters": 22090795
+}

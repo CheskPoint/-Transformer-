@@ -1,0 +1,64 @@
+{
+  "arch": "dinov2",
+  "mode": "hier",
+  "pool": "mean",
+  "projection": 0,
+  "dropout": 0,
+  "smooth": 0,
+  "aux": 0.5,
+  "weight_decay": 0.0001,
+  "clip": 1,
+  "unfreeze": 0,
+  "progressive": false,
+  "stages": [
+    3,
+    7
+  ],
+  "lr": 3e-05,
+  "head_lr": 0.003,
+  "batch": 8,
+  "epochs": 25,
+  "patience": 0,
+  "seed": 42,
+  "warmup": 0,
+  "augment": "none",
+  "flip": null,
+  "mixup": 0,
+  "hard": false,
+  "cap": 3,
+  "cache": true,
+  "weights": "C:\\Users\\local-user\\Desktop\\课程实践\\GroceryViT_V3\\weights\\vit_small_patch14_dinov2.lvd142m.safetensors",
+  "scratch": false,
+  "allow_download": false,
+  "tta": "single_view",
+  "tta_flip": false,
+  "trigger": 0.8,
+  "calibration": "grid",
+  "min_support": 30,
+  "target": 0.9,
+  "wilson_floor": 0,
+  "error_cost": 2,
+  "margin": 0,
+  "entropy": 100,
+  "agreement": 0,
+  "legacy_floor": false,
+  "spec": {
+    "size": [
+      518,
+      518
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "interpolation": "bicubic"
+  },
+  "source": "vit_small_patch14_dinov2.lvd142m",
+  "weights_sha": "04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081"
+}

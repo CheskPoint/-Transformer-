@@ -1,0 +1,871 @@
+{
+  "fine_classes": [
+    {
+      "fine_id": 0,
+      "fine_idx": 0,
+      "fine_name": "Golden-Delicious",
+      "coarse_id": 0,
+      "coarse_idx": 0
+    },
+    {
+      "fine_id": 1,
+      "fine_idx": 1,
+      "fine_name": "Granny-Smith",
+      "coarse_id": 0,
+      "coarse_idx": 0
+    },
+    {
+      "fine_id": 2,
+      "fine_idx": 2,
+      "fine_name": "Pink-Lady",
+      "coarse_id": 0,
+      "coarse_idx": 0
+    },
+    {
+      "fine_id": 3,
+      "fine_idx": 3,
+      "fine_name": "Red-Delicious",
+      "coarse_id": 0,
+      "coarse_idx": 0
+    },
+    {
+      "fine_id": 4,
+      "fine_idx": 4,
+      "fine_name": "Royal-Gala",
+      "coarse_id": 0,
+      "coarse_idx": 0
+    },
+    {
+      "fine_id": 5,
+      "fine_idx": 5,
+      "fine_name": "Avocado",
+      "coarse_id": 1,
+      "coarse_idx": 1
+    },
+    {
+      "fine_id": 6,
+      "fine_idx": 6,
+      "fine_name": "Banana",
+      "coarse_id": 2,
+      "coarse_idx": 2
+    },
+    {
+      "fine_id": 7,
+      "fine_idx": 7,
+      "fine_name": "Kiwi",
+      "coarse_id": 3,
+      "coarse_idx": 3
+    },
+    {
+      "fine_id": 8,
+      "fine_idx": 8,
+      "fine_name": "Lemon",
+      "coarse_id": 4,
+      "coarse_idx": 4
+    },
+    {
+      "fine_id": 9,
+      "fine_idx": 9,
+      "fine_name": "Lime",
+      "coarse_id": 5,
+      "coarse_idx": 5
+    },
+    {
+      "fine_id": 10,
+      "fine_idx": 10,
+      "fine_name": "Mango",
+      "coarse_id": 6,
+      "coarse_idx": 6
+    },
+    {
+      "fine_id": 11,
+      "fine_idx": 11,
+      "fine_name": "Cantaloupe",
+      "coarse_id": 7,
+      "coarse_idx": 7
+    },
+    {
+      "fine_id": 12,
+      "fine_idx": 12,
+      "fine_name": "Galia-Melon",
+      "coarse_id": 7,
+      "coarse_idx": 7
+    },
+    {
+      "fine_id": 13,
+      "fine_idx": 13,
+      "fine_name": "Honeydew-Melon",
+      "coarse_id": 7,
+      "coarse_idx": 7
+    },
+    {
+      "fine_id": 14,
+      "fine_idx": 14,
+      "fine_name": "Watermelon",
+      "coarse_id": 7,
+      "coarse_idx": 7
+    },
+    {
+      "fine_id": 15,
+      "fine_idx": 15,
+      "fine_name": "Nectarine",
+      "coarse_id": 8,
+      "coarse_idx": 8
+    },
+    {
+      "fine_id": 16,
+      "fine_idx": 16,
+      "fine_name": "Orange",
+      "coarse_id": 9,
+      "coarse_idx": 9
+    },
+    {
+      "fine_id": 17,
+      "fine_idx": 17,
+      "fine_name": "Papaya",
+      "coarse_id": 10,
+      "coarse_idx": 10
+    },
+    {
+      "fine_id": 18,
+      "fine_idx": 18,
+      "fine_name": "Passion-Fruit",
+      "coarse_id": 11,
+      "coarse_idx": 11
+    },
+    {
+      "fine_id": 19,
+      "fine_idx": 19,
+      "fine_name": "Peach",
+      "coarse_id": 12,
+      "coarse_idx": 12
+    },
+    {
+      "fine_id": 20,
+      "fine_idx": 20,
+      "fine_name": "Anjou",
+      "coarse_id": 13,
+      "coarse_idx": 13
+    },
+    {
+      "fine_id": 21,
+      "fine_idx": 21,
+      "fine_name": "Conference",
+      "coarse_id": 13,
+      "coarse_idx": 13
+    },
+    {
+      "fine_id": 22,
+      "fine_idx": 22,
+      "fine_name": "Kaiser",
+      "coarse_id": 13,
+      "coarse_idx": 13
+    },
+    {
+      "fine_id": 23,
+      "fine_idx": 23,
+      "fine_name": "Pineapple",
+      "coarse_id": 14,
+      "coarse_idx": 14
+    },
+    {
+      "fine_id": 24,
+      "fine_idx": 24,
+      "fine_name": "Plum",
+      "coarse_id": 15,
+      "coarse_idx": 15
+    },
+    {
+      "fine_id": 25,
+      "fine_idx": 25,
+      "fine_name": "Pomegranate",
+      "coarse_id": 16,
+      "coarse_idx": 16
+    },
+    {
+      "fine_id": 26,
+      "fine_idx": 26,
+      "fine_name": "Red-Grapefruit",
+      "coarse_id": 17,
+      "coarse_idx": 17
+    },
+    {
+      "fine_id": 27,
+      "fine_idx": 27,
+      "fine_name": "Satsumas",
+      "coarse_id": 18,
+      "coarse_idx": 18
+    },
+    {
+      "fine_id": 28,
+      "fine_idx": 28,
+      "fine_name": "Bravo-Apple-Juice",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 29,
+      "fine_idx": 29,
+      "fine_name": "Bravo-Orange-Juice",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 30,
+      "fine_idx": 30,
+      "fine_name": "God-Morgon-Apple-Juice",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 31,
+      "fine_idx": 31,
+      "fine_name": "God-Morgon-Orange-Juice",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 32,
+      "fine_idx": 32,
+      "fine_name": "God-Morgon-Orange-Red-Grapefruit-Juice",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 33,
+      "fine_idx": 33,
+      "fine_name": "God-Morgon-Red-Grapefruit-Juice",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 34,
+      "fine_idx": 34,
+      "fine_name": "Tropicana-Apple-Juice",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 35,
+      "fine_idx": 35,
+      "fine_name": "Tropicana-Golden-Grapefruit",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 36,
+      "fine_idx": 36,
+      "fine_name": "Tropicana-Juice-Smooth",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 37,
+      "fine_idx": 37,
+      "fine_name": "Tropicana-Mandarin-Morning",
+      "coarse_id": 19,
+      "coarse_idx": 19
+    },
+    {
+      "fine_id": 38,
+      "fine_idx": 38,
+      "fine_name": "Arla-Ecological-Medium-Fat-Milk",
+      "coarse_id": 20,
+      "coarse_idx": 20
+    },
+    {
+      "fine_id": 39,
+      "fine_idx": 39,
+      "fine_name": "Arla-Lactose-Medium-Fat-Milk",
+      "coarse_id": 20,
+      "coarse_idx": 20
+    },
+    {
+      "fine_id": 40,
+      "fine_idx": 40,
+      "fine_name": "Arla-Medium-Fat-Milk",
+      "coarse_id": 20,
+      "coarse_idx": 20
+    },
+    {
+      "fine_id": 41,
+      "fine_idx": 41,
+      "fine_name": "Arla-Standard-Milk",
+      "coarse_id": 20,
+      "coarse_idx": 20
+    },
+    {
+      "fine_id": 42,
+      "fine_idx": 42,
+      "fine_name": "Garant-Ecological-Medium-Fat-Milk",
+      "coarse_id": 20,
+      "coarse_idx": 20
+    },
+    {
+      "fine_id": 43,
+      "fine_idx": 43,
+      "fine_name": "Garant-Ecological-Standard-Milk",
+      "coarse_id": 20,
+      "coarse_idx": 20
+    },
+    {
+      "fine_id": 44,
+      "fine_idx": 44,
+      "fine_name": "Oatly-Natural-Oatghurt",
+      "coarse_id": 21,
+      "coarse_idx": 21
+    },
+    {
+      "fine_id": 45,
+      "fine_idx": 45,
+      "fine_name": "Oatly-Oat-Milk",
+      "coarse_id": 22,
+      "coarse_idx": 22
+    },
+    {
+      "fine_id": 46,
+      "fine_idx": 46,
+      "fine_name": "Arla-Ecological-Sour-Cream",
+      "coarse_id": 23,
+      "coarse_idx": 23
+    },
+    {
+      "fine_id": 47,
+      "fine_idx": 47,
+      "fine_name": "Arla-Sour-Cream",
+      "coarse_id": 23,
+      "coarse_idx": 23
+    },
+    {
+      "fine_id": 48,
+      "fine_idx": 48,
+      "fine_name": "Arla-Sour-Milk",
+      "coarse_id": 24,
+      "coarse_idx": 24
+    },
+    {
+      "fine_id": 49,
+      "fine_idx": 49,
+      "fine_name": "Alpro-Blueberry-Soyghurt",
+      "coarse_id": 25,
+      "coarse_idx": 25
+    },
+    {
+      "fine_id": 50,
+      "fine_idx": 50,
+      "fine_name": "Alpro-Vanilla-Soyghurt",
+      "coarse_id": 25,
+      "coarse_idx": 25
+    },
+    {
+      "fine_id": 51,
+      "fine_idx": 51,
+      "fine_name": "Alpro-Fresh-Soy-Milk",
+      "coarse_id": 26,
+      "coarse_idx": 26
+    },
+    {
+      "fine_id": 52,
+      "fine_idx": 52,
+      "fine_name": "Alpro-Shelf-Soy-Milk",
+      "coarse_id": 26,
+      "coarse_idx": 26
+    },
+    {
+      "fine_id": 53,
+      "fine_idx": 53,
+      "fine_name": "Arla-Mild-Vanilla-Yoghurt",
+      "coarse_id": 27,
+      "coarse_idx": 27
+    },
+    {
+      "fine_id": 54,
+      "fine_idx": 54,
+      "fine_name": "Arla-Natural-Mild-Low-Fat-Yoghurt",
+      "coarse_id": 27,
+      "coarse_idx": 27
+    },
+    {
+      "fine_id": 55,
+      "fine_idx": 55,
+      "fine_name": "Arla-Natural-Yoghurt",
+      "coarse_id": 27,
+      "coarse_idx": 27
+    },
+    {
+      "fine_id": 56,
+      "fine_idx": 56,
+      "fine_name": "Valio-Vanilla-Yoghurt",
+      "coarse_id": 27,
+      "coarse_idx": 27
+    },
+    {
+      "fine_id": 57,
+      "fine_idx": 57,
+      "fine_name": "Yoggi-Strawberry-Yoghurt",
+      "coarse_id": 27,
+      "coarse_idx": 27
+    },
+    {
+      "fine_id": 58,
+      "fine_idx": 58,
+      "fine_name": "Yoggi-Vanilla-Yoghurt",
+      "coarse_id": 27,
+      "coarse_idx": 27
+    },
+    {
+      "fine_id": 59,
+      "fine_idx": 59,
+      "fine_name": "Asparagus",
+      "coarse_id": 28,
+      "coarse_idx": 28
+    },
+    {
+      "fine_id": 60,
+      "fine_idx": 60,
+      "fine_name": "Aubergine",
+      "coarse_id": 29,
+      "coarse_idx": 29
+    },
+    {
+      "fine_id": 61,
+      "fine_idx": 61,
+      "fine_name": "Cabbage",
+      "coarse_id": 30,
+      "coarse_idx": 30
+    },
+    {
+      "fine_id": 62,
+      "fine_idx": 62,
+      "fine_name": "Carrots",
+      "coarse_id": 31,
+      "coarse_idx": 31
+    },
+    {
+      "fine_id": 63,
+      "fine_idx": 63,
+      "fine_name": "Cucumber",
+      "coarse_id": 32,
+      "coarse_idx": 32
+    },
+    {
+      "fine_id": 64,
+      "fine_idx": 64,
+      "fine_name": "Garlic",
+      "coarse_id": 33,
+      "coarse_idx": 33
+    },
+    {
+      "fine_id": 65,
+      "fine_idx": 65,
+      "fine_name": "Ginger",
+      "coarse_id": 34,
+      "coarse_idx": 34
+    },
+    {
+      "fine_id": 66,
+      "fine_idx": 66,
+      "fine_name": "Leek",
+      "coarse_id": 35,
+      "coarse_idx": 35
+    },
+    {
+      "fine_id": 67,
+      "fine_idx": 67,
+      "fine_name": "Brown-Cap-Mushroom",
+      "coarse_id": 36,
+      "coarse_idx": 36
+    },
+    {
+      "fine_id": 68,
+      "fine_idx": 68,
+      "fine_name": "Yellow-Onion",
+      "coarse_id": 37,
+      "coarse_idx": 37
+    },
+    {
+      "fine_id": 69,
+      "fine_idx": 69,
+      "fine_name": "Green-Bell-Pepper",
+      "coarse_id": 38,
+      "coarse_idx": 38
+    },
+    {
+      "fine_id": 70,
+      "fine_idx": 70,
+      "fine_name": "Orange-Bell-Pepper",
+      "coarse_id": 38,
+      "coarse_idx": 38
+    },
+    {
+      "fine_id": 71,
+      "fine_idx": 71,
+      "fine_name": "Red-Bell-Pepper",
+      "coarse_id": 38,
+      "coarse_idx": 38
+    },
+    {
+      "fine_id": 72,
+      "fine_idx": 72,
+      "fine_name": "Yellow-Bell-Pepper",
+      "coarse_id": 38,
+      "coarse_idx": 38
+    },
+    {
+      "fine_id": 73,
+      "fine_idx": 73,
+      "fine_name": "Floury-Potato",
+      "coarse_id": 39,
+      "coarse_idx": 39
+    },
+    {
+      "fine_id": 74,
+      "fine_idx": 74,
+      "fine_name": "Solid-Potato",
+      "coarse_id": 39,
+      "coarse_idx": 39
+    },
+    {
+      "fine_id": 75,
+      "fine_idx": 75,
+      "fine_name": "Sweet-Potato",
+      "coarse_id": 39,
+      "coarse_idx": 39
+    },
+    {
+      "fine_id": 76,
+      "fine_idx": 76,
+      "fine_name": "Red-Beet",
+      "coarse_id": 40,
+      "coarse_idx": 40
+    },
+    {
+      "fine_id": 77,
+      "fine_idx": 77,
+      "fine_name": "Beef-Tomato",
+      "coarse_id": 41,
+      "coarse_idx": 41
+    },
+    {
+      "fine_id": 78,
+      "fine_idx": 78,
+      "fine_name": "Regular-Tomato",
+      "coarse_id": 41,
+      "coarse_idx": 41
+    },
+    {
+      "fine_id": 79,
+      "fine_idx": 79,
+      "fine_name": "Vine-Tomato",
+      "coarse_id": 41,
+      "coarse_idx": 41
+    },
+    {
+      "fine_id": 80,
+      "fine_idx": 80,
+      "fine_name": "Zucchini",
+      "coarse_id": 42,
+      "coarse_idx": 42
+    }
+  ],
+  "coarse_classes": [
+    {
+      "coarse_id": 0,
+      "coarse_idx": 0,
+      "coarse_name": "Apple"
+    },
+    {
+      "coarse_id": 1,
+      "coarse_idx": 1,
+      "coarse_name": "Avocado"
+    },
+    {
+      "coarse_id": 2,
+      "coarse_idx": 2,
+      "coarse_name": "Banana"
+    },
+    {
+      "coarse_id": 3,
+      "coarse_idx": 3,
+      "coarse_name": "Kiwi"
+    },
+    {
+      "coarse_id": 4,
+      "coarse_idx": 4,
+      "coarse_name": "Lemon"
+    },
+    {
+      "coarse_id": 5,
+      "coarse_idx": 5,
+      "coarse_name": "Lime"
+    },
+    {
+      "coarse_id": 6,
+      "coarse_idx": 6,
+      "coarse_name": "Mango"
+    },
+    {
+      "coarse_id": 7,
+      "coarse_idx": 7,
+      "coarse_name": "Melon"
+    },
+    {
+      "coarse_id": 8,
+      "coarse_idx": 8,
+      "coarse_name": "Nectarine"
+    },
+    {
+      "coarse_id": 9,
+      "coarse_idx": 9,
+      "coarse_name": "Orange"
+    },
+    {
+      "coarse_id": 10,
+      "coarse_idx": 10,
+      "coarse_name": "Papaya"
+    },
+    {
+      "coarse_id": 11,
+      "coarse_idx": 11,
+      "coarse_name": "Passion-Fruit"
+    },
+    {
+      "coarse_id": 12,
+      "coarse_idx": 12,
+      "coarse_name": "Peach"
+    },
+    {
+      "coarse_id": 13,
+      "coarse_idx": 13,
+      "coarse_name": "Pear"
+    },
+    {
+      "coarse_id": 14,
+      "coarse_idx": 14,
+      "coarse_name": "Pineapple"
+    },
+    {
+      "coarse_id": 15,
+      "coarse_idx": 15,
+      "coarse_name": "Plum"
+    },
+    {
+      "coarse_id": 16,
+      "coarse_idx": 16,
+      "coarse_name": "Pomegranate"
+    },
+    {
+      "coarse_id": 17,
+      "coarse_idx": 17,
+      "coarse_name": "Red-Grapefruit"
+    },
+    {
+      "coarse_id": 18,
+      "coarse_idx": 18,
+      "coarse_name": "Satsumas"
+    },
+    {
+      "coarse_id": 19,
+      "coarse_idx": 19,
+      "coarse_name": "Juice"
+    },
+    {
+      "coarse_id": 20,
+      "coarse_idx": 20,
+      "coarse_name": "Milk"
+    },
+    {
+      "coarse_id": 21,
+      "coarse_idx": 21,
+      "coarse_name": "Oatghurt"
+    },
+    {
+      "coarse_id": 22,
+      "coarse_idx": 22,
+      "coarse_name": "Oat-Milk"
+    },
+    {
+      "coarse_id": 23,
+      "coarse_idx": 23,
+      "coarse_name": "Sour-Cream"
+    },
+    {
+      "coarse_id": 24,
+      "coarse_idx": 24,
+      "coarse_name": "Sour-Milk"
+    },
+    {
+      "coarse_id": 25,
+      "coarse_idx": 25,
+      "coarse_name": "Soyghurt"
+    },
+    {
+      "coarse_id": 26,
+      "coarse_idx": 26,
+      "coarse_name": "Soy-Milk"
+    },
+    {
+      "coarse_id": 27,
+      "coarse_idx": 27,
+      "coarse_name": "Yoghurt"
+    },
+    {
+      "coarse_id": 28,
+      "coarse_idx": 28,
+      "coarse_name": "Asparagus"
+    },
+    {
+      "coarse_id": 29,
+      "coarse_idx": 29,
+      "coarse_name": "Aubergine"
+    },
+    {
+      "coarse_id": 30,
+      "coarse_idx": 30,
+      "coarse_name": "Cabbage"
+    },
+    {
+      "coarse_id": 31,
+      "coarse_idx": 31,
+      "coarse_name": "Carrots"
+    },
+    {
+      "coarse_id": 32,
+      "coarse_idx": 32,
+      "coarse_name": "Cucumber"
+    },
+    {
+      "coarse_id": 33,
+      "coarse_idx": 33,
+      "coarse_name": "Garlic"
+    },
+    {
+      "coarse_id": 34,
+      "coarse_idx": 34,
+      "coarse_name": "Ginger"
+    },
+    {
+      "coarse_id": 35,
+      "coarse_idx": 35,
+      "coarse_name": "Leek"
+    },
+    {
+      "coarse_id": 36,
+      "coarse_idx": 36,
+      "coarse_name": "Mushroom"
+    },
+    {
+      "coarse_id": 37,
+      "coarse_idx": 37,
+      "coarse_name": "Onion"
+    },
+    {
+      "coarse_id": 38,
+      "coarse_idx": 38,
+      "coarse_name": "Pepper"
+    },
+    {
+      "coarse_id": 39,
+      "coarse_idx": 39,
+      "coarse_name": "Potato"
+    },
+    {
+      "coarse_id": 40,
+      "coarse_idx": 40,
+      "coarse_name": "Red-Beet"
+    },
+    {
+      "coarse_id": 41,
+      "coarse_idx": 41,
+      "coarse_name": "Tomato"
+    },
+    {
+      "coarse_id": 42,
+      "coarse_idx": 42,
+      "coarse_name": "Zucchini"
+    }
+  ],
+  "fine_to_coarse": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    13,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    21,
+    22,
+    23,
+    23,
+    24,
+    25,
+    25,
+    26,
+    26,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    38,
+    38,
+    38,
+    39,
+    39,
+    39,
+    40,
+    41,
+    41,
+    41,
+    42
+  ]
+}

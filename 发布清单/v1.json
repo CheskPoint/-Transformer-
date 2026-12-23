@@ -1,0 +1,2542 @@
+{
+ "迭代/GroceryViT_原始课程工程_v1/data/weights/deit-tiny-fb-in1k.safetensors": [
+  "GroceryViT-v1-data-01.zip",
+  "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e",
+  22883348
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/data/weights/resnet18-f37072fd.pth": [
+  "GroceryViT-v1-data-01.zip",
+  "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  46830571
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/records/p0/preflight/official_member_sha256.json": [
+  "GroceryViT-v1-data-01.zip",
+  "07b4297da0a2d3e43da588d7dedbf714a3429ece0221116cb8aef8dbec13004b",
+  749981
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/records/p0/preflight-v2/official_member_sha256.json": [
+  "GroceryViT-v1-data-01.zip",
+  "07b4297da0a2d3e43da588d7dedbf714a3429ece0221116cb8aef8dbec13004b",
+  749981
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/audit/official/manifest.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "da408c59ac6c2961bdf945c91473dc0a427bba469c7342652f3624c9bf21f800",
+  1196738
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/audit/official-v2/manifest.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "da408c59ac6c2961bdf945c91473dc0a427bba469c7342652f3624c9bf21f800",
+  1196738
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/classes.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "df92992141b1414cc9a94036ba919fef5b31c2881ebb89f7c43aa65feca52fc9",
+  566083
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/curves.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "08e782e122c06866af9470c785630509bd454f606372e3102a45d9fca02caf6c",
+  559360
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/search.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "e2c1eaa098b5170e454a2dfbf29406f8e855fcfd2b83a2fe207080908c69e38a",
+  1080173
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/18fc6f36d136e0b94abc9f9fb8f1ec528b8d34d077fb6be73894261c4413993e.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "1831d513f8c4598044fe38bc094e9d3ef861bfd805a83dbebf94010f8ec4bb9c",
+  25276
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/1c62013319521ec08f392613833d378fcc79bd826768b366bd9bc815055fd1e4.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "66a3861d59cfa80ebc3f4da2cc9dab966cd8915a3c7c4a65ca2118e0d8228b8f",
+  33588
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/302b19de773483379ee675227d5cafebc2ffb8ff57512e3f8eb3baca6b3b39cc.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "c10e099de46796d815a3298dc1d62d7098a736b36cd9e2e5aa3a5170753be752",
+  24720
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/3c42aaae5a08da0f26ad89f9b66c2bc0fc96697c76c63687c5fbb3ef0db682f2.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "e1482168720ffc82a9f81dc61acbd846e1974ac8e8d3d46cb19b53c2751859a8",
+  30767
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/55e29583b27271895a1676ebd50814def759e52b2abc5b5ce46cc522f8fe41ac.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "1bbc59c2e689250115e4dac531bc9ac0d2ce3aa933672a33829ae0c83aaf70f2",
+  25724
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/647d424175efcf7eda1efcf1751c6bc6669b3af4102529796a7108bb87315b68.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "443f0e11880a118c8fb7bffe8146cf3c4985393a7979c33f4295a837482e7da4",
+  26377
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/65fa425412c84533387b9bf930a5283c1cf0a2bd4c02f7248a8be5d336776175.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "b835ab65275ef8f0730f3b8979a792452b6b7cbc7922ea123b8ef5c43791068c",
+  19711
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/7d045d47f73105f8b1d2f049455e502d85950edc60ec55a43595ced0aea12b77.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "605a50c24499cfefcd84e536d597bacd7c4346c6720c1a598b8ace37bfe1779a",
+  19363
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/81f48450f149c41d4ac8d4a006202d58479326ead0f0fcb79340fdd6ff85326a.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "81ad1737629c5e8c77814714b0e72abcf0c3e36717e63f8381c828a1e69302ad",
+  28199
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/82889f1563b4411a947d41976b719abbdc03a0dd28b9087cabb2c9aabf3e992b.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "fbbbf72d4f5dd4afa375af2ff7de0a7d2af56e02ee7fa28e2e18577b8aa51d79",
+  29604
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/a68636a3b144e13eae1ea04c4c409fc738e6938d5ecb423d45882304132cc233.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "d349d8d6e29e6fcc2aa0518631bd85613b00e51fcd72963a99157f4eb0f03e25",
+  34724
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/b5936e00122dde708b96ad287fc514ff0c3ba8fa08d5ef1f740718f58d48b427.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "018502707fed373bc866ae947a29b3fb3141aefe96b3725f81af90cffe3a06a3",
+  21024
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/c9ec4726e9a8a27e765de83b79345be0d80126a12cbe580025d36f5246e3f290.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "e523cbb90b992e344c8eb2592032e3cb9a146218c0663d90fb6385187f2cf6e3",
+  26577
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/c9fd7b082d77f3f9cc0995543457926384270fdf0be4acbd756317e630dbd1b1.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "4c3059e0fc70129d09280598fc5c3f473f95f81d586ae517eb545c7852557385",
+  25921
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/caaf3f03a16f6e00bd03830f4a8d84e7978f1da8bfc174a54a54f99afaee5f4b.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "df7f8560332f0751f9c008c266e68cec6e331dfd42800136f0cdb882f74e39a8",
+  20961
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/cases/ea4eb325c9126f25228e11ebf06d39bbc1526c48a281313910e94598530176af.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "bd7dd0804c377a6ea71122e632524dc55fe7e65f75b33f9799af21dd21f9242d",
+  19951
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "149048d5adc2a3c730abb1dfbca4526c620789e16c3bf4d1c28e52671aecc69f",
+  701248
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_42.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "f256ce1c6eaede68de916b8728f24346c30ef9a04c52e1c410b96c242094eb30",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "6982d178382190412c02152f90d01573df52ac478901302a117963aae6727802",
+  4734927
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "6adbafd21e43972794d18b009d3b7631d8954668b29b58e515dc81c913ac6d7a",
+  702758
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_43.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "c911bb7d513d88a066eb5cf395985d2eb3695e7ac5ba823ea13b4bd18968a900",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c01445c9e8ad996a19e97cd5252e4284f36e340a5d057521153228786cda0e75",
+  4734069
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "5159311d6eb7f270bc063c0ee39ccec25898f4f3fc8e5848f11562fdae148be3",
+  700147
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_44.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "69bf4d6f4c2d4836f4bb75030e06c911081bde001bdcacf01521241235a05231",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M1_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "5c674d004b38d017393b7073157f98c78d18e44edcdb7757ada33c9ce6b6638f",
+  4732744
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "418a0757c149f69574363f1024c64a349d2a8f94c77c27c183d35f3e3dfeba3b",
+  700789
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_42.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "29edfab3971f834bfe42e58fe98eafdf8bce0b4ab33e471d6e2a02ba5ea555a9",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c75ce698c5c0c9cdc61d3d5d9a8bb2447ee14c491d5b0b36986721258dba102d",
+  4732259
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "c8062c897115183427e1ee9fe2d4c091ee74688326f9a28ed481c846c5925120",
+  701669
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_43.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "505566ae3150cc20d02b07fdf4327609dcec715868841d9d9e2f08f03bb621c7",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1d3ad769a73636aa769fc33e750f10733136d1d7a61cfe3633801f699b63ec36",
+  4732260
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "8ba9206b2e585e08d517cd9efcf586c9c858b7f73a603f47cc6daf3a354eff3d",
+  700476
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_44.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "3e0c81f49252b9d09548ea2da8b0456dee619fa35e60381d068dc7c581fd1b08",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M2_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1ff0a14a32413184caed32ff860eb3923ea31a23868755a8ef9294292eb41765",
+  4732374
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "bebddd57d964c9cb6283baf09c01c04be8e9f4c654c2a6722bf259c4d249d3c9",
+  701526
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_42.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "d6bcbf9e794f1364d2f5b6f98cab353646bbb8d7d98e7d14b0c7e53817c3bb40",
+  1232688
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "fe5a2be606f3b04702413dcf2eafee6f98faa89da9d9d90196382cd8462cc3d7",
+  4731976
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "49727bf2ce5223b4f1882d75119beae84f0a2f8634d3055b59775d4c0ef86e87",
+  701087
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_43.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "1c1f01998e681247780ce0e14842ab9d79976bc63b08edbaf60d2dd731978376",
+  1232688
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "065626da531661dfae6de4043654c026d67306e3d796ad5af1d42db51f63e84e",
+  4732167
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "2e07f9f20306876cc418e599ea3e0c06d838f4acf0787ec7d05b2d14c3c43d72",
+  700832
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_44.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "d9a94b7706a98e096bc629b23f27a0477af000f0720194f616c16ba46654278d",
+  1232688
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M3_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "3a274ae1c0420ffa09951ad3f2f8b733ba3c5fad36418622ec618633896dec59",
+  4732079
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "4b11e033272dcaa799edb48793045434ac0362398d4646408dafb6f5b4be16dd",
+  700984
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_42.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "34bf9e01b201c6c2595488a9c5c0b797dcce35cf87f726eb607c397a0a251093",
+  1232688
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0edad478c4f4fbd907ef97db8093062c6bb2ed4213713376137cfb454a8f3bbd",
+  4730848
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "e728ca0a1849d4099d6569df0f28f62287834bd18a4d8b7ec84f9b6902788221",
+  705679
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_43.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "c35d70b4d4cccbad7414d7b56841c0e4b28712c761cc7bd8951c91fce1b7594c",
+  1232688
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "78150b17bf094eff41cba4ec9362a54a9777d29b0389e40d1c5c74cc2270fd9f",
+  4730843
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "56ebbf3d7543dd82ad9e31228f7ed16ad2b9420de1bc12bd7700c39678df484d",
+  697923
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_44.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "124e4bb0848eaaed8d95150ad5a5bb02060a10146b749cec01d0376664e3e0d8",
+  1232688
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M4_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a391302c2470e8322376a4d9eac9d5f9fd29f7eb5b223829e728e723d2ed6409",
+  4731121
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "ea6ef7c99ee16a1de07205bc0e9934eaeba29d54d0e1b642f12c1da9a9ed8602",
+  700634
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_42.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "57d8ffa8968dee2b5cbb2c9c44165ea1279d4285855dcdc77f462cf3839cf50c",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "fa17af1a8acc7527d6f1bcc96b0d9a7deb048505ad7e85ee3c2c327261c4811f",
+  4730701
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "2806b1189ac3a5be5d0fe369473abbc52f3988c7c16d5af917597f4815a71852",
+  705035
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_43.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "df2cbb62b09b3668bf5f3d907d422bebc75048dcd080a74a891c871195e5df0f",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "9280187aa75bc51cb362fc43d8faf10f02256d07c9fb91e3c4f677de3aa6149b",
+  4731062
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "a0fb0949dbe85a2cdee495fc0692dbfd4429289be919b2127cfbbc15f8fe1a68",
+  697587
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_44.npy": [
+  "GroceryViT-v1-data-01.zip",
+  "aad29d6cd5ccc30838f90e984e861f6e4c78b0258df0cee0ff201c2361f8be4b",
+  805268
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/M5_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "125902d6570a2e471cfc8027228ceb3a5e8c9b3478f1798dabdd3aaa5811a91e",
+  4731405
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/test/manifest.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "e4cd7aa08ba3ace16f77f4712ce136453c504c266998d16ecf3e62db615f701d",
+  545706
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M1_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "6e2210c9cf36ed1c239fe6a2690ba9910d3be9c3beb350b9e39537dc4e05b577",
+  565054
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M1_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "433f84e0dfd34b2a73e6ffa28c14c8d47818d240f320e0ce861b5be259a02f8f",
+  564878
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M1_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "bed175e3f88e67ae987ad066690f2e0be9184ac8860606bb24356e02f6df38d5",
+  564608
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M2_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c868d096defdf0b6190cccc336a2cbcf152a22dd10b1d3aba85a3cb50b17c0c8",
+  564595
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M2_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0a76520a8d8529513f21070e7645cb81d21b320e9da6e9584aa9b9d77a547675",
+  564499
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M2_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "ada4b879ebb8f5078976b6f2f5cbb1dee5de21184c4c839e91fc77c47bd2cd7f",
+  564485
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M3_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "9401b0ac4eefa713ab1c839dd5b9c9a83892d868089b0ebfbd091e2b3fa7f4c1",
+  564597
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M3_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "73c62c03a0b008ea4bedf59f8f094ca1e5d0c0a5a90f25b468685736d71efb04",
+  564610
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M3_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "31ff707ae5cd41c717d5229d6c937b9c39f94a9036a087f4b8bd79de666ff66e",
+  564547
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M4_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "81fda7fe07a5407c51f4bd1a2220f4602cf36081746cf3d31b7b2f719926006c",
+  564539
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M4_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "54276b560f9785807b0e8d44d26db182121e468838372b712fdf5a14a214ea24",
+  564513
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M4_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "23f9f53721d78830bd6319504dbfd31c69335b163a4488b086ce8c216ee0a150",
+  564490
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M5_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e6314640fc47178eb828618b8fff2bc26150637cfa35e29e502da323324ea6b5",
+  564441
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M5_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2833f804b178bd021f95a13cce0e4ff74caa2b5a99064367e6cb8576294d9c79",
+  564415
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p5/val/M5_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "4308d388039afcabac7322c2cb633f49321d062be94b5ee50dca45ed0e623ddc",
+  564394
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/classes.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "d79a982e9d34f85c8d4f118b4b0c0e1662ec251ca531b634c996d88934c9ca4b",
+  1794451
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/classes_summary.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "358c7e67cbb8feaa6c7fe2f3373a12b741bdae5abdb30fa0e7dd5b64a72b5999",
+  1172759
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/confusions.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "49efe9c09b11ce72834af8aa9c19f0bde43393d699133257abed3c45f51e5a66",
+  3279120
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/manifest.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "ecc181161ff874698b3e97040958efa8883047f7bd9a2a103feaf6b97d44f3b3",
+  4974901
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/01_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "d349d8d6e29e6fcc2aa0518631bd85613b00e51fcd72963a99157f4eb0f03e25",
+  34724
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/02_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "1831d513f8c4598044fe38bc094e9d3ef861bfd805a83dbebf94010f8ec4bb9c",
+  25276
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/03_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "e1482168720ffc82a9f81dc61acbd846e1974ac8e8d3d46cb19b53c2751859a8",
+  30767
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/04_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "443f0e11880a118c8fb7bffe8146cf3c4985393a7979c33f4295a837482e7da4",
+  26377
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/05_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "b5fbcff8c46aac19f1b72702baa6aa5409f2c1aa04837ed6d6db4a49bd17834c",
+  23720
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/06_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "a0c08b80e22afa418f926f70c72eb760285ebed4aca4de5595676449a38cf5cb",
+  18613
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/07_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "5077b7a03c30457877fa4304025e7f0f6de8a189f51773931110cda1fc8d0cf0",
+  20113
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/08_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "7c7f65fa730c8040f26a1ade582613691f93616726e2f56bf9fdaf7b814f714d",
+  20040
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/09_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "b4d9b881261c8808b007d4a7f7736bad4d1500c04acf4e5ac5aad22a8b0b520a",
+  20001
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/cases/10_original.jpg": [
+  "GroceryViT-dataset-data-01.zip",
+  "5278662635dbe7de2ab49754e50806f8ac73a833804828b4ead9754f416dc0c2",
+  19957
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0000.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "86868d601fe1d14310a3fdfe2e458a4fbcebfd840d891a63afd1a5f132181f9f",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0128.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c1c83c0663609da0f4d306c2ec65293d1e76bd47582e9e6f1bdb0d0dcdcf41fa",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0256.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "14aed6092be02a10b2861f17b384832049f694b12917cf0bc1a06c8aad92cfb8",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0384.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "09a7256f27033bf869986fccb69e719102dd931369e1449ed6c2a5b3c865423a",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0512.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2525efcab4e8da3619a01bccf75b2bca6bdd6a083ce947075ac709797d265cec",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0640.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "b284d3972463c82d334ac36ca16e29fce6086003d0e848fcc73f5bedc7167237",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0768.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "6ef01b4897897671d6f5f95ff07c7b51628b1a36e33170d43e2bfbd80e2a8bea",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/0896.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "6253158508b44823ccd46693d8f80dba5e1abc85e96e15600c43e8e94f3a4d3e",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1024.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "7c683f106505a6820d0731db98f47e67e0e9f17c7cab04fece2cab12ed9c97fc",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1152.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "193edaaa5002735856946cd906ed1d8129813041fd83c2200dd5549a3e078444",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1280.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "55df0325c9276360691a16ebaaaa9967c579c2f2d6e1f65cc73601e2f5f1e49c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1408.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a5d5c9aad258e02fc704d3e8b8e66b41c18c07a635d8c19b083bc9854549b71b",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1536.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "29c62819f2dbcf8f608152bdecedd5e612a05715d37e44d7ff14c56c0a7eb469",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1664.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "3901abbaa20a03e36c8f97c4f892b2af9a480c13b721988c2787f448d3b2a836",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1792.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0c6de92309bc5d0bae2f7f2ceeb6c06337bc692e93bf38b4889c7f7df047deea",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/1920.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "279f685cb182e22057575274b233a3bb75f0a73ff33dd840e9abe7b4f23903b4",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/2048.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "99b694837daefa9ef8827d2be8e909c9019de1940d50cffe0a62f01b14c75689",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/2176.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "94ba47291eb68933634d5c5ab5fb062522e7d2c3226a3827c278979e47a269bc",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/2304.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "4a7920964c2a197f61a435c56eb2c74e6ac8fd695595914953f8297bce5851e1",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Light/2432.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "38ca273f5350f3dbbf32bb0a600d3092fca3a835372fa8bbbf41aedbd6ef49b2",
+  344564
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0000.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c24efc956d9a5aeba22c1ca478656d16efe93b779c902b2c9783eca10591ce75",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0128.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e80212ea6cd25f9b19b1bdc46862d240a01e6bfbc1fa9a8c8f684be431b8d473",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0256.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "8e4440f43282d77cfff092e9b6fb5ea8f7475c164b68ff4d4487bbd5620b167c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0384.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c9edb63b7f4243015374212788c424a913fd8be1df62978bd0100a0537a81ab6",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0512.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "fd40e8046c4d6e2b248f4de3c82253b7d1061e3cc8ca42a0c7e7ef6d25c80f76",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0640.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "60ee7ff68730c55e2b2d0fce66537adf1474602c2ab922fa836a8b4647281989",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0768.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c09a247c7853b28e92e616e23b1c9ac1e0ebb26e1d473de8398f798cd0c9c029",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/0896.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "4ef7937d8614d780b76ad627af68f00fb7f0b0c1896a7d2283e17a6b0e74be65",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1024.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "b35c594ec81e95c52e6a6c8bd968e6841b1b1b43096538428209fcbb7446d7ca",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1152.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a677364b47b1c21c05b76b3ed54d751010e681ac6609dbffc22ec1dcd12fb6be",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1280.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "082ed0b32fb970a1734bcbd274cada3711f012fec92e1065e19f35f1d228f846",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1408.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "ff70a69fa43ba852a93c32ff132e5bd93d52ec5053a1fd7c97b296013741563e",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1536.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "93d57c5308312134b56db692163ded5dc4dcb63a099f5679965a7a6230a023e2",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1664.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "6946e3a98ff97fa882d5228c48cc92c962d5b03d409df4d58d775eaad838f5dd",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1792.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c1fe5221608a569969aea438a8a99676da12d4170b71d1d978307ebe361afa4e",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/1920.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "00373db9b9a51f12749db4d03c745ed52c44016bf69360c510e9fb202d19f94b",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/2048.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "fd8ef91171b1d112266db264c7ad77e2e6eabb14104b224e7febb1e7d8736a0c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/2176.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2d94d83a5a5f36a6b59761f78819acd7a0d1ef5d07bd24bd7ee5d5e887cae4fe",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/2304.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "7a16fa977937538257aac7ef5fed81e41f71cf5285aff5554d669ae72b30e514",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Blur-Strong/2432.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "9d35e65b8ca7b703d959c8b0a7649a0268ce5b689b5b9b5f4643afb6d872bf06",
+  344564
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0000.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "f43f8f99b4e14c8b3385455ff5b126da56104c05ec4f86ecb442613388cf1160",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0128.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "06063ff9bc16fd0bd5c1cbba1ead027e30e41ac56c2d822719c0dbeef53ba323",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0256.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "92860ac4ebbdd888018bee464d925a64dece88a379b2b55507e3f36feacdae2a",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0384.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0e0c67de058ac7cf75c334104a0e98baf1269ff5164ef1fc66ee02e9d3741411",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0512.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "34aeb55b8a26d9a6882e3e511bfb6025e46e8eded245948670d305a2556a35e3",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0640.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0d758ca5752805f92b5c7552afccdded603387f91d65f8cbd08fe8a03238ced0",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0768.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c771214efcd66c0b6c7ec23b35c7ff9819f53dc05e8734ee3fd0801267bb4445",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/0896.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e15cd78eb887c2ad67b35599176d51f7ae41a35513e424f50ad1f1bd79fb14ec",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1024.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "81779931a73c13c4df8b4332a32db97f609e06a07ee93788eaf6d2abd9eb5f9c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1152.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "d05132844393e88f8a44f53c41af5e93d3b21fe4bc582fa328647fb96de749e9",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1280.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "036e418b4db3dd1c1b525990bdac67b38ceb0c436eb6061a87c2fa6ade09deb5",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1408.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "ab5a056d4d37c6d2cbcee6e77eaf941fc6618f25d7d4bbeb9e2323232d30f591",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1536.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "8abc4a39af7523cb2f57001163c00d6379d520ae823ecfd9ff3c2413d0f598d0",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1664.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "b963014d263cb323a75c027ffb6227c49f24b7b674775d76a05b36f78fec0efd",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1792.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "852fb093b27f52f84e712d132f48d2259aef27368382e5cb1c7f3ccb647ee08a",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/1920.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "007e2a75b3f2567083256b7b8cb4106ffc3493e782fc0e86ee9ac02f292a1d6f",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/2048.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "975ce083ed544d40e3ff9ba5604f119304df116e38effb68a671ca1097a8c579",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/2176.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "d4316911f681a5eb1bc85bad6d538703e1d524b3301ac9e44b7625e91e8e6912",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/2304.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "8511be0b0800967ad1b254d584e300d07c6dfc53836d6684f4ad92d6a3c5cc81",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-High/2432.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2de6ac041308d5d96c3ef2c49c33702d928e52d08180c6bc18a6eb35633d4dd3",
+  344564
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0000.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "f849e7322fb8ebada108fbdf57af90e30be17baf456bcf1ac8f1e204aef0acba",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0128.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "4118d74629cf5168e507558a3c09172dc3ac75814d021e38936dc7cc3b07271d",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0256.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "56d4d38ce64a38673a57f8ad2d739d94ab797f8fc903471ae225648539a5c939",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0384.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "b724721c2d5b9eba242b1dafb5b8d5a3b2cfb0fdc2ad8090b3d1fb694647cbcd",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0512.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a5119172c99746fe9358f97e9e6e3e358e8276a27282685938dd382d1d87ed2f",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0640.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1dfb4ad7b60fdbd518d3f27bb665ad4cab87633abcfc77c1aa9101c40ab99716",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0768.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2d721a9d83c0576cb1e7bea93f3aaaf012330c6f41065d1cd6e83156452c8783",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/0896.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1bb70c106bbb7770b8e63b03b94dcea4b160b844974498aa2a9cdda3c61e069b",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1024.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "549b286ceca2c4b280211ccd417bbed592b804fe38f8d33b0eb68991dda49de6",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1152.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "407b84f834e00ec477470ebf56cd360298d3cf9ac772f3223eb74a49296dd20c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1280.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "8dfbfdac7dbb5d5c17314f2a7fb173620f00d40539aab1efc1f056356723284e",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1408.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "76ba6d54365cc253b27e3180ec39656377fb8471fd98c44dbfca276dc57924ce",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1536.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "537a0c3e415dab32798fb58cab9fcc98e5115ee6525792a59c615879c4bbbb2f",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1664.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2b8012856673c6a695da4567d9cb70650ba9c3dee898dcaea290b09f8da984ae",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1792.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "f6dcd48f285b1d45ab36aff2508bbad81923a721b060ece49fafad6901855116",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/1920.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "4fe24e823a0457c6c2b9b9824dc25946f232bf950f35930a0cfe55b9c78d2db6",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/2048.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e575a94790263aa1b4a3989a50826176a8e1c0084bdb70aef781fcaf60102d50",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/2176.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "4d3a24e0909b22182e67cec7a3bc29f5ae88300c25c2bb16b65a9f383a3a4c84",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/2304.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "acfb5b0bb4e5afc04bc2f1e0a2b5d46b62c35e37e5b5583c0b554c1ff65b9445",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Brightness-Low/2432.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "8f9886c4f8d8b76238c60e2c24a8c1ec952afa00e5692f7f736d35587904627f",
+  344564
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0000.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "c6ef9104bf3efa4855a0ef4d8f98ce0372753f396f05fc2852d48bec39b8746d",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0128.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2cb840a4bd9730e0ffea3f39d86e8d32d953e7f765fb43a5cd7b9ca249fcbd8d",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0256.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0770a30db5d19cfad72279fca02d10e19f468e7a2c3db6d33300e554c0752ffd",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0384.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "ec899a93edfe12cb23134f2a8ca3f38dec7104e1b771395fa6a3edd857882df8",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0512.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "389c72df83c15707bbfd4ac2850e240cbcc388ae05034954a50a905e47b36fbd",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0640.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "986cd91c5089bf8e0b5dc477188c799c9e5901b036f1d3d968bb7d20f6b66c99",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0768.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e86e4ce4331b79ff76934b30162ed4c54d7aedd4e94b195021d5e60c29c66822",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/0896.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "f904a5da60f9f6abc27ac975e42200afc2578bdc1e5d64478ccc8eb6e0151253",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1024.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "8f2998a2709e9ed2be0a64c88744ec5144d2442883e5c1f190913c18cb7b7154",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1152.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a394d7b7d0da3ed001b769ddb772d65a414438aa0f970a8f6d750fcbb044743c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1280.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "cda57449fdcdf4de007b4733fe5eecf5c61adae8a6829e7eaef3dd942d29c5bb",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1408.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "bdfe017e2a5da75500f6c17115998e1b8c5ca8519935517154d114d2787c37b3",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1536.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a4d958f032dc692393e9796a3ea405d4a7f51f5f2b8bc0d362930e7e816163a7",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1664.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "9664baaadbe5287b6584208f25333471ff8ad068b11755b193f1872fa1c8d9fc",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1792.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "9acdc0ce4dd22b7bfce942b901f8fd168b44974a7464353d76a42e4442779226",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/1920.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "673ab9f7ddb60dacecb08d6f2a750156e3f9d2316d6a95066a2459f4056984a0",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/2048.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "ecd87fc01bcf615c461bfde41702a9754ec5d0b7eb838854ea21e4e3eea80400",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/2176.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "bb6af114850b07ae6d1db24c3e5b0338762d97d545884ed8c4901a08b4dea4a1",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/2304.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "5dcda1035ba39cad31c3b3ae54d3e24f0a45cdededb45a03fddfd1c1e9d53c8c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Light/2432.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a226103953dd7d5acda2b1e4ae3f7844afa7b22e05b05858d2fb18d3cd8307a2",
+  344564
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0000.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "57ad7deac3c650eb412a571cdcd7d30282d4678096fd04dfa47759d508150bb5",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0128.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "fd69183672df3ead3109163daec2073178a8e43d6a533fe4a2031d38f5a547bf",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0256.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "cbf24c68d7491fff45f40fbede098914e078132ceeb76c9108e1583a8653bd7f",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0384.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1b54245233dc40793fe0814d6d54df62df78c0a583e962212b8bdd7b20ec5031",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0512.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "176d1d965918bb08bcdd44d17dd0ce3c3aac5c833df0fd4eaf3731ed09e38628",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0640.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "67bbda467abdd020972679c70e368b987ff65913f8bac4c3a238360b24381e2c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0768.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0d8b123703f6e110003fed90a04c83c13305ebdbe33f7466c7a3c225fa0a0e11",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/0896.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "a4a9f0ad30958416a5db2c91688f639bf38bb769cec0c6007cc7cb6680438b42",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1024.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "37f4028a97f7728ba36f379e24f498a977b5c63e8c215d9eaf7ee33769ceb73d",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1152.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "42fda793529f01fdbd485ca89932abe21fca3c79543fba1622adf73f9352a871",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1280.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "7dcc60e319adc44ec0106129fe730995d5d1fbefe3889bfd75eb06464e28beb5",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1408.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "d355494971fcb65c881468af6a4d2b5942f8a0797169111baa11a9bfc43b2fa9",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1536.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2ede54b6eb4f0b2a5945e2a1893f120a0b57f7f1eab796feb2eb776e23499607",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1664.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "d86c1692150ff0774c2560d59cb28306dcc283b691a21ecc63d310cd0675c538",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1792.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "de94eec8f07e20a54baff10c827e2789c55ac99b55047cb61bc2b14709c45b04",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/1920.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "714da4e37a23bef457f1e5189e55e7dec8fa7d5093ded7e50f568e0b8882a93c",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/2048.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e3149a31681547933f95520afd0b669c35e7a9af967dfeec49c647d166a13425",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/2176.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "470d670f56a7cd9cfe8456d3a8966366626ea91bbc118b1517f2204705af8c78",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/2304.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e4413849a8fb2ecd4492cf6cefa86890e87aec06f1e4f84eb6a962dea205269b",
+  824864
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/chunks/Occlusion-Strong/2432.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "ea4b609da16754fcb89602a461c54dcd883915e53d512c5ec77a3fbeada2e567",
+  344564
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M1_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "5d26e3bfc1d368d88d33024e991a59669c15224a5abbc1affc428650fb7d9dd5",
+  704260
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M1_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "93f84841333559d23ddb284488fb933589f4f79a5a3d618071f95240ceefe719",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M1_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "47eaddcb9422741d0460c402c03dd71077611ffe0204e5382f8bf7ff2536896e",
+  705583
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M1_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "b1c6c82c952aa5a92b197baa7cef8900e21aeaead63f907b61807c5985c47e2b",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M1_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "9fb21f3723bb7c3d2eab8c1773b89cad6def1f9126060ae63dc949d8ffc76a19",
+  703860
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M1_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0932202cd22b2bfa9ff2dc71847ffa8837e6e5e0856bfc93b8fee32e228fa627",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M2_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "cf3cb73088b9a7a54fd6520435742af9c7831f04697842243d62830c8f41f59c",
+  701697
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M2_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1fe2410fc8402c33d17365252db6ffeac8cd467bb31909278c0613de69417878",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M2_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "cb97ec3eaebe7608f3c4c289f8f104a974bc941819ca416c2928cf9076f8abec",
+  702731
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M2_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2c8aa31f47410c9166263e0027ad1f9f468a89cad09d8b49e084a17a64eac45b",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M2_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "aab94119c9c27846abc688ae7b3854c6b805377497705c2ab526bc166bef8bc1",
+  701737
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M2_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1f402c51bc2f19ed442efc8ce40a3d7439cd6ff774122c0c19a6548ea2ae2154",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M3_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "5a9afe420e0806fc199cd8356229af491e4c32c472329ed863ad463d54dbd420",
+  702487
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M3_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1445411c5a2de5eb431e18a72e7ce0b7939d3177628aeba4dd8a71d20530a2c0",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M3_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "54df5b860dcc56dca01b9ff363381dc13f0277431aedbb6fa749698c9948d35e",
+  702134
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M3_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "97991806550dff23ad248cddd49af069ea7a92c974aaacff9932961ade7c483a",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M3_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "85b7009f3d7b5c217959879c7a0fea4444e0805e6468d3f10bd20a0abc2cf706",
+  702153
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M3_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "1b3ff3587481650861b83e3782f5563eda5df39c0933db2823051996b1e91b47",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M4_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "2ccb4d860983a10ad31742fe90b582997e9fe3c70640d8b84d4c127bf678d320",
+  702508
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M4_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "f0d406c88b32d5817b39c175e0140cb59a0c02b9bdab5da1cd55fc081f1fa41d",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M4_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "f651c29d092e084c5a4587a486d37961e635f4b8669dddf38796e6f260f49a32",
+  707126
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M4_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "273b8af2a8a79cd40bce743685d2a3e1dba39c3e34ff55e1869a4065f32bb869",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M4_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "ee4cccdf0844d849527bb828a4ba29a740adabe72dba58fb6efba3c629475ced",
+  698974
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M4_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "f96d6331bc91ff87322296cfa50edff0fb6014a1e5c497926b836cf6d26fe95f",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M5_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "7dc22efcf71f96078573e93a528e08b276511cf109e12b2e45e67bd85890f86f",
+  701731
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M5_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "5e4eaa04339727d1fa9393906ae868b6f370b2ccaa749cf4356b710d9365cd35",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M5_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "3aef47cfe36f83e73519b4f37bc497063b45c9016fa04c6e3cb92d40c78712bb",
+  706219
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M5_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "653777c180e473775ffc20f36c409781a6f57ea750645ef1a562e6d58a8359ef",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M5_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "7e5f674ed7990423d559e50651f42918450eb156c956659e538075f6bc1e5ca7",
+  698575
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Light/M5_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "e967a136201e7ec225876eea44b0cc5f4c7ccbb1e0ae60245c4c71415b7ab6ca",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M1_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "06e9ff9aaf1519cf86f4091a425ab16cf8c77af41af4dc8330c695964884baaf",
+  709063
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M1_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "03e07586e699e8394365735e3949f4f8efae77bd78c7d68050e064b93b39e77b",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M1_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "8a89712388ecfddc11b079e9160aec2cbb04e8e97fe547839f302bc58506f002",
+  709741
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M1_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "0c490f0eaac4f8b265843bbf136266dca1da0339849eceb1a9e875c1f1d5831a",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M1_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "d7511e4415d0679aa5483ff83160d01bf1cf089e1ab1a8326e7d484608814106",
+  708934
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M1_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "16ee6e1f5da5142f9eb1084cbe0c97ff512a7043a3d4dd2a119f00e83683a3de",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M2_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "7c009a3023eb490808c65beddd2220b510bd450fcee230e68693f0a8add86f3b",
+  704342
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M2_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "cae2f31d7838d00da4e0e8e331f596b7bc31314f8402f57365ee91a63fb0849a",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M2_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "9261536cf9a468413f9a5a7d04630f24178fba0bc67e6c30632f1173f10f8a53",
+  705631
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M2_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "63f299be3ca21fe2ce5d2bd213b5448c49e11dbe181dce99ff9ccc06e3a07156",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M2_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "d711fb9b9cca64a71389d7bf64e71afe6bff2581299e34655bc602c302316e10",
+  704407
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M2_44.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "72f0a7619b6d1d6dbc3ef49d04d8fed33d197075cce6a2951425311d6c121e98",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M3_42.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "e5390d877632dfb1b2ff50a613b1afc6cb721f598187c9fd9d6fa490ee891eed",
+  705424
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M3_42.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "2bd30d428fb260e301348e50aa58b38ca12a080e4307bc55f5eaa05150646ff7",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M3_43.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "0e48a4b20f21bedc0bc524825f2190d49391005f777f28a9dca8aa7ddfe07027",
+  705436
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M3_43.npz": [
+  "GroceryViT-v1-data-01.zip",
+  "440220bc44d39a2e010ce2e089cfa4f90f85a58acf9801e3d7eb24799c1482dc",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M3_44.csv": [
+  "GroceryViT-v1-data-01.zip",
+  "9144489b631d0eea8661795ca7ad8913bc6460031710afb95da5c5c3395bcb5d",
+  705108
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M3_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "e984204c4ee2b1d7a62c05c7febdcc999a6333c52c6cb13874d285c93944acae",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M4_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "c255a4a1e110de7de3129c5ad33179f86122e2ff36bc40a553393f7c755de8ac",
+  706267
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M4_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "e3786fb838e0d64b8ef94e90545f0de43fc2d1fe1cf9e1ae702fa7fc227260e7",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M4_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "3d4f1071622e8531cd232045653bb8a28ddf1f558e0a7296003fca76adbb4963",
+  710601
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M4_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "ceda86f1f60d760a8654659a00773b2a165869c6ac85b7ae7b974c087fe13c71",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M4_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "7e31dee110b0573207f8904cb8c108666cf849628bb58e3c94180f65831fad84",
+  702787
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M4_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "00ac8fa92f57db5873f026d2cc838013060c4d003538c09637eac19dd118dba0",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M5_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "fab1dbe8025c2c8b8f1737c4b835b9b964b8ebf6edea88b13f46c1627352bc98",
+  705513
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M5_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "74eeae2511c1e7c614a561380bb1f38e34095dc38d3c8c03953d4d97e88d9dfc",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M5_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "f87ebb056283e86128281453d02cabc526c3b165c674f65df07b7e3fa9fa0e45",
+  709316
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M5_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "73624226090388a67ad028b1b14e421a0755b1127037ff2c244a13d4aed6a4c2",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M5_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "02c6701f754c333cb0eff2988661eb651907afac1ef28414467ca00238f640f7",
+  701935
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Blur-Strong/M5_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "53bf1915e46049855d08e6a10ed217a2f6c1bd02437652be3fdbafb24a943cdb",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M1_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "4afcd83a2b2422ad5b4b26049b875b4f7d19f75648101d188c3b39500c6740c9",
+  702247
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M1_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "09ace91ecb3f5c1f7521b14cdf08b47540ddbd7d237c79be8ab30451f0912ef4",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M1_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "091c83f8145458b0b4ef28d3ca733ce15f57042533eeb748c7e0954242827901",
+  703752
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M1_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "6b7be0ee1479a4b9e05b4f41fa780afd382ef5beb4c872b370a6fefd9d8ac24a",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M1_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "e83a569eed94c7db7366dd992d7c49ece4a2a086c639156f278fdee1518f9dde",
+  701511
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M1_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "dcc3ac283f35d4d6ed83c7619da48292d682a23ce6100c73d1523f72ae78e5e1",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M2_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "78bd96ebdf8f9153249712a46c50dcc3d039da9d073ddbfb37a7e7d2dda86ee0",
+  701377
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M2_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "2abf375473e2466faf81a93703a168fb869abd266248184f9cb7a8fee9eb2693",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M2_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "af0449be6639704e8398b19ecf5ff569427723190c464de518a45250ccd75dd2",
+  702059
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M2_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "409b43adae3366702ae6caa8f8f60155faaa8499fdbf286dbc1a72f5144a6f19",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M2_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d5492808be54f3bac08cc8ae04e61f3decf495acb6e34cbca83c6687525bb8dc",
+  701167
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M2_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "552b7ab493f572bb58d35541aa20f8cd82342e817f3e45b25e185178940727c1",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M3_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "bee0435dfdb6548796b9376874ecf65cabfa37fe84368d0d43133c163030e632",
+  702192
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M3_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "0197f77a7a4074f47031a632e799837f57ce1dae4aa1c71872f3b72978969012",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M3_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "ec35b0fc186825bf7b360465c1348bac0c6d114371d5cf0a9071b145342c853a",
+  701410
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M3_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "3b0526406f70f8e3164abef38199477f660652941ca36da62f0c333715928d50",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M3_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "5b36cff309aea3d8dd68e52551b56b1ef958d039c0594ce005d61c157fbdb42a",
+  701494
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M3_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "18ad962663ffac6bf9f622585984a39a0333c104f2b06edf2afdb0529acddf04",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M4_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "ace0c118d4152583e9db1ce27f5dbb7dcad7d0edc2a1ce4e716703bbab9e7e7e",
+  702376
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M4_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "5645e8210e5d7ba0e4bb2c8db2adf9a2895504508fc6654b8583248bb070647a",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M4_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "169d8837bb526b4fbf27539af02455ef0d84933c6cd140620f2845d3b93a9fae",
+  706524
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M4_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "bd39e05d25756298251610b65feb7f39f799e5cedeb998eacb1f1bbc7024d58e",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M4_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "18191e8218c034b6c2762968f8a68163557c21478a0d5a164c5a447fbaa81ca6",
+  698836
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M4_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "bd6d826ef54650c737305cda355466167311965d3327f377fcde22f83e9bc0f6",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M5_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d9943c46c2fa00d791abe81779f2bee659ebb1fa6c8fc2b04cb1580c0ed1b378",
+  701713
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M5_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "e8e93bfd0763a86689084c4411a688249ebdee1091e05b0139eaac4c949c157c",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M5_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "c1f322e32687c69a469fc61db1d0e47545ca7e92b008e928762539399de0e0f5",
+  705679
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M5_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "13a20e1180f7d318a7f6dfe0c1ad644aa868780e9ae00fe36dc321cfe1d9c35e",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M5_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "1ed520673f0f98b58362aebcb248202fdb71a458d70f393c137c6c11b85d2cc1",
+  698581
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-High/M5_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "db76d374c40f0a57b5a426fb2a7af3a24bedab042140373d94fe123ef6c87526",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M1_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "cdf639a0d9b64af773263225da27b521491613caa7edda7bcfdd0e5e2e338ef8",
+  702360
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M1_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "7b78a259c695f4e3b3ba2dd26571fa7c7ae4459b260faf1442e1e94c5cdd7ac6",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M1_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "459b11dd4308c2cd32043075b1baac503204fe517c5138ddd9478547f3ff86ed",
+  703865
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M1_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "77e9f66d0ed9f6114fd23beb94f7d87ea2cda5ed99513d320f053d336aeb7ad8",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M1_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "974ccdc246988026637407b20f7f525bc5dc2d031aab15be770b05d78bf9d9b7",
+  701769
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M1_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "f79a324de0dadc7ee07bacceb285a26475d92936f5d2e8d298d2258c3201cc79",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M2_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "2726b951a97f5d80167af736c99dfca541b20480c185819720b15f27cc7f548b",
+  703851
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M2_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "2eae2079ec04ef5f06d016520a884a63fbc3458f86cf8debad1e7bb7f56767fc",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M2_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "ac8f1b3b57d8adfa5ee1c03e2f2e88b44e37d97a5c084ff655591f2cfc26263b",
+  705063
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M2_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "3939f6afc7959f6a9ca5f5141598bb34401bfcbbec795036de228f0039b8a365",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M2_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "7580eafa023599831c86ccfb692f6eb5c416ad2addad0159ae8fd84839269e59",
+  703923
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M2_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "25aa3e7072c20e926f2a15c0ba876e4edb44381ea10e407fd463d55b6f9fb4bd",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M3_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d7948a1cc89dd612f5ec48981d8772161f9516207e39018760bb40cf3a37b4ad",
+  704671
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M3_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "928f6c2ec603c4419d74d3a8e22c01de4eaf4f93019603b4dad2506489015274",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M3_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "ae7ae1e82dbe21e014d00552dfabb464b638236e10b3d29e8c5c5802eef6fc71",
+  704544
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M3_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "f0c75ff01001526782d07f9eaf940da569799e01af7a1014513b721bde6b2e9b",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M3_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "cb6bbaabe9dc7c5d6fa214ab84f05a1413025cf92299dfb3e17059d7cdd9e666",
+  704433
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M3_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "cd4c9be0282663412620818948a7a8f804a85ef5a4a8babb9b2cf60d82b60964",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M4_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "84b2faa9b92a244c2ac4df127540c32c3087cedbcbe070bf5a5408c9458e586c",
+  703237
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M4_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "ac2f1f500c460d91ec22b35c6604ca8d1ba2182e8c99a17064acb0e2cffb5c5f",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M4_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "3332b80f1cbc381cbffda4cf7e995716383fdad107b9f5d02151900754702540",
+  707815
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M4_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "82d162658cbe9c0d2d1f4833a98fcb5fbd4838f811b87e543d5f012cb4722992",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M4_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "84e43db6dbff05e5cc79840b5301cbcceb4b041af25c589ab70158c8aedc0a94",
+  699921
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M4_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "04db75926c2478fe597724d6b4a27655c889e293234b8b82d02dddf1e7a080d6",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M5_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "c48ee63a217d6cc1a318e570d967e1f512fffaef1e82b3fa45b341bb65df3194",
+  702534
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M5_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "b16285bc4a2eb1ec89f822d0c2b3d39dc4d0b62dd691c48118a13d4fcf237d5b",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M5_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "bb5369c4cdb716ed31f2a1c0312787c8d4f5ddabb5f70755306521cf8a2ddfe6",
+  706802
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M5_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "d29f3f0f8aa76c8ade238a2a9d4a99f73dbf9f595377fb47a9ea5790347a5ae4",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M5_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "3930f8375b3d78f708449d10de6e7cc44449c44c069d3fa54a517a7ef7d2a2dc",
+  699360
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Brightness-Low/M5_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "04147fe097a606926ad0e2b0be59232f57c791b7ac2f23c0459f21ca1ff730ad",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M1_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "c50f81fe3be475688609c01f5d32af191a9006b60b07ffbdaeb7dd5e89399fe3",
+  702973
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M1_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "3d288306f9d1d27960bbc5c15c6a22a99d5780764ff2075a36b78eae55584719",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M1_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "a3f3decb2c6ff87e7f9379468ecb5449ed8aeecd625cd17db1c1d8c75fec275c",
+  704559
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M1_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "0226761f9ec56d7f2661ee23848a87bf589a4e88a315e67753068d11f1d13f4e",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M1_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "60116227eeb6d6af611c690c92c64f2cc6fb6011910d9405ef48b1365e4d27f4",
+  702426
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M1_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "8cfe3a74efefdcfde73e5dc4fbe234e2e773fb52268453e01fb318203eaa2bf1",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M2_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "4a0da23e4e18dde2808b47f3b30f19428592c71befa25cbf6bbbeea6f448f2c2",
+  701820
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M2_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "75fc931f769374b45e602028f87d1e8df807aa726cb7c950a573600e007c80f6",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M2_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "efea1c64be40a243b07969ef081fefb01725ca90f2c9e6497d1771cea5bcf03b",
+  702736
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M2_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "683e8d71a745de730470d053855754d001ad01e5d5e835b51cb479d4fc68cb0a",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M2_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "de19b80784829e225ff61f8e04c6aadecc3ebb543bca280b37979d9f09dbc062",
+  701663
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M2_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "f63db6d2f98e0516ca8f692a97bfbe7bf4ff7896692663932c40326495b7a970",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M3_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "4e1268eaf57ab59618fe3b9df8e9d4f4c283c497970ee9637b9fee1558a83dc9",
+  702645
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M3_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "54c2c4752f9663ac1d266c1820a4ca024030ab2e9cd565ac1a4a96a20efef740",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M3_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "ccb680fa7dcaaee6b470ba8def0f5fa2907bb24088a0897f1ef5c23f8e1604cb",
+  702320
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M3_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "7734d84f615500e6076096ae70231cb17ed2e77cc02b83deabe490afd257f7da",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M3_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "8c881b58d6952b569f1d2e585366008b36cfaa98b1d0a8cb47712596bbe269d9",
+  702174
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M3_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "8c33acacc735bd3283ec1a0d851ae11a8a7aa77a5382dfba15a5ecdcb85c0a4a",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M4_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "b23d9e64bfcce31b42594a1e270d4d89d1e9cec58e118f284ce2d8b34b442a76",
+  701644
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M4_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "937af0095c7b9732a51fb648ec3700824a7ebb75622e7179ea402b8f2af31023",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M4_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d03321ef80482266e8c678725eb2ded982860c15ebfb1423be98b0f3a101e8b5",
+  706604
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M4_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "a707ce95b8a4f9db03d35342cb6c6bf22f17abf5a5f1161f47a42f3d77865726",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M4_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "ffef061c0cbbe2acfde3ee17a4e482e6ad16a71503b86ac2096ae132b131f92f",
+  698632
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M4_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "80d04a4e43f50fc2db3522349b5f18645f725c407a24e4a153c3a71ac886d6de",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M5_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "e75d8be719e84da65aca1b78ba80033f149e54a35eabc48bed41b225aacf478c",
+  701267
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M5_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "7af59edcead9848cd7f0964596f6fec6482226f18c6ff9472381e06ee81ff409",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M5_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "5cc57dbdaba868deae004ab26fee540f1515dce436b9152114a0dda52a15601a",
+  705465
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M5_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "a2b49e1d2a4999e40c6c6e407de69f6d216e214c9e2abc35b06f4d04cf195fb7",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M5_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "795b1b102e20a9dd714f151cff92ec0b980990a01fcb98ee1bf5823f0956288b",
+  698148
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Light/M5_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "1e6c506be5190c616a7389a167a6b804f19e491d1bed5402f37063424dbc8c86",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M1_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "55a755aa32df7823d98c0d2888e10f8dedd42e5318efa90d954c4bc571e0e4fb",
+  705346
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M1_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "2e9c571b50608491617b99213463991ce69955e36d73c3e3d5b6fb1caf360dd3",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M1_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "910752ee0f841a8f79a9e8304f48e77221c89882c761c511d432f78d493b7a35",
+  707095
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M1_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "b1b6da090a36bf47cd6d1bb835e9687a5b18b72544cf6a93640c8f5f90095514",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M1_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "f555b31ea1f017130c2ccdcd9b6f0d9b67edcd92bae7a08ff3a282e56ad99386",
+  705157
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M1_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "4013012a1efc9c77f786df5ccacd11d2699dab710504fdfadceb19c18300a4df",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M2_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "29922ebbb0d7a0b1481f653128cd2d27396009d998171315f9cb72daa99cac53",
+  704386
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M2_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "4b06286dd62f148d0bef3f9ca09066a12450484303196c569b99750a0648f934",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M2_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "4b76fc6e29dc5de78f1602a4845217e6df56ebda17c48886f02e82f05e0e06b6",
+  705212
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M2_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "074fbb05b9c3e932e1d089d6467e5912b9d119be541ca27e7bc40318a607ea0c",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M2_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "bccb46e0a299ec7c47ae9cfea29e585e4258263f4e410bc65c770b078d8cc159",
+  704435
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M2_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "fa3defe32bcf2b51feb258140c4412fe5c706fc0a2e8056cf2f4f65ad844d7e3",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M3_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "35af3c0bf1a09675abe9925b7a6d2257f675f801b0f30922b23edb3e4d71ce0a",
+  705233
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M3_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "e636cd06da1522e1031b97ac79707220daed0da4aad3f138487c2292cd26ccc4",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M3_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "da465d550dcb940f2fdd1d51320ac38bf31e0c4ae34c559f095da71f0c28ecc2",
+  704850
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M3_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "2d923c3496863a92a68961a50a170e6225536b7f6c9acfb7879bda4bdfad8dbd",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M3_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "86aabba6cd0350aaa7c7f5f08cf7af7e9ff271ae637d4610fe5b9d1469a74417",
+  704980
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M3_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "9973d9e9ea0012790d6d602bb495d15d001c899c9e2f47565c27db3bb33e1aa5",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M4_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d2a2a00ca6a8c9d5de37b50625026825c83973fabb43ed0bb70fc91977670fe4",
+  704114
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M4_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "09f429c37358e1e2a1c10261715be77a70e6ebffa2e63d4eb679e3a9e1dd0659",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M4_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "0c9cf2d4926c7f336e87d674e101f65ab0154f4daf371dca3b248785414a995a",
+  708621
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M4_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "7d67893d227a5ed2200b66200ee7ab17f9871816bf197c8bcbb9e63abf695268",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M4_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "f0fe5755dee1ac1e33a16ff3b9f010939f261bf517f48dc56362bc6899ffff03",
+  700941
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M4_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "d01bd822b05273dd995084840c599ea2a3f4cf97b45eaf1304caec27cf9dfa7c",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M5_42.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "bf3750edbdfded384889609086f45adee0024cc2feb748d06fdd520b9636c6b6",
+  703472
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M5_42.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "3a836bf2b2582603ffb9e567d52af012cae4d3c4078c4eab3abcce12e2bc0360",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M5_43.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "883f0779870cce244e4af4fa196f5291ada064d46f155c0862beb0cf7848fd42",
+  707631
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M5_43.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "3f552bb748554b60685ff2334215ceb232047c8d387b0d4116e797dcf6ab0660",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M5_44.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d25cbe0809618fe9d96932e9cf9b57fc9681ab5ff22a3262124df5c8fc540f66",
+  700541
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/p6/predictions/Occlusion-Strong/M5_44.npz": [
+  "GroceryViT-v1-data-02.zip",
+  "fda151ecb274dfc6311f20a6606ebfe124ddf559509dc06dd4b215452d11e0c6",
+  4931274
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v1/train.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d1c8e7fb5b859badfcf1726b006785643e8a6e233292d0e51ce4c83639f788c6",
+  36456
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/train.csv": [
+  "GroceryViT-v1-data-02.zip",
+  "d1c8e7fb5b859badfcf1726b006785643e8a6e233292d0e51ce4c83639f788c6",
+  36456
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M1/42/epoch1.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "2431ec7d595e68c7146c67cceea078e0f9daaddcef86954821d5e230019a7b49",
+  45299901
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M1/42/predictions.csv": [
+  "GroceryViT-v1-data-03.zip",
+  "c437308ab2f9c476fce23987b4e0938b4696d748b673363cec17de63423ca18d",
+  170778
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M1/42/weights.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "828f316afa2e5e4db837d22dcdcfdcaa88d448c9cd92358568c2fd769d20a106",
+  44951051
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M2/42/epoch1.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "5b24dffafca7d9ad533842c31c884254a48dbcfdc6463057f89949e8f3e2a859",
+  22361601
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M2/42/predictions.csv": [
+  "GroceryViT-v1-data-03.zip",
+  "d0dace5f79d1081ca10d8d9f5f1f210c6cbeed6ab1ab4f7acd11e7ab2e57acab",
+  170547
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M2/42/weights.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "8730fd0e125cded19993fe9f32c32490d79911830763366df70e81982aa2253d",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M3/42/epoch1.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "27f0f3c0a407d938661443033d37c8c630d3666981c45514c49ac5a95a8e23c1",
+  22463281
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M3/42/predictions.csv": [
+  "GroceryViT-v1-data-03.zip",
+  "6554c9210a113f32851f2ffbfd3f7adcf6eeee6ec9944e60397a3c303d58f1b0",
+  223916
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M3/42/weights.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "761d2a1af845957f7064b01186269d262a60bbd5fcf285101f4c211fa47fa127",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M4/42/epoch1.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "8cfcffb42494c3bbb56260ba66c94132f509ff7411d26cac7d33ecbf397cde65",
+  26036701
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M4/42/predictions.csv": [
+  "GroceryViT-v1-data-03.zip",
+  "924ffa62e985cd095e91dac2f0a402012bc227c2ded45200629bd1661ce2d1cb",
+  223976
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/M4/42/weights.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "a9c08dded3d2a58e19960ba6ca0ba16f9f13d8ec94d817297a44768acc1c9ea2",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/cache/2c3f9b1cead11e210a2e52e505238074f229743c25b3ff03aa46bb9171cd30ac.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "739901ae719078ced022bd117acb2ff3a2fb2c1e5e9e1a65e856212cfa2aee5f",
+  141601
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/cache/540b087143b47f417206c42c53d394a3b8c099d575ed13c7347ce9663a859885.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "c0f97e20cbbb7a537404f5a2e1464c5c9921561922d1914454f2971d63693029",
+  131169
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/cache/7a3a7df9265a974a89980839d327de1db7a422edbd777d2b1a93a58a5b87f9cd.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "ff78e593d05c0b8c2ab92e301e5835c6994c42ea09c544f15091339452126917",
+  54369
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p3-v2/cache/8cfb384220b0f64264069b76336415fa71fee85e69ec16c4416710113f5e2f20.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "a7d2cb6ca465f496b2d3f93d1a7812fcf4630365f0254257fba51b84fc3ec7f1",
+  348961
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/train.csv": [
+  "GroceryViT-v1-data-03.zip",
+  "e740006ce44dcb3f9d70629d225a026c69d5818030f8a7a1285098dcaacd6949",
+  586314
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/val.csv": [
+  "GroceryViT-v1-data-03.zip",
+  "aeed4008ee68ad1ca48e2b8ab5368ead12bce4999f1c4fa3ba891324e0de8f10",
+  64950
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/42/best.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "33ef7d246eb88f1904db5b3571d459bb83a4b9fabbaa713297226e0319feb5ea",
+  45313341
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/42/last.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "483322852f0dbbcf24d0980e7dad4fd8fb527c13dd89c9e19ecce857f5a04bb2",
+  45316861
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/42/predictions.csv": [
+  "GroceryViT-v1-data-03.zip",
+  "3d027e0e68e19d844e3e50c2b4bcd19af4761be3ab4886af145b0c35cb9942d5",
+  851265
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/42/weights.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "e22c581752a1d9ed1271e6500d89968c130409f343b984e31f2cae75b6c044db",
+  44951051
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/43/best.pt": [
+  "GroceryViT-v1-data-03.zip",
+  "d9bc90aafd1eee3d79ba9050a032b1d9370cba2ffc85fb9c9d7e0b8f9b1da1ea",
+  45310461
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/43/last.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "35459c0d498a6cbb454a7a933c1813ee910d55a114115f51dde9375561374b62",
+  45316797
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/43/predictions.csv": [
+  "GroceryViT-v1-data-04.zip",
+  "2314f1c933b0d088fb64716572b821d195a9268949dd7424007e34d7caa057e4",
+  850240
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/43/weights.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "fdda67dd37f755e27fd0e2964cc8dce298e389eecb66d5ef04dfa0b8aa62df1a",
+  44951051
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/44/best.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "8ef29b3e0de2271bb24ac130d7f501a086ff586a366e55deadbdf273e6fc98a4",
+  45308413
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/44/last.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "ee949f6d36716fe600396479d77062a7056bd659c6bc5c3fa6cf59fb41f9a5d5",
+  45316861
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/44/predictions.csv": [
+  "GroceryViT-v1-data-04.zip",
+  "410f0194a17e45ad1732171594a6cbd34fcd03a4753ece489b5e02ec78bdffdf",
+  847867
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M1/44/weights.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "2f24e06652cde3e522d3d6b27ee61b1993e0a8010a2f1ab47a6c36c810a42317",
+  44951051
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/42/best.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "88672137b3c993ae1f63e8f7999b0728f801c894db366c77b8e6acbd69641f23",
+  22379073
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/42/last.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "88672137b3c993ae1f63e8f7999b0728f801c894db366c77b8e6acbd69641f23",
+  22379073
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/42/predictions.csv": [
+  "GroceryViT-v1-data-04.zip",
+  "29e59be1ee0338e7b297282182a3ff1d8776d62193b41f3c1954d5dd95bfc013",
+  845029
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/42/weights.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "ecf84ef99e8d45219d44ae9541cdc974f965f129c2b38c7d961073e663c893e0",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/43/best.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "9372ddb0550c94e9e4c8063e16d10ba3cf4d82ec51cb362682984302aaa60c60",
+  22374017
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/43/last.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "f997ec9ef10a2e494591f5c400d32854001d20598d14cb787f6de45e3336e363",
+  22378945
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/43/predictions.csv": [
+  "GroceryViT-v1-data-04.zip",
+  "248d4227eefd010a03db7d7a1734cf8c7cea5e9f6ca5e67eeaae407378415cbc",
+  845229
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/43/weights.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "f9bd265b7e1449401004ad2ddd206af763cb7c73cdf24fe3916f9cca1167f6b2",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/44/best.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "45c15209c3c149c30ae197e68bf318897fe31d9ae1899090d0b6d2c53df62d8d",
+  22375489
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/44/last.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "72622cd3b71b78c30d067a1304b93d9824f1714fa9ceeaaba5b00df001e0c86c",
+  22379009
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/44/predictions.csv": [
+  "GroceryViT-v1-data-04.zip",
+  "37573374831cde0db7b57f7eb27046ace4a68bc6d1a78755ba7be83180842803",
+  845115
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M2/44/weights.pt": [
+  "GroceryViT-v1-data-04.zip",
+  "45b0c97ebee87d5976570edf11297371cddec1fc5eef037bd81df02e61ce1797",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/42/best.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "a8e9c72be8a41d02c163e3b492d4f9f57d5070107be17450fcdfe53f88e857fb",
+  22480945
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/42/last.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "a8e9c72be8a41d02c163e3b492d4f9f57d5070107be17450fcdfe53f88e857fb",
+  22480945
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/42/predictions.csv": [
+  "GroceryViT-v1-data-05.zip",
+  "80da078b8cab65e9c117905be5dc769db3dd53139379f87b5e3156a47a2304a2",
+  1103312
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/42/weights.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "0c907a6f2d699877407383224cd2cec4d7803881e288ac17b0ef0dda30f65ea8",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/43/best.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "cdfbdc141033ca7dc84298624973bf515dae7cda854852f80c3a15b7f32866fa",
+  22475889
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/43/last.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "4d87c20f7749bf9647c6cdfc420b9cbf9e03687650e69ec39c177b7802dd7518",
+  22480817
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/43/predictions.csv": [
+  "GroceryViT-v1-data-05.zip",
+  "306e3e7ff854b2ca89e73d32c2685b94321636f7f86fa33d64521c1ae593d4b5",
+  1104305
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/43/weights.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "2cbc736a8b64bb26415bd791d92a12742b41b4ea5cbb1d38bfdb4c66792ddb92",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/44/best.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "b688f41bfd27fbde0942138a43ed165c1fb4cd731a4828d7f7bfd86c98661560",
+  22477361
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/44/last.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "4ed099b78dc676856b766ddccb5406a2658985e1d8b73e1e4a274610f0b11af4",
+  22480881
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/44/predictions.csv": [
+  "GroceryViT-v1-data-05.zip",
+  "39528c49a02bf6376ef1a75d2e5d2b4157a176d4250f0026d202d623352107be",
+  1104068
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M3/44/weights.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "055f4b366ddbc8679a7038fa49393d851ed75df71064754bd977b2e818916b9e",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/42/best.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "50ba649ae1e678175dec846741842b36a848f1a7ebb4cc6cb6cd3d0a64fb3674",
+  26052253
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/42/last.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "f84c3b5985d3f52f2daab4a84db64891d8b34043c0c19848341a01ec60729fc6",
+  26055773
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/42/predictions.csv": [
+  "GroceryViT-v1-data-05.zip",
+  "04e6dc27f36d9cdae5daea079477865331c19e779d297905f867c404b85a04a9",
+  1104097
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/42/weights.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "f4d9353d92482c9c98cc229700202e8cf0e5f8c6e8858f061805a0bf3ea0cb8e",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/43/best.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "ec31b2513e4ebb977eb658aa20d64ba45026c35f4422221344efa555311125d3",
+  26047133
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/43/last.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "8f18c25f12bc640744299752e9aefed645700a4f844d3b59f547c1bd9fa1bd07",
+  26055709
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/43/predictions.csv": [
+  "GroceryViT-v1-data-05.zip",
+  "1a468b070f0471f7dd5020d1dbed48b83f364dc184433a3d1ac80c33224ed365",
+  1105412
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/43/weights.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "46961b23ce85d7034ff14930b740c822ddd4267b8699dda9de5e10bd82cb0901",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/44/best.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "b94aa2ba6198c9f648d1ee205af4802c847b0fa166d64a4bda3f1500131bc630",
+  26054301
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/44/last.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "e2951daf27d1b527c8cc23b8dbd88d58ab7f8ec65f79e60c41be14071e4a7b91",
+  26055773
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/44/predictions.csv": [
+  "GroceryViT-v1-data-05.zip",
+  "13b18d3f6dd73271b4e9f9f5051db275a35f3b1c652f9af822eb706392763c7f",
+  1103504
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M4/44/weights.pt": [
+  "GroceryViT-v1-data-05.zip",
+  "091f86fd097ff0ad86245c6dc23cd31c407cd473ae17bd8849adec20db813beb",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/42/best.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "7dc3733d5cbead1f74f67933a4bbb1477b493a50ae534965bb640bb110732160",
+  25949613
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/42/last.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "d839637d9312e1379a42660218ee7b8f5eb951755624fcae375f27b97ec3c87b",
+  25953901
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/42/predictions.csv": [
+  "GroceryViT-v1-data-06.zip",
+  "df4437ce52e233f6982af4d44775557b3094e34fe0f2ba5091af7b9e249154b1",
+  845573
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/42/weights.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "94111733c00d10a559afbd319c0e3551dade0908c1817d62a455ecfb32d57cec",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/43/best.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "9bcc0e134f39600888633cfbed33e9fc0504cfad3a1fd78cbfc7b9c0fac993ae",
+  25945261
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/43/last.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "5cd293a69c982a8a5a80a72062641ab03671f2681c5d6bda4881a84266d16c02",
+  25953837
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/43/predictions.csv": [
+  "GroceryViT-v1-data-06.zip",
+  "07d3c2f07c88795bd31b93c4bb73278f889d95c7b68e69bc9aadaa5c911d1aeb",
+  846203
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/43/weights.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "a4bc3dc2b07193bc6e08bbf58b4bc4aa3fb719d39a52c5cb063eaede25e10c26",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/44/best.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "572a417d396ec5eae62e2e7926fb4bbf5a01637fbdf435bc9c20492525cc2f23",
+  25952429
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/44/last.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "ab3de80375c5449b983f1eb912cf6f2b1400578c7084fbd8c70a9a70921436a8",
+  25953901
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/44/predictions.csv": [
+  "GroceryViT-v1-data-06.zip",
+  "f2757dfec2b6bae1badd81fb9f263477fe78174bbd80d739f6de68c9c1ddb791",
+  845173
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/M5/44/weights.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "6dfc0e24e4921530c6169bf8bfe789c9af7aba3767205ba06a262cd7589d0233",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/cache/2572d77c2894dd4349865fde45a8899fa6ce5f93f2cbd72d4f262557d708b98a.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "06041bc9c5a2e188e7dcb7f7a14a6a62e4b25481ed9219a08b5f81bfd276295a",
+  2267617
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/cache/77915aa5017c5032aee89c0c20ef47e8c4d8b8b9e50513dba71889a2694161ce.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "a8e1d286550b99a37c87e1279034b32baf8155fae99b9e481df673cca00671ea",
+  256481
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/cache/c2c0928055481d352c4206d3263674bfbf314d681feefccb598191db2c918a47.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "e6d2d254e16445fa73e3620ca6ba6c4562a467b595ada23207e973edc4679b6e",
+  635297
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/runs/p4-v1/cache/d30d35cba75207b9f375c232e04f14146fa2effa4604d6ed4a4d8f8b5b732dd2.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "9628036df1f022de9c87b59943a18ff242d95b8852343715e8b933123517e127",
+  5646817
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/summary/p4-v1/coarse_confusion.png": [
+  "GroceryViT-v1-data-06.zip",
+  "aebf1fb187bef37aee3ce32d767a9828dee72921b8faf96aaf212f7d7e57dc82",
+  143009
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/summary/p4-v1/fine_confusion.png": [
+  "GroceryViT-v1-data-06.zip",
+  "5a98d7110ca323eea7d22e68ccf9fce8830d3d5b88a94f0621de85c4591e3112",
+  158406
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p2-core/m3_p2_pretrained_backbone_untrained_heads.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "03946d74e2a9e9a8b31e37512e23f1a9b2a2f268a44105bea495b5d8b0aef401",
+  22254731
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p2-core-v2/m3_p2_pretrained_backbone_untrained_heads.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "03946d74e2a9e9a8b31e37512e23f1a9b2a2f268a44105bea495b5d8b0aef401",
+  22254731
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p2-core-v2/two_train_images_feature_cache/dd6f5f354a9459e18f23424c0a45d66ae9917ae999b475e8a9f1e7788eace276.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "5495b57b1276876bcd7f58ab414913a78c07de914d075412113386646b49bbc4",
+  305569
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M1/42/best.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "b5249b7a70682b01834ea93cadaeffdbd1418e9017266ac2527ba843f10d8322",
+  45301565
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M1/42/last.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "1745c85ce4721cda25f987a380a1dfd261a0552982c4452597476a436dafffc0",
+  45302333
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M1/42/weights.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "567ec1c769033d65efe2462ac202aff6ebbc5b7af95d871781752d6de9b29dc0",
+  44951051
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M2/42/best.pt": [
+  "GroceryViT-v1-data-06.zip",
+  "dc4b66199d2ef11b92ab52ae69464958c6d52683519dd1fe59175dd6ff5de6ad",
+  22363265
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M2/42/last.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "60265973a020d72fce6c69017d05e88d29f80c0c716ccf73610d8d85cb082dac",
+  22364097
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M2/42/weights.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "142de928770044f5fc4011803f60f785e54c11b9e3c3f3333932650cebe1e3ed",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M3/42/best.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "73e67bd4802ef28b2d7624466d949279202d9e3c4be3b61b4b174258e26492fd",
+  22465009
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M3/42/last.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "42d7ca82830f8b2e7c4d66b8a89d9d87173da2e780719134d5df0c47ca30e7a6",
+  22465841
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M3/42/weights.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "988db1521b01e41f462fb09e4078e7403f77729ba6ee9fc95db605eca473988a",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M4/42/best.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "1aa464e932dcdd6edff69f63d54a317ceba8e8be0c557bb62f3c943efd765101",
+  26039133
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M4/42/last.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "3d61f3eba17aea3a2b01898acfe5dc2a57a36999bfc512afd1d10c04cac19415",
+  26039901
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M4/42/weights.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "e60e47a8b23b912fedaff5a401f4367ffda8ee7c2f6191a21be59f9c88656d3d",
+  22253899
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M5/42/best.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "73a1c66c86387e66e5b46224f7419f2c64725e71cc471f71caa8c42fdf7ab60f",
+  25937389
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M5/42/last.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "849de910599a051b62556e18a7873e443284ce7939f99a30a5836cc224fb6daf",
+  25938157
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/M5/42/weights.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "78ae8665fb4bf854d38229d281e3a47b9e5ef961b0947869b44505757d4332fa",
+  22220111
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/cache/2f01e36c8deb3649960edab7066d06ea88d83dc0b208b602c0c8cf481f2a5bb2.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "35ed69a60fa9ce92aa3888d3581412e76ebded4362eb8b89c162c81cb67378fc",
+  41505
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/cache/867d1ec170aacbd08ac7d3f4626f54c1514e9e72ace80e386be4954a935f5a55.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "972275b70c9e13ef6943a63c5ba4753f25e5b7ef52e45b90bfb3643bb9452451",
+  41505
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/cache/e0af21f680a4bfc5a7d99af48c51f47d37327ddf264feadf917d85a36ddd967a.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "84fa6d4522ee758014fa187d8c501fc6e363cfed25813a485e43c709cb5a4d5d",
+  18465
+ ],
+ "迭代/GroceryViT_原始课程工程_v1/results/verification/p4-v1/cache/ebe19e356ae11d961dc55164975db2086bc087344c1406aecc142f477bda1bd5.pt": [
+  "GroceryViT-v1-data-07.zip",
+  "e6ab814a591f220eeea17b29370a96b29b9739214e7882689f95481af59ec2f6",
+  18465
+ ]
+}

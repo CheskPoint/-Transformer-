@@ -1,0 +1,15 @@
+5d86535 2026-12-15 在研究室展示六模型封存综合指标和早期基准
+
+ 16 files changed, 340 insertions(+), 89 deletions(-)
+d9d3b07 2026-12-15 接入课程网站锁定识别模型并验收实际推理
+
+ 20 files changed, 408 insertions(+), 124 deletions(-)
+a387d33 2026-12-14 在原研究室首页展示默认模型的正式测试结果
+
+ 8 files changed, 75 insertions(+), 27 deletions(-)
+a43ad25 2026-12-14 交付 GroceryViT 课程系统、锁定模型、正式评价与独立研发入口
+
+ 1055 files changed, 328190 insertions(+), 1 deletion(-)
+848da49 2026-12-14 Initial commit
+
+ 1 file changed, 1 insertion(+)

@@ -1,0 +1,52 @@
+{
+  "Cantaloupe": {
+    "train": 39,
+    "val": 6,
+    "row": 0
+  },
+  "Galia-Melon": {
+    "train": 33,
+    "val": 5,
+    "row": 1
+  },
+  "Honeydew-Melon": {
+    "train": 36,
+    "val": 4,
+    "row": 2
+  },
+  "Watermelon": {
+    "train": 46,
+    "val": 5,
+    "row": 3
+  },
+  "Arla-Mild-Vanilla-Yoghurt": {
+    "train": 29,
+    "val": 5,
+    "row": 4
+  },
+  "Arla-Natural-Mild-Low-Fat-Yoghurt": {
+    "train": 26,
+    "val": 0,
+    "row": 5
+  },
+  "Arla-Natural-Yoghurt": {
+    "train": 42,
+    "val": 0,
+    "row": 6
+  },
+  "Valio-Vanilla-Yoghurt": {
+    "train": 32,
+    "val": 5,
+    "row": 7
+  },
+  "Yoggi-Strawberry-Yoghurt": {
+    "train": 32,
+    "val": 5,
+    "row": 8
+  },
+  "Yoggi-Vanilla-Yoghurt": {
+    "train": 20,
+    "val": 5,
+    "row": 9
+  }
+}

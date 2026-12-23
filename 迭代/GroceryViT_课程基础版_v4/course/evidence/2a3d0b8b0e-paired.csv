@@ -1,0 +1,388 @@
+﻿model,seed,mode,reference,corrected,introduced,net,mcnemar_p,delta_pp,wrong_delta_pp
+Mean,42,raw,Linear,9,8,1,1.0,0.33783783783783783,0.675675675675675
+Mean,42,raw,Projection-Sibling,10,8,2,0.8145294189453125,0.6756756756756757,0.33783783783783716
+Mean,42,fixed,Linear,7,8,-1,1.0,-0.33783783783783783,1.0135135135135136
+Mean,42,fixed,Projection-Sibling,10,8,2,0.8145294189453125,0.6756756756756757,0.6756756756756757
+Mean,42,grid,Linear,7,8,-1,1.0,-0.33783783783783783,0.33783783783783783
+Mean,42,grid,Projection-Sibling,9,8,1,1.0,0.33783783783783783,1.0135135135135136
+Mean,43,raw,Linear,11,5,6,0.210113525390625,2.027027027027027,1.0135135135135136
+Mean,43,raw,Projection-Sibling,6,6,0,1.0,0.0,0.6756756756756757
+Mean,43,fixed,Linear,10,6,4,0.454498291015625,1.3513513513513513,1.3513513513513513
+Mean,43,fixed,Projection-Sibling,6,6,0,1.0,0.0,1.0135135135135136
+Mean,43,grid,Linear,10,6,4,0.454498291015625,1.3513513513513513,-0.33783783783783783
+Mean,43,grid,Projection-Sibling,6,6,0,1.0,0.0,0.0
+Mean,44,raw,Linear,9,3,6,0.14599609375,2.027027027027027,1.6891891891891893
+Mean,44,raw,Projection-Sibling,5,3,2,0.7265625,0.6756756756756757,1.0135135135135143
+Mean,44,fixed,Linear,8,3,5,0.2265625,1.6891891891891893,1.0135135135135136
+Mean,44,fixed,Projection-Sibling,6,3,3,0.5078125,1.0135135135135136,1.0135135135135136
+Mean,44,grid,Linear,9,3,6,0.14599609375,2.027027027027027,-0.6756756756756757
+Mean,44,grid,Projection-Sibling,7,3,4,0.34375,1.3513513513513513,0.0
+Region2,42,raw,Mean,8,6,2,0.79052734375,0.6756756756756757,1.68918918918919
+Region2,42,raw,Projection-Sibling,7,3,4,0.34375,1.3513513513513513,2.027027027027027
+Region2,42,fixed,Mean,7,7,0,1.0,0.0,0.0
+Region2,42,fixed,Projection-Sibling,5,3,2,0.7265625,0.6756756756756757,0.6756756756756757
+Region2,42,grid,Mean,7,6,1,1.0,0.33783783783783783,-0.6756756756756757
+Region2,42,grid,Projection-Sibling,5,3,2,0.7265625,0.6756756756756757,0.33783783783783783
+Region3,42,raw,Mean,7,9,-2,0.803619384765625,-0.6756756756756757,1.3513513513513513
+Region3,42,raw,Projection-Sibling,6,6,0,1.0,0.0,1.6891891891891886
+Region3,42,fixed,Mean,6,9,-3,0.60723876953125,-1.0135135135135136,0.675675675675675
+Region3,42,fixed,Projection-Sibling,5,6,-1,1.0,-0.33783783783783783,1.3513513513513506
+Region3,42,grid,Mean,6,9,-3,0.60723876953125,-1.0135135135135136,0.0
+Region3,42,grid,Projection-Sibling,5,7,-2,0.7744140625,-0.6756756756756757,1.0135135135135136
+SingleAttention,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-0.33783783783783716
+SingleAttention,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-0.33783783783783783
+SingleAttention,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.6756756756756757
+SingleAttention,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.0
+SingleAttention,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.6756756756756757
+SingleAttention,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention,44,raw,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-0.33783783783783716
+SingleAttention,44,fixed,Mean,6,6,0,1.0,0.0,0.6756756756756757
+SingleAttention,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention,44,grid,Mean,6,6,0,1.0,0.0,0.33783783783783783
+SingleAttention,44,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.33783783783783783
+MultiQuery4,42,raw,Mean,9,7,2,0.803619384765625,0.6756756756756757,0.33783783783783855
+MultiQuery4,42,raw,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.6756756756756757
+MultiQuery4,42,fixed,Mean,9,7,2,0.803619384765625,0.6756756756756757,-0.6756756756756757
+MultiQuery4,42,fixed,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.0
+MultiQuery4,42,grid,Mean,9,6,3,0.60723876953125,1.0135135135135136,-0.6756756756756757
+MultiQuery4,42,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.33783783783783783
+SingleAttention-Sibling,42,raw,SingleAttention,3,5,-2,0.7265625,-0.6756756756756757,0.6756756756756757
+SingleAttention-Sibling,42,raw,Mean,11,4,7,0.11846923828125,2.364864864864865,0.33783783783783855
+SingleAttention-Sibling,42,raw,Projection-Sibling,12,3,9,0.03515625,3.0405405405405403,0.6756756756756757
+SingleAttention-Sibling,42,fixed,SingleAttention,2,5,-3,0.453125,-1.0135135135135136,1.3513513513513513
+SingleAttention-Sibling,42,fixed,Mean,11,4,7,0.11846923828125,2.364864864864865,0.33783783783783783
+SingleAttention-Sibling,42,fixed,Projection-Sibling,12,3,9,0.03515625,3.0405405405405403,1.0135135135135136
+SingleAttention-Sibling,42,grid,SingleAttention,2,5,-3,0.453125,-1.0135135135135136,1.0135135135135136
+SingleAttention-Sibling,42,grid,Mean,11,4,7,0.11846923828125,2.364864864864865,0.0
+SingleAttention-Sibling,42,grid,Projection-Sibling,11,3,8,0.057373046875,2.7027027027027026,1.0135135135135136
+SingleAttention / Both-0.25,42,raw,SingleAttention,0,0,0,1.0,0.0,-1.0135135135135136
+SingleAttention / Both-0.25,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.3513513513513506
+SingleAttention / Both-0.25,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,-1.0135135135135136
+SingleAttention / Both-0.25,42,fixed,SingleAttention,0,0,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Both-0.25,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.6891891891891893
+SingleAttention / Both-0.25,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-1.0135135135135136
+SingleAttention / Both-0.25,42,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Both-0.25,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Both-0.25,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Both-0.5,42,raw,SingleAttention,0,0,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Both-0.5,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.6891891891891886
+SingleAttention / Both-0.5,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,-1.3513513513513513
+SingleAttention / Both-0.5,42,fixed,SingleAttention,0,0,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Both-0.5,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.6891891891891893
+SingleAttention / Both-0.5,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-1.0135135135135136
+SingleAttention / Both-0.5,42,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,0.0
+SingleAttention / Both-0.5,42,grid,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.0135135135135136
+SingleAttention / Both-0.5,42,grid,Projection-Sibling,12,2,10,0.012939453125,3.3783783783783785,0.0
+SingleAttention / Both-1.0,42,raw,SingleAttention,0,0,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Both-1.0,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.6891891891891886
+SingleAttention / Both-1.0,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,-1.3513513513513513
+SingleAttention / Both-1.0,42,fixed,SingleAttention,0,0,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Both-1.0,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.6891891891891893
+SingleAttention / Both-1.0,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-1.0135135135135136
+SingleAttention / Both-1.0,42,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,0.0
+SingleAttention / Both-1.0,42,grid,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.0135135135135136
+SingleAttention / Both-1.0,42,grid,Projection-Sibling,12,2,10,0.012939453125,3.3783783783783785,0.0
+SingleAttention / Melon-0.25,42,raw,SingleAttention,0,0,0,1.0,0.0,-1.0135135135135136
+SingleAttention / Melon-0.25,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.3513513513513506
+SingleAttention / Melon-0.25,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,-1.0135135135135136
+SingleAttention / Melon-0.25,42,fixed,SingleAttention,0,0,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Melon-0.25,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.6891891891891893
+SingleAttention / Melon-0.25,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-1.0135135135135136
+SingleAttention / Melon-0.25,42,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Melon-0.25,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Melon-0.25,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Melon-0.5,42,raw,SingleAttention,0,0,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Melon-0.5,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.6891891891891886
+SingleAttention / Melon-0.5,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,-1.3513513513513513
+SingleAttention / Melon-0.5,42,fixed,SingleAttention,0,0,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Melon-0.5,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.6891891891891893
+SingleAttention / Melon-0.5,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-1.0135135135135136
+SingleAttention / Melon-0.5,42,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Melon-0.5,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Melon-0.5,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Melon-1.0,42,raw,SingleAttention,0,0,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Melon-1.0,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-1.6891891891891886
+SingleAttention / Melon-1.0,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,-1.3513513513513513
+SingleAttention / Melon-1.0,42,fixed,SingleAttention,0,0,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Melon-1.0,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.6891891891891893
+SingleAttention / Melon-1.0,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-1.0135135135135136
+SingleAttention / Melon-1.0,42,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Melon-1.0,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Melon-1.0,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Uncertain-0.25,42,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-0.33783783783783716
+SingleAttention / Uncertain-0.25,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Uncertain-0.25,42,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Uncertain-0.25,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-0.33783783783783783
+SingleAttention / Uncertain-0.25,42,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Uncertain-0.25,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Uncertain-0.5,42,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-0.33783783783783716
+SingleAttention / Uncertain-0.5,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Uncertain-0.5,42,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Uncertain-0.5,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-0.33783783783783783
+SingleAttention / Uncertain-0.5,42,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Uncertain-0.5,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Uncertain-1.0,42,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,-0.33783783783783716
+SingleAttention / Uncertain-1.0,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Uncertain-1.0,42,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Uncertain-1.0,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-0.33783783783783783
+SingleAttention / Uncertain-1.0,42,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Uncertain-1.0,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.0
+SingleAttention / Yoghurt-0.25,42,raw,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.25,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,0.33783783783783855
+SingleAttention / Yoghurt-0.25,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.6756756756756757
+SingleAttention / Yoghurt-0.25,42,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.25,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Yoghurt-0.25,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-0.33783783783783783
+SingleAttention / Yoghurt-0.25,42,grid,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.25,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-0.33783783783783783
+SingleAttention / Yoghurt-0.25,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.6756756756756757
+SingleAttention / Yoghurt-0.5,42,raw,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.5,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,0.33783783783783855
+SingleAttention / Yoghurt-0.5,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.6756756756756757
+SingleAttention / Yoghurt-0.5,42,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.5,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Yoghurt-0.5,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-0.33783783783783783
+SingleAttention / Yoghurt-0.5,42,grid,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.5,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-0.33783783783783783
+SingleAttention / Yoghurt-0.5,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.6756756756756757
+SingleAttention / Yoghurt-1.0,42,raw,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-1.0,42,raw,Mean,14,5,9,0.063568115234375,3.0405405405405403,0.33783783783783855
+SingleAttention / Yoghurt-1.0,42,raw,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.6756756756756757
+SingleAttention / Yoghurt-1.0,42,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-1.0,42,fixed,Mean,14,4,10,0.0308837890625,3.3783783783783785,-1.0135135135135136
+SingleAttention / Yoghurt-1.0,42,fixed,Projection-Sibling,13,1,12,0.0018310546875,4.054054054054054,-0.33783783783783783
+SingleAttention / Yoghurt-1.0,42,grid,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-1.0,42,grid,Mean,14,4,10,0.0308837890625,3.3783783783783785,-0.33783783783783783
+SingleAttention / Yoghurt-1.0,42,grid,Projection-Sibling,12,1,11,0.00341796875,3.7162162162162162,0.6756756756756757
+SingleAttention / Both-0.25,43,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Both-0.25,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.6756756756756757
+SingleAttention / Both-0.25,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.0
+SingleAttention / Both-0.25,43,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Both-0.25,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,-1.3513513513513513
+SingleAttention / Both-0.25,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.25,43,grid,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Both-0.25,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.25,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.5,43,raw,SingleAttention,0,0,0,1.0,0.0,-1.0135135135135136
+SingleAttention / Both-0.5,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-1.6891891891891893
+SingleAttention / Both-0.5,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-1.0135135135135136
+SingleAttention / Both-0.5,43,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Both-0.5,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,-1.3513513513513513
+SingleAttention / Both-0.5,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.5,43,grid,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Both-0.5,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.5,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-1.0,43,raw,SingleAttention,0,1,-1,1.0,-0.33783783783783783,-1.6891891891891893
+SingleAttention / Both-1.0,43,raw,Mean,10,8,2,0.8145294189453125,0.6756756756756757,-2.364864864864865
+SingleAttention / Both-1.0,43,raw,Projection-Sibling,11,9,2,0.8238029479980469,0.6756756756756757,-1.6891891891891893
+SingleAttention / Both-1.0,43,fixed,SingleAttention,0,1,-1,1.0,-0.33783783783783783,-2.027027027027027
+SingleAttention / Both-1.0,43,fixed,Mean,10,8,2,0.8145294189453125,0.6756756756756757,-1.3513513513513513
+SingleAttention / Both-1.0,43,fixed,Projection-Sibling,11,9,2,0.8238029479980469,0.6756756756756757,-0.33783783783783783
+SingleAttention / Both-1.0,43,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,-2.027027027027027
+SingleAttention / Both-1.0,43,grid,Mean,10,8,2,0.8145294189453125,0.6756756756756757,-0.33783783783783783
+SingleAttention / Both-1.0,43,grid,Projection-Sibling,11,9,2,0.8238029479980469,0.6756756756756757,-0.33783783783783783
+SingleAttention / Melon-0.25,43,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Melon-0.25,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.6756756756756757
+SingleAttention / Melon-0.25,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.0
+SingleAttention / Melon-0.25,43,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-0.25,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,-1.3513513513513513
+SingleAttention / Melon-0.25,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.25,43,grid,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-0.25,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.25,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.5,43,raw,SingleAttention,0,0,0,1.0,0.0,-1.0135135135135136
+SingleAttention / Melon-0.5,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-1.6891891891891893
+SingleAttention / Melon-0.5,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-1.0135135135135136
+SingleAttention / Melon-0.5,43,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-0.5,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,-1.3513513513513513
+SingleAttention / Melon-0.5,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.5,43,grid,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-0.5,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.5,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-1.0,43,raw,SingleAttention,0,0,0,1.0,0.0,-1.6891891891891893
+SingleAttention / Melon-1.0,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-2.364864864864865
+SingleAttention / Melon-1.0,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-1.6891891891891893
+SingleAttention / Melon-1.0,43,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-1.0,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,-1.3513513513513513
+SingleAttention / Melon-1.0,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-1.0,43,grid,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-1.0,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-1.0,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-0.33783783783783783
+SingleAttention / Uncertain-0.25,43,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.6756756756756757
+SingleAttention / Uncertain-0.25,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.0
+SingleAttention / Uncertain-0.25,43,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.6756756756756757
+SingleAttention / Uncertain-0.25,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-0.25,43,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-0.25,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-0.5,43,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.6756756756756757
+SingleAttention / Uncertain-0.5,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.0
+SingleAttention / Uncertain-0.5,43,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.6756756756756757
+SingleAttention / Uncertain-0.5,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-0.5,43,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-0.5,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-1.0,43,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,-0.6756756756756757
+SingleAttention / Uncertain-1.0,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.0
+SingleAttention / Uncertain-1.0,43,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.6756756756756757
+SingleAttention / Uncertain-1.0,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-1.0,43,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-1.0,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.25,43,raw,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.25,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.0
+SingleAttention / Yoghurt-0.25,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.6756756756756757
+SingleAttention / Yoghurt-0.25,43,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.25,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.6756756756756757
+SingleAttention / Yoghurt-0.25,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.25,43,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.25,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.25,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.5,43,raw,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.5,43,raw,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.0
+SingleAttention / Yoghurt-0.5,43,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,0.6756756756756757
+SingleAttention / Yoghurt-0.5,43,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.5,43,fixed,Mean,10,7,3,0.629058837890625,1.0135135135135136,0.6756756756756757
+SingleAttention / Yoghurt-0.5,43,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.5,43,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.5,43,grid,Mean,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.5,43,grid,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-1.0,43,raw,SingleAttention,0,1,-1,1.0,-0.33783783783783783,0.6756756756756757
+SingleAttention / Yoghurt-1.0,43,raw,Mean,10,8,2,0.8145294189453125,0.6756756756756757,0.0
+SingleAttention / Yoghurt-1.0,43,raw,Projection-Sibling,11,9,2,0.8238029479980469,0.6756756756756757,0.6756756756756757
+SingleAttention / Yoghurt-1.0,43,fixed,SingleAttention,0,1,-1,1.0,-0.33783783783783783,0.0
+SingleAttention / Yoghurt-1.0,43,fixed,Mean,10,8,2,0.8145294189453125,0.6756756756756757,0.6756756756756757
+SingleAttention / Yoghurt-1.0,43,fixed,Projection-Sibling,11,9,2,0.8238029479980469,0.6756756756756757,1.6891891891891893
+SingleAttention / Yoghurt-1.0,43,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,0.0
+SingleAttention / Yoghurt-1.0,43,grid,Mean,10,8,2,0.8145294189453125,0.6756756756756757,1.6891891891891893
+SingleAttention / Yoghurt-1.0,43,grid,Projection-Sibling,11,9,2,0.8238029479980469,0.6756756756756757,1.6891891891891893
+SingleAttention / Both-0.25,44,raw,SingleAttention,0,0,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Both-0.25,44,raw,Mean,6,6,0,1.0,0.0,-2.027027027027027
+SingleAttention / Both-0.25,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-1.013513513513513
+SingleAttention / Both-0.25,44,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Both-0.25,44,fixed,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Both-0.25,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.25,44,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,-0.6756756756756757
+SingleAttention / Both-0.25,44,grid,Mean,6,7,-1,1.0,-0.33783783783783783,-0.33783783783783783
+SingleAttention / Both-0.25,44,grid,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.5,44,raw,SingleAttention,0,0,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Both-0.5,44,raw,Mean,6,6,0,1.0,0.0,-2.7027027027027026
+SingleAttention / Both-0.5,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-1.6891891891891886
+SingleAttention / Both-0.5,44,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Both-0.5,44,fixed,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Both-0.5,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-0.5,44,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,-0.6756756756756757
+SingleAttention / Both-0.5,44,grid,Mean,6,7,-1,1.0,-0.33783783783783783,-0.33783783783783783
+SingleAttention / Both-0.5,44,grid,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Both-1.0,44,raw,SingleAttention,2,1,1,1.0,0.33783783783783783,-1.3513513513513513
+SingleAttention / Both-1.0,44,raw,Mean,8,7,1,1.0,0.33783783783783783,-2.7027027027027026
+SingleAttention / Both-1.0,44,raw,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,-1.6891891891891886
+SingleAttention / Both-1.0,44,fixed,SingleAttention,2,1,1,1.0,0.33783783783783783,-2.027027027027027
+SingleAttention / Both-1.0,44,fixed,Mean,8,7,1,1.0,0.33783783783783783,-1.3513513513513513
+SingleAttention / Both-1.0,44,fixed,Projection-Sibling,12,8,4,0.5034446716308594,1.3513513513513513,-0.33783783783783783
+SingleAttention / Both-1.0,44,grid,SingleAttention,3,2,1,1.0,0.33783783783783783,-0.33783783783783783
+SingleAttention / Both-1.0,44,grid,Mean,9,8,1,1.0,0.33783783783783783,0.0
+SingleAttention / Both-1.0,44,grid,Projection-Sibling,13,8,5,0.38331031799316406,1.6891891891891893,0.0
+SingleAttention / Melon-0.25,44,raw,SingleAttention,0,0,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Melon-0.25,44,raw,Mean,6,6,0,1.0,0.0,-2.7027027027027026
+SingleAttention / Melon-0.25,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-1.6891891891891886
+SingleAttention / Melon-0.25,44,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-0.25,44,fixed,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Melon-0.25,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.25,44,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,-0.6756756756756757
+SingleAttention / Melon-0.25,44,grid,Mean,6,7,-1,1.0,-0.33783783783783783,-0.33783783783783783
+SingleAttention / Melon-0.25,44,grid,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.5,44,raw,SingleAttention,0,0,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Melon-0.5,44,raw,Mean,6,6,0,1.0,0.0,-2.7027027027027026
+SingleAttention / Melon-0.5,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-1.6891891891891886
+SingleAttention / Melon-0.5,44,fixed,SingleAttention,0,0,0,1.0,0.0,-2.027027027027027
+SingleAttention / Melon-0.5,44,fixed,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Melon-0.5,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-0.5,44,grid,SingleAttention,0,1,-1,1.0,-0.33783783783783783,-0.6756756756756757
+SingleAttention / Melon-0.5,44,grid,Mean,6,7,-1,1.0,-0.33783783783783783,-0.33783783783783783
+SingleAttention / Melon-0.5,44,grid,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-0.33783783783783783
+SingleAttention / Melon-1.0,44,raw,SingleAttention,1,0,1,1.0,0.33783783783783783,-1.3513513513513513
+SingleAttention / Melon-1.0,44,raw,Mean,7,6,1,1.0,0.33783783783783783,-2.7027027027027026
+SingleAttention / Melon-1.0,44,raw,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,-1.6891891891891886
+SingleAttention / Melon-1.0,44,fixed,SingleAttention,1,0,1,1.0,0.33783783783783783,-2.027027027027027
+SingleAttention / Melon-1.0,44,fixed,Mean,7,6,1,1.0,0.33783783783783783,-1.3513513513513513
+SingleAttention / Melon-1.0,44,fixed,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,-0.33783783783783783
+SingleAttention / Melon-1.0,44,grid,SingleAttention,1,1,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Melon-1.0,44,grid,Mean,7,7,0,1.0,0.0,-0.33783783783783783
+SingleAttention / Melon-1.0,44,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,-0.33783783783783783
+SingleAttention / Uncertain-0.25,44,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,44,raw,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Uncertain-0.25,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-0.33783783783783716
+SingleAttention / Uncertain-0.25,44,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,44,fixed,Mean,6,6,0,1.0,0.0,0.6756756756756757
+SingleAttention / Uncertain-0.25,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-0.25,44,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.25,44,grid,Mean,6,6,0,1.0,0.0,0.33783783783783783
+SingleAttention / Uncertain-0.25,44,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.33783783783783783
+SingleAttention / Uncertain-0.5,44,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,44,raw,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Uncertain-0.5,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-0.33783783783783716
+SingleAttention / Uncertain-0.5,44,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,44,fixed,Mean,6,6,0,1.0,0.0,0.6756756756756757
+SingleAttention / Uncertain-0.5,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-0.5,44,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-0.5,44,grid,Mean,6,6,0,1.0,0.0,0.33783783783783783
+SingleAttention / Uncertain-0.5,44,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.33783783783783783
+SingleAttention / Uncertain-1.0,44,raw,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,44,raw,Mean,6,6,0,1.0,0.0,-1.3513513513513513
+SingleAttention / Uncertain-1.0,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,-0.33783783783783716
+SingleAttention / Uncertain-1.0,44,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,44,fixed,Mean,6,6,0,1.0,0.0,0.6756756756756757
+SingleAttention / Uncertain-1.0,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Uncertain-1.0,44,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Uncertain-1.0,44,grid,Mean,6,6,0,1.0,0.0,0.33783783783783783
+SingleAttention / Uncertain-1.0,44,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.33783783783783783
+SingleAttention / Yoghurt-0.25,44,raw,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.25,44,raw,Mean,6,6,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Yoghurt-0.25,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,0.33783783783783855
+SingleAttention / Yoghurt-0.25,44,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.25,44,fixed,Mean,6,6,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.25,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.25,44,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.25,44,grid,Mean,6,6,0,1.0,0.0,0.33783783783783783
+SingleAttention / Yoghurt-0.25,44,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.33783783783783783
+SingleAttention / Yoghurt-0.5,44,raw,SingleAttention,0,0,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.5,44,raw,Mean,6,6,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Yoghurt-0.5,44,raw,Projection-Sibling,9,7,2,0.803619384765625,0.6756756756756757,0.33783783783783855
+SingleAttention / Yoghurt-0.5,44,fixed,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.5,44,fixed,Mean,6,6,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-0.5,44,fixed,Projection-Sibling,10,7,3,0.629058837890625,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-0.5,44,grid,SingleAttention,0,0,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-0.5,44,grid,Mean,6,6,0,1.0,0.0,0.33783783783783783
+SingleAttention / Yoghurt-0.5,44,grid,Projection-Sibling,11,7,4,0.480682373046875,1.3513513513513513,0.33783783783783783
+SingleAttention / Yoghurt-1.0,44,raw,SingleAttention,1,1,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-1.0,44,raw,Mean,7,7,0,1.0,0.0,-0.6756756756756757
+SingleAttention / Yoghurt-1.0,44,raw,Projection-Sibling,10,8,2,0.8145294189453125,0.6756756756756757,0.33783783783783855
+SingleAttention / Yoghurt-1.0,44,fixed,SingleAttention,1,1,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-1.0,44,fixed,Mean,7,7,0,1.0,0.0,0.6756756756756757
+SingleAttention / Yoghurt-1.0,44,fixed,Projection-Sibling,11,8,3,0.6476058959960938,1.0135135135135136,1.6891891891891893
+SingleAttention / Yoghurt-1.0,44,grid,SingleAttention,1,1,0,1.0,0.0,0.0
+SingleAttention / Yoghurt-1.0,44,grid,Mean,7,7,0,1.0,0.0,0.33783783783783783
+SingleAttention / Yoghurt-1.0,44,grid,Projection-Sibling,12,8,4,0.5034446716308594,1.3513513513513513,0.33783783783783783

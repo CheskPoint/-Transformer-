@@ -1,4 +1,4 @@
-"""Verify the course bundle and replay the frozen evaluations into a new directory."""
+"""Verify the model bundle and replay the frozen evaluations into a new directory."""
 
 import argparse
 from collections import defaultdict

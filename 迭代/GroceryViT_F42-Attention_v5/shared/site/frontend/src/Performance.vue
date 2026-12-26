@@ -171,7 +171,7 @@ const sourceList = computed(() =>
           <tbody>
             <tr v-for="row in comparisons" :key="row.model" :class="{ selected: row.model === registry.default }">
               <th scope="row">
-                {{ row.model }}<small v-if="row.model === registry.default">课设默认模型</small>
+                {{ row.model }}<small v-if="row.model === registry.default">默认模型</small>
                 <small>{{ row.mode === "fixed" ? "fixed" : "raw + 父类概率聚合" }}</small>
                 <small v-if="!multi && row.version" :title="row.version">SHA-256 {{ row.version.slice(0, 12) }}</small>
               </th>

@@ -22,7 +22,7 @@
 在原环境运行以下只读检查。
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\local-user\Desktop\课程实践\GroceryViT_V3.2_Core'
+Set-Location -LiteralPath '.\迭代\GroceryViT_V3.2核心工程_v3.2'
 python -B -X utf8 .\web_v2\verify.py
 python -B -X utf8 .\web_v2\protocol.py Check
 ```

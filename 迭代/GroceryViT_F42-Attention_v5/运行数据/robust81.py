@@ -18,7 +18,7 @@ def read(path):
 def save(path,items):
  with path.open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.DictWriter(f,fieldnames=list(items[0]));w.writeheader();w.writerows(items)
-rows=[r for r in read(root/'迭代/GroceryViT_原始课程工程_v1/results/p6/manifest.csv') if r['condition']=='Clean']
+rows=[r for r in read(root/'迭代/GroceryViT_原始识别工程_v1/results/p6/manifest.csv') if r['condition']=='Clean']
 assert len(rows)==2485
 subset=[min((r for r in rows if int(r['true_f'])==i),key=lambda r:r['sample_id']) for i in range(81)]
 m,ck=load_checkpoint(base/'best.pt','cpu')

@@ -51,7 +51,7 @@ F42 冻结，原始 resize 518×518。网格按输入和 patch 尺寸动态计�
 
 续接文件 stage4_low.py、src/stage3.py、src/spatial.py、tests/test_stage4.py、configs/stage4/S4-ArcFace.json。新增 stage4.py、stage4_domain.py、src/local_pool.py、src/local_stage.py 和 configs/stage4 其余独立配置。src/risk.py 增加可选专家融合。复用 stage3.py、src/pooling.py、src/stage3_eval.py 和历史结果。未覆盖旧实验。
 
-从课程实践目录执行以下低成本命令。verify 与 audit 要求新目录，sample 校验已有缓存并跳过有效分片。
+从项目根目录执行以下低成本命令。verify 与 audit 要求新目录，sample 校验已有缓存并跳过有效分片。
 
 ~~~powershell
 Set-Location .\GroceryViT_V3.2_Core

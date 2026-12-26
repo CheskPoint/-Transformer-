@@ -2,7 +2,7 @@
 $versions=Join-Path $PSScriptRoot '迭代'
 $shared=Join-Path $versions '共用数据/GroceryStoreDataset-master'
 $targets=[ordered]@{
- 'GroceryViT'='GroceryViT_原始课程工程_v1'
+ 'GroceryViT'='GroceryViT_原始识别工程_v1'
  'GroceryViT_V3'='GroceryViT_V3.1核心实验_v3.1'
  'GroceryViT_Retrain'='GroceryViT_独立重训练_v2'
  'GroceryViT_V3.2_Core'='GroceryViT_V3.2核心工程_v3.2'

@@ -60,7 +60,7 @@ Q = [
 ]
 S = requests.Session()
 S.headers["User-Agent"] = (
-    "GroceryViTResearch/3.2 (academic dataset audit; local course project) python-requests/2.32"
+    "GroceryViTResearch/3.2 (dataset audit) python-requests/2.32"
 )
 
 

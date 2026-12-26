@@ -1,1555 +1,1555 @@
 {
- "迭代/GroceryViT_课程模型对比版_v4.2/course/evidence/38936c39c1-samples.csv": [
+ "迭代/GroceryViT_多模型对比版_v4.2/course/evidence/38936c39c1-samples.csv": [
   "GroceryViT-v4-data-01.zip",
   "cef9df1997af19f34fca4ec9c061e30b7d21c4dda842c130ac60ec2251e9a80b",
   3754054
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/course/evidence/70cbc77bec-metrics.json": [
+ "迭代/GroceryViT_多模型对比版_v4.2/course/evidence/70cbc77bec-metrics.json": [
   "GroceryViT-v3-data-01.zip",
   "85b4ca2619ad197719518b17c0f4de68c318d432b8d1636d6d3b347478c6000d",
   535214
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/course/evidence/9676d93e18-samples.csv": [
+ "迭代/GroceryViT_多模型对比版_v4.2/course/evidence/9676d93e18-samples.csv": [
   "GroceryViT-v4-data-01.zip",
   "89dced8486ccfc333a01ead89235ef880598ade9b356e27dc0fc8d4483923eb8",
   1341429
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4b582a863acd22207e2e5641e42e4b8bb049269a122be806e71888d334d348d5",
   15463
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "cb1d383eb9cd563829aaf226934c9506b7af95cf8e4294592b38b8af2d02849c",
   18798
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "0912d296d327103b11e439f1bd86c180f3c5ef98c112631bfea89ed0283fb406",
   14643
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "81a005000c9c817e5cb860b1ff1fa7307d29488d2ee8bf656397d9f57217a438",
   15705
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8b701b1aef2afd3bdaad66ae6d6ef88acaff59c8b5f2a7e407906b1c3e3197a7",
   10972
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_006.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Golden-Delicious/Golden-Delicious_006.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "68e987cb08c10079ce578b94cf39d1adb04619e7ed6eb4c8759ce9b8ab6f6de3",
   13493
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d31a40c3c739ee57e2032b34ff6bac603cd7578fddf9c1f50701a82209522c04",
   21631
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d8a4f5a5ec6b34b1af25316188cf41c23930387968b76957ca41b681841730a3",
   23157
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "caff798aabef2d822d2cfc1a2debc9511c77b1d66e2415a94ceab59817cf33f0",
   20581
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "20121f5d5462af2f9e0711362bd3c7d123358a9366a0dfc088dbd7dda682c093",
   21438
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "cf984e690e7a8bdbfaed440e2a3ddf8dd38d9f247ce0003eea1b52040f1a6515",
   21868
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_006.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Granny-Smith/Granny-Smith_006.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a89d1dc18baef1c48fa07816adf8fb36ceae0529f94ecca6aebc77b87009a505",
   23503
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5bffb84bfb6ca72b3b1362cb6cfedb5afe792181b4fe51d8e60f5fff5b7eb697",
   18392
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "89e05f999ed9984e5f78aa6a77653325fca77ba721897e04b86adecd0602458d",
   24444
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "06612eca1a764106845e6647f7226a85f9a66402bf081f9a31200da2686a5189",
   22432
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "379433ece648070bd0c9f1595f029f313f88ac32b1c6440dcc785cf2f315e36d",
   17800
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Pink-Lady/Pink-Lady_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b083004cfa9d1d254cfd4061e9463e4b7bab176e2bcbd83be1829d2a8de42b09",
   24863
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d8f973caea8c32fcb4a136d1728ef8a1010dd831bc281e64e61ce1685eda1e18",
   22315
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4b3e248dae04ae0a549b254e18947b1fdcca112a421153177ee3f0bdb595c687",
   25847
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "721620d512404000602b200c2d7b1a335997ed63c207b65fb9ca4f299d89607d",
   20133
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7a6a00f3fb66f96b6eaeed17aefb1f08cd9e8ac2134c78b149281da6782a4eb8",
   21282
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Apple/Royal-Gala/Royal-Gala_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "45358a47c1ef9f22c4e94b50a76b63c0699abc675d324ad0a32af70d3a4c0487",
   21352
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "10b874e15ce40229cb3d8178ea8040dddd7b0b6b9242e3122b3f4be1caa69171",
   23071
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "6f8fdc2383a63d58258054d6f9354f481287edecf4c563411eb35e47ef055263",
   32307
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "286b7a7d1abc60bd86a5b1602a8e63559f01acf3d8224a976ede7d08c6b6f5a3",
   27388
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9a6eb4a044b8711429870dc723bbc70c03abb716a2f30bc365693dec0aeeddf7",
   19600
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Avocado/Avocado_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "832452b0d9cbf892f48b525fe7a92fd1448f17a86b998a4636dcde4c7146a1e9",
   28493
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "19f95b1af7f8686d0f1639163456ce42fcecf4f06f15c84f782eb6c6de57ef57",
   25548
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "57cbad067fe08948f153e36aeb481be39a03b95fcfd20cd71a03dd68d0198391",
   23432
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a2f02709a5d104105dad3b9dd519666c887cee0ac74a4db60f467b5d2ff322a5",
   19173
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1293bcc983e7a2c1f88be40f41a7cb2ea4acb89d11e4a13d93fe4748e69ee999",
   24463
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "031d632f2fad75f2d130bdccc0103bf409c5bf4c45a2edb0b60bf9efdf2495e4",
   21904
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_006.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Banana/Banana_006.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9d0d9c8ca7909c5fa3dde1ce5abcf1fd18d85355ad48e55f3e90921671b62f08",
   23581
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e126f7b6ad77c6b54d1abc57383114027ca54895b7cba646d6599237795d7c36",
   17641
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "504239a9cc3e890f19bdde8bc08e2930a38b786dae2c1712fe2ac598be876fc7",
   18678
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "18e8306f99e2d376c3915a2bd8c18740bd1b3aa119e23ffd3c96fb873fa1d32d",
   20597
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7396cb41c502838f86a77c14c381cf6c6ed3a1a64a7f9aca382fcac955c1876a",
   18920
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Kiwi/Kiwi_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "ed7f42f4b926557ec2864f2debd6cda53a189da62a3b3a0fe459022f499b6a39",
   19813
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4480ae2ed19e30432822bf2dfa4d339a259806b22bc5fdaafd3277f61ec0d454",
   20884
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "988e7abf32d943aadbbc6bb1f16dbaee56048af7bfe705b247da18d8eba5c78c",
   24849
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "12e49883bec8e7a8efc5af878a92e79f07eea06eb0a0086bd18c87d1115750fc",
   22559
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9d5129f3683075024ae0684deef8788f89a081b1d8d3c6297b021e703b02b093",
   21120
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lemon/Lemon_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e170c56c2e3d4f4a47a3c66d590d762e4fc150bbca5cbf902b79f90df95068b4",
   27026
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "01131a46908a9320faf17af51560c315deca05a4140f030d8830966d09335f4c",
   18457
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4de7f5ad2dfd69b1f53fdc6bf02872814cb610dd39fd014fbf7a3979bb506991",
   16897
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "3fc2f62854a2287cae1d6732bf8f419b56e847525771fc763f679ade94c7b864",
   19533
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f39af6b2f0a068289dd2f761ba830348b23e5e8960c3d969c1e5159b518ee7be",
   17250
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Lime/Lime_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "06e485d5f6ad5393a094672df11570cc0aff8694d2e6e7c7da2d86925204b3fa",
   19315
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Mango/Mango_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Mango/Mango_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1b850568c3e63f7f478cb2b883e09d2de25026bf6f6e036b8ccd92bba687976d",
   13235
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Mango/Mango_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Mango/Mango_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "eed5755a71bc1047017ede447646dab91912a7a338f8a2b42d912fbb7d470403",
   15470
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Mango/Mango_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Mango/Mango_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "024ee4180ed8923e8f2f4acf30f90cb899d0e6fbaeafb20393708d1ad2229896",
   14178
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "711f1f2af95b86c0fbc74ef362d3f34ae9c260502ae4c95ec354d304aeced8cf",
   17841
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7a0ce7ac64b900ba409146225593f69ab6c072ab19ae1b85ab3b36def111c46a",
   18355
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8ec09d9ecf12673c4b4de39533b9ccfcd7cf9c76b251e6644c6c5c15cca128a2",
   19026
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d098d90828a91df3a5c0330522d0c11b85dcf1d7c9174e31aff92e6bf81c1709",
   20548
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4eb1d54ec50e34e30d47865780c442250dadf9e04c3166aa97b31f910868b131",
   16255
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_006.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Cantaloupe/Cantaloupe_006.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8fdd39977fe886edc4de0f5112914ab4f73d1538fc51be518cf0fc1b60d5ca08",
   20080
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5daa03819ac34dae24f949b84057a6dcd8ac83d6e77bb999012667ce7cb2c1c8",
   11983
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "16c8aaeb6ff0e2ec59e59031855e4b6e267f271ed96f4b45bf7201fc38e4dd39",
   11972
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "55cf1ebbffabcae5d871bbeea292daf5288773b79dc797cc88dd46de1e998879",
   20422
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "42f0b53beadf0b59271b66a4310ec939d741ffe9dbb82d38720f6428467eafc6",
   14564
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Galia-Melon/Galia-Melon_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c039d8ba5e181208882e5dd187bc593df72875ccdba5268827c691f6df498f36",
   15445
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4676d6fe46210d223f5afd51b2ca502ea86e033c5f3504eae2019790ba152382",
   19028
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a14503696b6377f3a63d3eda6c8b3e63b43ddfd3e3a2ea4483536abe8526cddb",
   13576
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e2e20d5be1fba76b28ab608b0a8f177992b64925f5fa3c6e0344d783a67182e9",
   9956
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Honeydew-Melon/Honeydew-Melon_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "07b7587cb6db30f690af63916e8aa55e3c5875bb67c25745f916354e078aeecf",
   19779
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8635df845ebb92235360206b73f9da3a4443ed755faf741303ba97ccdbb6cbcc",
   24288
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4ecb6e952cce66f793deac0a1143a783dba544fc5d966cfba7ab818fd93648bd",
   21359
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "582dc8d7bf037d255e85a7526d2f0a1500e8fb07482111248be2072a4b95bff7",
   18506
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "13d83c46ad6d7db85870a25289cf1ad382d96403991e17f5f1d21134618426de",
   25276
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Melon/Watermelon/Watermelon_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d09482d11b4efcda20c3e644dffe81f60f1d7a7c001b65bf6f043bd8076d37fc",
   23589
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b8f5eb13f0b605bf5c140d3e1f2eedb75c21eccebf03b10b6838bd424e562dde",
   17402
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e1d474ec4f3e6ce56b0c87d9aa0d3c6f8eddb8441b5779e731129910f6a30278",
   19170
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "93f41da573622c0865d36e126f2876e11fa06298898a4d7bab955786e6a33dae",
   20887
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "0bb22a05160c3009ed40e5fbc7eb732890dfb2b28049f9ed2b01c3c53681db3e",
   22524
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Orange/Orange_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b749e539ea8b98b2b68ec5c5502805a2dccca0cace795f573f02001f47d30df1",
   20112
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c8515589c5042aff997df3cb1f3e04cf580e889924b9c4b2693e9c9785c38b6a",
   18458
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c43a16202f7967902b59214029bf013a41c83b84be1c9d0bac8c7cea964e2e92",
   20055
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "44c2881bf3b86467b4e40d45e6420d4df13a3740200be102e3cfe6b0d9f68f8f",
   18885
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "47f7e8acd21332a4b71d3a5c0dd024598752fb95a124252feb1cdac7461b69c8",
   15866
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Passion-Fruit/Passion-Fruit_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "526a9abec335f446de38ad7bc11743aaf4d34d12c52061c0ac2e0ea0e7380395",
   21168
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "abdaa9ac7b713b54a6b55b2ad54dc31d4200053f9300ac0a6f2afa5d8c971038",
   16249
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "99654ca44aa39a559ac68b9e49b3f0b165a6f4c8eaa9dc5895d999ac600b44f9",
   21568
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d934bb060deb07feac8d99680cfb881cbc2487c154f5a6cd51fe47a81a9e80f6",
   19227
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4470ac561de6ac6f9679998c1e8ffc7853b164575bf753ea703f6acd773d3f6f",
   22053
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Peach/Peach_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "cb89460ce29b3073690b0b68aaada52a769e703e6c74d7baefc165c330ea12c7",
   21826
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "75ad90a4b4f17944937a1ea219fdb779c03664d47efcc306dcb74ae6ca53b6e8",
   27476
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "66ab77c0509720debb775a876df53859757833a10838ad1657f817770e8bf247",
   24204
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b0845d401141eeaa1d46538d4945330be9d1ea63abddd3f8059e8ac24790edc3",
   23157
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "54b2a9f95ddffab6d82fde6a2a553ea61124acf257d74723bc47d285d75a1928",
   19266
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pear/Conference/Conference_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "129d4025ad838ff97a786fc9a64d003ccd622473e38b8d13217f03abbb069e18",
   19274
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "735d60d227905e3f235acabff5cb89137833f62be3ca115164f0c648ce288801",
   30245
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b16fae42a86d1e570b4c658807d1d46868012ddb39e85d3241939bec75ee2321",
   35581
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d62ef02cae4a318ace2be91ceb66ead348e16c4f3825a525e06f4a271eaed1a3",
   33440
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "fda07edf890dc9274e358de03ad955361e1c1e5031a710d249569331d5860a30",
   28366
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pineapple/Pineapple_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d8dba2a322ee91f98951c394f650cdc1274c4bfeb269532a949952a2cf1b0dd3",
   33789
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c9b287becde8d0148aa1e9ee9cebbff0e69083e3f4ee141820aa0ba569ea8f12",
   16177
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9d500ea7aa568d5282ceb7d45c62c908497e8fbaf671cd336c9a20502b1bb312",
   14587
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "fa12fc5e2d495d755b533e054dda8cbf1462393caa8c83364f88c46e6972cd63",
   18104
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4cf6b4000aa8970c5a95c9045cef12a323786305736728c431d2dd0441706819",
   16872
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Pomegranate/Pomegranate_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "92016de786803708e511b6ca0b47d760ca6af1c0196ffd87e2b77876ffcd6e9e",
   17590
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "441ac86cb2b3ab7419253c1445431350073721ca27b9b41a3052985f9ee1d9fc",
   16400
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f24edf4f4b70234983236d4bd910256efa471fce4c98abdfbdd7bc3cebb24a44",
   20050
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a48b679d4d17b77fcf616b933f39a1a075a5bcd288a318446ccbe5e15fedfdd7",
   20568
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a509dfba344aa9fbf12c978e96da74210bce14769e2d22711ca60fc5203ae0b9",
   20168
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Red-Grapefruit/Red-Grapefruit_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "382ff50264471ca0df60eb5d5deb06a96319ef96fe6cac177604d864acede546",
   16552
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "358418a5544b198a2032f4bb02c03323901bc3c6d689b8b8367757a4a2d733bb",
   20526
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "32f7f12b6659957868366d386906d085fd7dd7036d594fe6766a4c0791c56981",
   21485
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f3dc4fb87b2a9d5048495807e13c9f3beec13e8d195167db4e9ffae2de6188c6",
   21226
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "486a9da5f2b8c6cf673ee5fad4d8481d86653fbb66131eafa4f33ab21dd65d0c",
   25301
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Fruit/Satsumas/Satsumas_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a6e1996d9e966be1bea96258949416c0dc34e3ed9f7768bacf9c39c937ccd620",
   23253
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f176237433a39ec4cf218dc33e59442bf4e346446fbe0c69d84df0618c094a7c",
   24144
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b55aa6931043966825e16794f481cfbceb62ba01059b906066fac56ab8717f89",
   24785
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "fddf263f5a060c9137a742f7e8b721cb440c069d5b6c6d3341b46a24f1590680",
   21837
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Apple-Juice/Bravo-Apple-Juice_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5562c2d061798479d3d0c5b806d7203227c3959617d6f88c8a2421adcc6413af",
   20444
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "674a95561f697cd5329348ead5cd9b9e8161847a7e678326e7cbee109b7d8fed",
   18752
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a0c3807bdf32015a168ba9d8a1f538b6ad0f31b38248a05f35a56d107d2d7f7e",
   23275
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "6ce02f53c2dbe8e2b39944f6cae8f73ab4ce5c2661a3b6147c54729af66f11c8",
   22472
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "adae322b9bcf0d0736cf1a8a888567367dac94c2b9adc1e75712fa13e704fba4",
   20640
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/Bravo-Orange-Juice/Bravo-Orange-Juice_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "926d3f2ede21ada4a7b0d7dd60ee9ac878403a3d1eb496e603e63d2314d4600c",
   21811
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4165c3084c36a0603cca6168952308360637c0d178f827f4c804356dd3991c9b",
   25646
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f5051455b059d45a0f0b55c3779412ccfc35590984aa1d89d5c3e8dcdc5e6cec",
   25765
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b1622bd1bfcf1f0c1b4b1bf9e6a4007c45c0051ee964985f708d04be15556268",
   27271
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d67c4857ff48a123fb8219910b86e81f510015827a4a210b24f21ebea39760dd",
   25029
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Apple-Juice/God-Morgon-Apple-Juice_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "db2e25d2107e8bae26584cee6197861e8997b42695a85fa94b17d34f9d3539b5",
   20966
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8bd340ca8f6390a0623f5a572cff0aac9ccc9b34068e566df301c455722272d7",
   25664
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "205d2d696e6681d16f853a11c6bc6255490c6d8132efc4465b1fb0914ebb2e6f",
   24374
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "6732a659bb1611da1bf5b375ba7a33069cec5fb2e6de55110640d5d4027f5c37",
   24141
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c8dd52bc9e72c74d6b54e11b36ba037272fcfeead41e0015402b888320c9bca0",
   23951
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Juice/God-Morgon-Orange-Juice_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a226dc33b7303f92269149a07aa5f8ab06fc97aa7a42766b72d1cd696c27a215",
   23910
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9b0722313c22d735cb95da08c8055917b52f46ec32e38c8f7f91637fd1528e99",
   22468
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a1646a2d5ce6702e7e312c505206771d992c18df919b1a78f2f270340c28e781",
   23371
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1226d70492ade8f1d4ad89e5e05f28958bbdc93553bd5f9708cc1e20ce205e2e",
   25596
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d9a6fc701c6802411851cc718b106c81b98726b78ced64bd68601eec7430a7f7",
   25544
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f7bc4be26d73872af56d07102b56ed5779b5b8fe44b577e8ac386b0a38a532fe",
   22629
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_006.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Orange-Red-Grapefruit-Juice/God-Morgon-Orange-Red-Grapefruit-Juice_006.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "04c7eb4102d97031d2c61086cdb0464be1d53b5b1fd83aa90048d471063059a8",
   19707
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b109012b3d6fb0848feaf1256a667b17337d024204b1c6978b20f865a416b840",
   24830
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "628165a9450f6c0e35786d31cc955ad39ff0748a45f57e5d10e7f98c80e168de",
   30981
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f6b933f566bfbf63044785c89036542f38553fc59db6c651b27ac6ac820fcf6b",
   27030
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Juice/God-Morgon-Red-Grapefruit-Juice/God-Morgon-Red-Grapefruit-Juice_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8819d1f20dc7a3345bc73bc996bfdba1cebf50fd93b06bfdc7b868f715a726bf",
   24032
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c3e59d2dd4f1f025b6312be745134d55c7dacc2574960c3aea7d7b794ebff994",
   28171
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c0ff91372a590d8a5ac36f441fb293bbdb9c709d9f198999039936471b66e547",
   21422
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "519ffdae076975d4b28920e9aeb4327730a4a9488c77f04692f710d54133bd3d",
   28564
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5123d58ef5dba01193136b177e45eb6e2fe13b5903afcc3bf7a765c750712275",
   23076
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Ecological-Medium-Fat-Milk/Arla-Ecological-Medium-Fat-Milk_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "09e3bb602d62b65682031bd61f12eb9f0ad6c90911c9afd746f774369c664534",
   27263
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e1c0c8d67e964d879fcd47d3936e9f599663fa6d3c1805920dbcbcd1f6d229f4",
   25025
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1e3dc86c4aa2a7c47f13871ccb8dc2f37693b721f5b2bba11e234d69d8b67298",
   15955
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c21ad1763a70603df23857d582bed495629ef48c17cc3a4408af2c92a858977f",
   29918
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Medium-Fat-Milk/Arla-Medium-Fat-Milk_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "aca01d5048bd8618f4353064b4afb5c98237a92eb8f8473eed7bf65b284e89e3",
   25524
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "477d256d609b33a2f7aff168d3c31619f89afdb0442a843c70915e70eb542981",
   32825
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1259508b138eeb1a6cbdcd3dbc247fdb09d9340f70d29e21faf70ef24dfbbb54",
   21284
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8cc80065977a656abe3e734756e0c84d9f976362053f983e4d34558d6b0c4269",
   23982
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "698320611fba4527c26a430acd213dc65d0f717da77a29d1d2bf2f765f8ef1fc",
   22605
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "0a3bd8edacc31a45ae55e898a2c45c1b26c1a94e57d54ed797268090093aae97",
   19102
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "df49b37415665d5427e74e5bee2a1c0feb31cd8de2ddf2e35ad06a400cae3faf",
   27387
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4e551b43eca22550bad83c415398ff6830dba88735427a6f6549055431eac99e",
   29076
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c2cb99410e2d3b67ba63f5a2c15139f3f793d25f52a31ce3fa42e621fd2698b4",
   24306
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d13a9a9bfbeb866e224e8321b8117b50eb6d9b121ec0afcf0f9e2783101825d7",
   27281
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "ee87a87d0c38ff7db606ebb482245f0a4114bc3c3cf879aa69a7777338bd5073",
   27366
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_006.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Medium-Fat-Milk/Garant-Ecological-Medium-Fat-Milk_006.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "26ab4039914b0308e8197142945cf04833aada356fe4413fe66d642f5fa08fec",
   25463
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2524a699ea6e65223f9f77e42b98c3665399e77c1a192bf9c658641a478a4374",
   23599
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "dabec3a7533d2439c9f6cf5246086a0525f7f017c6eb53e0366ea33b4add7f09",
   21837
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9fd7ec2e21701ef7277d5ad6cdd84f90193bafd0412da543ef0697ffc5349486",
   27535
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "457e40c52d5b7f01d329823b60e09958555996a28e5b9e4275a5d311db37843a",
   28137
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e4e4a34e3d8f4c7a9865b2fd18ab5f0f6832813363e13b3fcd6ebfdb96f68edd",
   21029
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_006.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Milk/Garant-Ecological-Standard-Milk/Garant-Ecological-Standard-Milk_006.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d718c2cfdde64123c7f966d0c576fed82bbea376ef37530ee400230725ab1596",
   26808
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "81c7cf0a673f68e590332febbe7cf684aba510cb12152b6a03278128176e52ac",
   15875
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "bd72df636a6c94f1ca2b78f55e05824102b7e473dfa06cdeb56beb72e3630600",
   22431
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2c3bd8ce29fc55bbe2fabd3de80111cdaa597fdc4068c7f41a8e2d4ea2a3b52d",
   21780
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "026ab20aeb4b878e09c5616a32bf5616e4631fcfa87d0688fcb7681943847268",
   17933
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oat-Milk/Oatly-Oat-Milk/Oatly-Oat-Milk_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b0e0a485d490743ce381d8b82b46081312518c0e01752f52f2b798540ad4b37c",
   22815
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d8ddb70aa4a5447ecf4a816ac9417cffc79bf06b8fca112fda5b7416c97ed44f",
   21314
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "fcc82888c2b357a809bafc61dab85fccd349a6f0cfd2f3e07a96e972c24e290d",
   24144
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "12a623098e587f573a792297a4bf88036466e402af24da8731f85d6347d6f15f",
   26866
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "45b0cbe8bc9a8b7ab786fe6b93830c26f400f7bda25018f110d2689a09d12a6f",
   22319
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Oatghurt/Oatly-Natural-Oatghurt/Oatly-Natural-Oatghurt_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f1fa7065ff7db2c8d4fb799bb46996299b8231529b02d2182614b8f8bc58f2d8",
   24304
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f54bd3e8f8b5a11bbb9f5f23af9b32119d55c739f5cf299d5c4d6af7592d0170",
   21839
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c1b2881802acbeb45db82552067d3ad9b76a949e14d736895fb380a3b8ba253d",
   22230
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "361dbeb8d9ebbe925978d3f50ef7c2dc14bc8970bbf56dad02e8d603b89e4059",
   22781
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "da562190a77d92ea5bc9683532fbc1573f1dc37de7448b53942238644ac8dce7",
   24006
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Sour-Cream/Arla-Sour-Cream/Arla-Sour-Cream_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5436d14ca6329fe62cf56f00b39a7440592b3fda0354247bb7e9fd4e6f3e0b56",
   25967
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "32158bbb4f6731c786dd8d3d06338793eb3f321b7f9dadb220b634a49cb209b3",
   21921
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1037ef35bda2fa99fff8f05e80984af303d17b0cad9ae34231e8e7e6c584d741",
   25148
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f4f64f4cb4de0a3bc6b9ebd477e8aa14983c573778ed4d6454ee89f3fd4b18f2",
   25489
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b58bc24b45b1ae58f4d9d230dec30d382d76ae4905a127a228b8a2cdcc31159a",
   25927
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Blueberry-Soyghurt/Alpro-Blueberry-Soyghurt_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "3a36ade41cbb444c3376d5dd4b03854dc7aaf256364898327800e050b41f0cb4",
   24187
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b32300e1d26f322aaa4a1208b29c6078df6603cf7da53a3b7b6d8f33ff34a134",
   22642
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5099f2ba0c4bb403410aa253c4c2cd80bfdde7dfe7683b013c542cfb3ae4e028",
   21847
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2e2c4e28edb536d926334e6d1d5b6fb18eadd8c5090e99af2fd87e0ab6b8318b",
   22913
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "99fa42323080fda3b3efe176b193a4728db43ce49ad0efe33e7df6ea88328896",
   18513
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Soyghurt/Alpro-Vanilla-Soyghurt/Alpro-Vanilla-Soyghurt_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f68584265b1491addd907afe80cc523ca4f8742cc854abf2ff43fd6f9843e77a",
   24439
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "6cd7403ec32c69c343f27220f7c752d0e6dd53fc42663acfa19b0e6f3ca61c4e",
   12898
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "dda1e092b9505d014354b37d8d2958fb6395e602a5f13a64782ded95be4800e6",
   23351
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b12ad54ddf3ed4ee9356ffde90cf8e5c805420a89c2402955100e7f84e1ea177",
   21337
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "04f2abd59cdd1f8e9cbe4acde9ec5a503ba2fb599dd739196cea3cb025c362d3",
   19371
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Arla-Mild-Vanilla-Yoghurt/Arla-Mild-Vanilla-Yoghurt_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5d05f3882b59c590a1e755f3e3ac8ca888f86949bc3bc3e78aa1ffd49a690988",
   20021
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b4aa67673fd3851987ea5365b11f31e829e301a3d670fbc86e4387c320a2fe2a",
   25824
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "c6a83d9f026788e8fbd560b329835a9c298858bb2c5231927ba1708f59789737",
   24577
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "6e534756d2c75c92182827952d17ce8d1183c74ef948d6d71ff32bbf1c0086d9",
   23819
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "73b31b1c245804595a3ff0c84b835423bd427801b2b6bdabbac4baa62066920f",
   25377
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Valio-Vanilla-Yoghurt/Valio-Vanilla-Yoghurt_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "bf1b463d3d139ffb15af1765ebf5db2ef4ec2cbae321096757362b9fffef788a",
   23856
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "37f2ab9293a5cdf21a721b55ced36adddf0b27da33620ab3bcfc94ed879cc219",
   24035
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7afa0271dd1247a4bcdeebb2bf496ea4a571603a766e7846224487e1f427a11c",
   23631
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "29b8e66571b5ef6e718f082f0ff1d8cd8acddb96c0d640a2b4fe42c1b5c3516e",
   20325
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b0f91a297a67ea6a7117d4f8c1c4707a6a84ca9f8ecea34ffe5dccc7c45c9965",
   23974
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Strawberry-Yoghurt/Yoggi-Strawberry-Yoghurt_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1a7b090b6fe13d8a35e5c67c4e493e86b116fe554eb7732cc7c8cede11a77369",
   19290
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1f28af97d64bb4c11af9cd14f3c806d7fc8b713cf317cfe0180dc9c9c493cf41",
   21327
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "805f7f0128042189ea594f5d0eb6915081441f93ce5d9cd9ccb45b3e3fe0e242",
   25279
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9028e339d5894f6819fa0475b1c582fd1b256cd457db09c67b77b29b46f2e5ed",
   19898
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "066e5ed018d26b4842b669d5969cb185dd21c529450d63bdea4b23f1f98270df",
   19468
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Packages/Yoghurt/Yoggi-Vanilla-Yoghurt/Yoggi-Vanilla-Yoghurt_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8badaf5ec1bda8392c4b4143e29c671c249940c3263c4db6991228d2ab648318",
   22326
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "426b82242a6017aa26028c7b5fd6d797226f20a1397912ac17f01982eeabab54",
   19097
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9ee295949e2f44bad0436554604873ed9673f7be1f2b369f975b87cc7082f523",
   21248
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "722978917dc26b331d44a84ea6b69c0cc0fe9092c9589a626a0b69359521f443",
   24838
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "fa253dffd2f85b3f10f28f04342e4261b7e00f5b0430884fc2fbfba6a0571fe0",
   24787
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Asparagus/Asparagus_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "12ef991fc6a5a84a6763404be49002f85923485ded8b4921fd2a2c184ad4ebff",
   28457
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5b72f9d7d4c3df0b3303cdb2810d512aa02d212204e0d55350fadba7cdb9527a",
   27464
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9ff9eff14e6c40c92c2674b08c0e59f28349201f06983a48bdbd50ac41bab16b",
   19145
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4b52f4327ca0d878fa359dce0e9ddb3863c4186b878caf2e947b4664ebacb74d",
   22908
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Aubergine/Aubergine_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "67a5a2659e997755210038e978d39545e89e69adb56b4dfe4d36a8cfc61d5f87",
   18604
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e52c7438d5678341f408ebb16c8f3e712860c2de7bfc66bcdce70ca58352e00b",
   22017
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "ade50fb118b5fb5cacca7e032f32c071e9a8987c78e2f70b19930f11a95fd889",
   18439
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "24fba0f7b5f3c192bf461a0da805621c961be552d69d6312d4b621a39bb03ac0",
   20146
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8e512c016f398578df3d858c6a193f3eb0be997e6caced6a26970291d44df889",
   20095
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Brown-Cap-Mushroom/Brown-Cap-Mushroom_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7317cd53f65a5bcb1adc93649a3be4b6c7d828bdafea5f165f212a32bd3469b1",
   25376
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "40127dfa746c2441d8acbe3e0cc8a0f4298f19838a85506146bcf0b0ac102fba",
   13761
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4f6ffa7d3184661da76c629eb7e7bb3a1b80a4b87716a4f4c5000507f566f339",
   15330
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "52601b3990dbc9f9dc877e01dc2d9ac41cf549ecf3c009d99cc5906a2853e9d2",
   13994
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "e5be8367a994b49a39850c76910421d17e9765c892e9d0de88afe460f27c56a2",
   14195
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cabbage/Cabbage_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "29eae2908106df96d29c1a210a268cb600eb8cb4c02ea12c217470897e573760",
   16783
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "edec42b9023f5ea8c17d5ad62bc78fcf0349f2050a4afdd2f6d7c0c9fc27ef34",
   24279
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a29d403543edc29eed7aac5fcdb1e0652a9f4e310fa00b0fb2959a109b1afcf7",
   26481
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "692e05634dc7a08180da5489ddc456c8b15cb3c1a9a150e69ca3ef796e06e2c1",
   27303
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "30ceb6eb37e101c677cd05e2d1cdf371ec9f87c21a90d6fb2220d9b7a0e6f1ef",
   21886
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Carrots/Carrots_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7fe5c6dce9ca4e440cbf7883090f4ee435e7da40d9bef7cafb6335827eb2e13b",
   26655
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "02c1363e080c3b4b59a478734c8f30476776f976f5dc2f722e7c3f82ce64d8a1",
   23305
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4b7e8bcf97244b25d02bc25314696267b1a74e33780da30ef5fb1807435f2707",
   34136
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4c1e9d1c0faa0118de548730bba5647467086153bd6c836e511ceda63e5ea99a",
   32383
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d85fa2ce4a9cd44d792035e7ccf8b40e300c52c05da1672d44c0096f5efea65e",
   31510
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Cucumber/Cucumber_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9f5bda4c4ef9b78f1fdae5ca6d7625eec7c598f10d92f1e88329ad8ae2b40951",
   27040
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "466698b81b3d2449930e4740e7ce760693cd79d4c4246544eb156a42ccaa088d",
   16790
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "53c0a660673795be2a4baef996265f0f1bf7e7a1cb49f141c8594d4be9c8ad05",
   26857
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2ac1c5e47442ef2111e7760c06fde29b42bae63a7be478f5bd8ec212ab7e4b58",
   30443
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Ginger/Ginger_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "41c94d8cf2ee74079cb635a3c786abae322d0b0d66032527514b7b478cabdc80",
   21564
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1a0caf0f54790e2fa39a71eadf8524a3b0e957e56ec4eb6f7374085a05da3338",
   20515
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1d50c542dd8f0236c5f65c65ac0529e60fdb761851cfcb7e42d0a47f14d1146a",
   18731
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5514abbaaec8b71d2eb50abc6d1001723622d089f9a5681524e1e9af306adaef",
   17158
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Leek/Leek_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7c80b0da45f21e3caa3886f54985b91fb7e7309b5eff9a5691f3e04203de3a4b",
   23187
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "daebb5a9e0124351f4f7920a9281b6819cde0f75ce32c86bc486acd86e7a7dfe",
   17543
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "0186f87374f26d04f482b158736252803a5849448f9541af8c7d68574fe4a7d1",
   14426
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8812672f5025014a38882f0f3212180c4f0074c96fff1ee25dd372c2f94df2c0",
   14739
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2185687ee958c425c2676eaf6d09140728cddeef2b56de884161a842fb4661e8",
   19048
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Onion/Yellow-Onion/Yellow-Onion_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "53eb17f2c2ab728f1b95a87d099fc52e517800e6a961d2fd71093bef90931e56",
   11294
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a8f519ca63c89c42b8742d969fdef68c9bdd26159144d6636427c763296eb9e6",
   20779
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "fd2583104196fb26347e05475ad5dcb83d86b05af730bfd0d9ad9eab9e8ff865",
   21754
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "84cb6d536b6825d25416a5692a61ad1e14d22d7745143f9bb0bdab2a8453b8d5",
   19551
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8846bcea9d84239de300798650d873fe8e8f69b9d9fc5e51a28bb53e2f87ffd1",
   22451
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Orange-Bell-Pepper/Orange-Bell-Pepper_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7df601fdcd649c70d861c2ab08fd6e5457b8a498aa32390c036e6ba6396ba4a1",
   21395
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "af34805ec9d9f6a8d4dbe0c80f9b34dc3806bc8e3513fb35e742ddc9f4da8ff1",
   23135
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "6958011e67c32f90762da4f62f41644eb5d86087bfc386c2dac69ef555c05bc6",
   23233
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "0c5f40137db371a013b93d5b3b668ace8d8b3682fccb4d9acf4b79123b42839b",
   18110
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "77b3055df0fbc38752862d90dd947ff96f4b6d8ad07738c6783b426217db17ee",
   22889
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Red-Bell-Pepper/Red-Bell-Pepper_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "a0ff36f318b357c235e013d25747351a6332ea6e832641c27f4ef0b91bb50161",
   23070
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "fb2b00f413a4284a403fa4765986ab480f37e59beeebb6b86f21017256c7d183",
   21985
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "673bb038bf1f249c2e21714dadd0e840509ea822a5015b1d25f9fb0cafd60d17",
   18426
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1fe3ee3d5b27ef715ed6592ca73dccd3e1376b0ec1cb825052060c0a0ec3d0fd",
   23539
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "614d77a0f3864037cc890752e8fc36fa85d1cdcbb2838b52842332d862e43601",
   23586
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Pepper/Yellow-Bell-Pepper/Yellow-Bell-Pepper_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "8cb2f76e919b8907786f70b74168b884c02d537398736c53dda3372e473537f7",
   22513
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "4cc2eb8e42d085ba92ad598835638184f37dbbb14187e81d97fb266e3cb5598a",
   18930
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "0d1abc74701288903335f6c0924682ea9b0a5d7a0fc8393dbd9745e7cb23b802",
   10442
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "5213f3244c3a34e6663d65645437c5e95e60eaed3911fd2470985a59bfbb21c3",
   18447
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "53a79f6a28117e490a8368d13f2f43212da19f8ff5aa0c210dd70bbf97a39579",
   20827
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Floury-Potato/Floury-Potato_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f241a1dab6dbc13fc4b3859dc81444ae6d77e5f3c42a1a61657d8e877a15c812",
   15609
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2fd1bd7d1c317cbd40eb53d521b5fd1a4e995ffd84278ac3b8c6bd6d54188416",
   17894
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b260a808fb9f646e21bfca74a44cc37fa613b285e4822ecc6d9c89f2baaca29e",
   17461
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "1642953a9945dab844b97baa4e2560601efc767aae699d14307335fb0657c3a7",
   21963
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "649c4d383cb49648dd113272ba6c92f5d4f25da49d74d0dcac56bf141957d44d",
   14871
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Potato/Sweet-Potato/Sweet-Potato_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f7de423acd6e4765730210d830c62972109ddf9a85d6e89988e3803ebc1e663e",
   24856
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "7f3b1596f56c6b7dc8ca3709a85eefdea0729ee7a627b790c64da739a5975c1d",
   25421
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9ddd4ac45f42463fff2d3747bd39d3f41bcb18a2bae7b7715666a9168af30149",
   21924
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "165ce403e65c8ec4b915cd1723b1074049b70be3d299bfab4018356a6338680f",
   22412
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "b0216ecd7497738f0345c32c123b59b0e0b2ca80b494223553c6464d43fddee7",
   24818
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Red-Beet/Red-Beet_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "99b45d80bea39371ba86e7db615d1431132b9667f6a263d28d0b31f9d7260f78",
   18938
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Beef-Tomato/Beef-Tomato_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Beef-Tomato/Beef-Tomato_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "75ad674ad597f72675707872515b28f9808ccdc7b812bf3f41c4efe00156c2e1",
   22854
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Beef-Tomato/Beef-Tomato_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Beef-Tomato/Beef-Tomato_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "038368ca55d683904362f6857a97d5105186bec6ca0f5047dc5526051b43a103",
   18687
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Beef-Tomato/Beef-Tomato_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Beef-Tomato/Beef-Tomato_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "241fa61f435b6114ab5f3b2a080885ef66ca59ca02c9ad0ab06631978dc04f2c",
   20332
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2d06ae6b41bfaaa4a3b37a2e9ee6d2f14221b55171c951d0043beeb7588cf105",
   21527
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "3e02b9d2bb0ca5688859bc16a4a3ec034d6a1b62c60baef786d4293121af1a96",
   28132
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "9ee7d55f6bcab0a9f0500990819e9585d520cfc680c3ae8780555e8e40c1578d",
   30421
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "f21222d2a06cb4783b63a7bd2205755a18266feeb97fdb2364702a7b48a055fe",
   25547
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Tomato/Vine-Tomato/Vine-Tomato_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "2a72060fa986eea6949d88ccdb331f8d25615c8a2e58c1de610fea05d1e047a0",
   25147
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_001.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_001.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "995673dc9e3bda8f4c34db378df86eb62d3b1518375bd477bd2a9a0f1298f55a",
   20324
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_002.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_002.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "d78e97a54560cfc12134b082035a451424832a54e9501f08013a2d551e57dea6",
   25980
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_003.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_003.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "bfa378a551a0318f4cbd467de822059d2e1d509603cedf9954bd1915573e4904",
   25585
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_004.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_004.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "aaa07b0a1270a70d432c5a988e22c5b06a8a7b219bde8837efc6dc7d8f9abaad",
   23858
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_005.jpg": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryStoreDataset-master/dataset/val/Vegetables/Zucchini/Zucchini_005.jpg": [
   "GroceryViT-dataset-data-01.zip",
   "39fd9ef23d390580de3f935aedc6651b6d14c5bf9f085c05e6b482d1152d9ea8",
   19105
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT/results/runs/p4-v1/M1/42/weights.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT/results/runs/p4-v1/M1/42/weights.pt": [
   "GroceryViT-v1-data-03.zip",
   "e22c581752a1d9ed1271e6500d89968c130409f343b984e31f2cae75b6c044db",
   44951051
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3/runs/GLH-DINOv2-F1-42/best.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3/runs/GLH-DINOv2-F1-42/best.pt": [
   "GroceryViT-v3.1-data-01.zip",
   "0763956120a5e90b4e2601fdb45e78fbc8a7d24bd668dbc79e7d78536e8186b5",
   103709003
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3/runs/GLH-DINOv2-F42/best.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3/runs/GLH-DINOv2-F42/best.pt": [
   "GroceryViT-v3-data-01.zip",
   "51977329c3f5c38528e5bb81b90750d0b21294fddc5bf2413e1061482f6d0093",
   89490811
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3/runs/GLH-DeiT-Tiny-A42/best.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3/runs/GLH-DeiT-Tiny-A42/best.pt": [
   "GroceryViT-v3-data-01.zip",
   "ed9efe3da5edd6f013a95663297b868f858ea44d0310293deea2b63e128505c9",
   29916525
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage1_01/V32-Base/manifest.json": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage1_01/V32-Base/manifest.json": [
   "GroceryViT-v3-data-01.zip",
   "eaa046ef5182a7883d8a49af8ccc0aff9d9b24431aed3d772d93cc593fcc2b2b",
   599333
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/Experts-SingleAttention/Melon.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/Experts-SingleAttention/Melon.pt": [
   "GroceryViT-v3.2-data-01.zip",
   "8a0627cb8ee1d9bf543f8e20e93f6e39febf05708a28d5a4860b466988c4bb79",
   14101
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/SingleAttention/best_head.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/42/SingleAttention/best_head.pt": [
   "GroceryViT-v3.2-data-02.zip",
   "d3d19983c61962371c221423c1520378fa2411f3df86857e94914bdd25ad77eb",
   1844900
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/43/Experts-SingleAttention/Melon.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/43/Experts-SingleAttention/Melon.pt": [
   "GroceryViT-v3.2-data-02.zip",
   "897f28c40b54f395d87ca51c60639575429371762acaf5240a9237629cb2d351",
   14101
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/43/SingleAttention/best_head.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/43/SingleAttention/best_head.pt": [
   "GroceryViT-v3.2-data-02.zip",
   "79e9becf83acac245e1e1d512ba4a1ecfbd08965c3d83473e3ba46ff0256ddac",
   1844900
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/44/Experts-SingleAttention/Melon.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/44/Experts-SingleAttention/Melon.pt": [
   "GroceryViT-v3.2-data-02.zip",
   "8abbff81e20fcd8624eed4759d70efa7c10b8aa6476eab13ee5ca8283e995cfa",
   14101
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/44/SingleAttention/best_head.pt": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/runs32/Stage4_Formal/44/SingleAttention/best_head.pt": [
   "GroceryViT-v3.2-data-02.zip",
   "607b7f4922ed8e0bfd09b121790fc309501729ab2f8f53f72c097e38d9aa6475",
   1844900
  ],
- "迭代/GroceryViT_课程模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/web_v2/historical_hashes.json": [
+ "迭代/GroceryViT_多模型对比版_v4.2/shared/archive/GroceryViT_V3.2_Core/web_v2/historical_hashes.json": [
   "GroceryViT-v3.2-data-09.zip",
   "8fef8b159862ccf0e9a01a8b1a245850637fde94d455c5a6019f911d2083cfa9",
   1290989

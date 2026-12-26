@@ -7,7 +7,7 @@
 在本工程下操作。默认动作 Check 仅读取 F42 和缓存，创建随机细类头用于计数，不执行优化器更新。脚本只使用本机 CPU，四线程。应先选择已安装 torch、timm 等依赖的 Python。
 
 ~~~powershell
-Set-Location "C:\Users\local-user\Desktop\课程实践\GroceryViT_V3.2_Core"
+Set-Location ".\迭代\GroceryViT_V3.2核心工程_v3.2"
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\V32-Stage3.ps1 -Action Check
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\V32-Stage3.ps1 -Action Test
 ~~~
